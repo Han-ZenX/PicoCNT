@@ -1,0 +1,4 @@
+(fp_lib_table
+  (version 7)
+  (lib (name "PicoCNT")(type "KiCad")(uri "${KIPRJMOD}/PicoCNT.pretty")(options "")(descr ""))
+)
