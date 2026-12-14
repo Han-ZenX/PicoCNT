@@ -659,6 +659,26 @@
     [
       "9fb9f14b-73f6-49f8-a5ef-606630fce0b8",
       "PicoCNT_Rev1.0"
+    ],
+    [
+      "6f0a3da0-42ac-53b2-b3e2-7c939ec1213c",
+      "02  MCU"
+    ],
+    [
+      "4c52261b-5744-5420-be63-d519b506a0c8",
+      "03  Counter A"
+    ],
+    [
+      "1bc9d33a-4939-5f34-a175-9022771f3e88",
+      "04  Counter B"
+    ],
+    [
+      "86ba86f3-9d05-58a5-afe6-4d185606c9f1",
+      "05  GNSS + DAC"
+    ],
+    [
+      "723949d4-9725-5a93-9dce-82012d9a2810",
+      "06  Clock"
     ]
   ],
   "text_variables": {},
