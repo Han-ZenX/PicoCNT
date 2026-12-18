@@ -12,17 +12,14 @@
 		(comment 1 "Optical reconstruction  /  Open pins unresolved  /  Not for fabrication")
 	)
 	(lib_symbols
-		(symbol "ZC412:CN2_FPC"
-			(pin_names
-				(offset 0.9)
-			)
+		(symbol "PicoCNT:FPC_40P"
 			(exclude_from_sim no)
-			(in_bom no)
-			(on_board no)
+			(in_bom yes)
+			(on_board yes)
 			(in_pos_files yes)
 			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "CN"
-				(at 0 26.67 0)
+			(property "Reference" "U"
+				(at 5.588 4.572 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(effects
@@ -31,8 +28,8 @@
 					)
 				)
 			)
-			(property "Value" "CN2_FPC"
-				(at 0 -26.67 0)
+			(property "Value" "FPC_40P"
+				(at 5.842 1.778 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(effects
@@ -41,7 +38,7 @@
 					)
 				)
 			)
-			(property "Footprint" ""
+			(property "Footprint" "PicoCNT:FPC-40P-0_5PH1_5H-30264"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -52,7 +49,7 @@
 					)
 				)
 			)
-			(property "Datasheet" ""
+			(property "Datasheet" "https://atta.szlcsc.com/upload/public/pdf/source/20230601/DD344302FF8F5CD5EA1DA1AF36ADCFA3.pdf"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -63,7 +60,7 @@
 					)
 				)
 			)
-			(property "Description" "ZC412 v0.2.8 / optical reconstruction"
+			(property "Description" ""
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -74,12 +71,23 @@
 					)
 				)
 			)
-			(symbol "CN2_FPC_0_1"
+			(property "ki_keywords" "C56136880 CHUANGYUE FPC-40P-0.5PH1.5H-30264 FPC-SMD_40P-P0.50_MEGASTAR_ZX-FPC-FWX0.5PH1.540"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "FPC_40P_0_1"
 				(rectangle
-					(start -7.62 24.13)
-					(end 7.62 -24.13)
+					(start 0 0)
+					(end 11.43 -104.14)
 					(stroke
-						(width 0.254)
+						(width 0)
 						(type default)
 					)
 					(fill
@@ -87,327 +95,723 @@
 					)
 				)
 			)
-			(symbol "CN2_FPC_1_1"
+			(symbol "FPC_40P_1_1"
 				(pin passive line
-					(at -11.43 21.59 0)
-					(length 3.81)
-					(name "~"
+					(at -2.54 -2.54 0)
+					(length 2.54)
+					(name "XL"
 						(effects
 							(font
-								(size 1.14 1.14)
+								(size 1.27 1.27)
 							)
 						)
 					)
 					(number "1"
 						(effects
 							(font
-								(size 1.06 1.06)
+								(size 1.27 1.27)
 							)
 						)
 					)
 				)
 				(pin passive line
-					(at -11.43 19.05 0)
-					(length 3.81)
-					(name "~"
+					(at -2.54 -5.08 0)
+					(length 2.54)
+					(name "YU"
 						(effects
 							(font
-								(size 1.14 1.14)
+								(size 1.27 1.27)
 							)
 						)
 					)
 					(number "2"
 						(effects
 							(font
-								(size 1.06 1.06)
+								(size 1.27 1.27)
 							)
 						)
 					)
 				)
 				(pin passive line
-					(at -11.43 16.51 0)
-					(length 3.81)
-					(name "~"
+					(at -2.54 -7.62 0)
+					(length 2.54)
+					(name "XR"
 						(effects
 							(font
-								(size 1.14 1.14)
+								(size 1.27 1.27)
 							)
 						)
 					)
 					(number "3"
 						(effects
 							(font
-								(size 1.06 1.06)
+								(size 1.27 1.27)
 							)
 						)
 					)
 				)
 				(pin passive line
-					(at -11.43 13.97 0)
-					(length 3.81)
-					(name "~"
+					(at -2.54 -10.16 0)
+					(length 2.54)
+					(name "YD"
 						(effects
 							(font
-								(size 1.14 1.14)
+								(size 1.27 1.27)
 							)
 						)
 					)
 					(number "4"
 						(effects
 							(font
-								(size 1.06 1.06)
+								(size 1.27 1.27)
 							)
 						)
 					)
 				)
 				(pin passive line
-					(at -11.43 11.43 0)
-					(length 3.81)
-					(name "~"
+					(at -2.54 -12.7 0)
+					(length 2.54)
+					(name "GND"
 						(effects
 							(font
-								(size 1.14 1.14)
+								(size 1.27 1.27)
 							)
 						)
 					)
 					(number "5"
 						(effects
 							(font
-								(size 1.06 1.06)
+								(size 1.27 1.27)
 							)
 						)
 					)
 				)
 				(pin passive line
-					(at -11.43 8.89 0)
-					(length 3.81)
-					(name "~"
+					(at -2.54 -15.24 0)
+					(length 2.54)
+					(name "IOVCC"
 						(effects
 							(font
-								(size 1.14 1.14)
+								(size 1.27 1.27)
 							)
 						)
 					)
 					(number "6"
 						(effects
 							(font
-								(size 1.06 1.06)
+								(size 1.27 1.27)
 							)
 						)
 					)
 				)
 				(pin passive line
-					(at -11.43 6.35 0)
-					(length 3.81)
-					(name "~"
+					(at -2.54 -17.78 0)
+					(length 2.54)
+					(name "VCC"
 						(effects
 							(font
-								(size 1.14 1.14)
+								(size 1.27 1.27)
 							)
 						)
 					)
 					(number "7"
 						(effects
 							(font
-								(size 1.06 1.06)
+								(size 1.27 1.27)
 							)
 						)
 					)
 				)
 				(pin passive line
-					(at -11.43 3.81 0)
-					(length 3.81)
-					(name "~"
+					(at -2.54 -20.32 0)
+					(length 2.54)
+					(name "NC/FMARK"
 						(effects
 							(font
-								(size 1.14 1.14)
+								(size 1.27 1.27)
 							)
 						)
 					)
 					(number "8"
 						(effects
 							(font
-								(size 1.06 1.06)
+								(size 1.27 1.27)
 							)
 						)
 					)
 				)
 				(pin passive line
-					(at -11.43 1.27 0)
-					(length 3.81)
-					(name "~"
+					(at -2.54 -22.86 0)
+					(length 2.54)
+					(name "/CS"
 						(effects
 							(font
-								(size 1.14 1.14)
+								(size 1.27 1.27)
 							)
 						)
 					)
 					(number "9"
 						(effects
 							(font
-								(size 1.06 1.06)
+								(size 1.27 1.27)
 							)
 						)
 					)
 				)
 				(pin passive line
-					(at -11.43 -1.27 0)
-					(length 3.81)
-					(name "~"
+					(at -2.54 -25.4 0)
+					(length 2.54)
+					(name "RS"
 						(effects
 							(font
-								(size 1.14 1.14)
+								(size 1.27 1.27)
 							)
 						)
 					)
 					(number "10"
 						(effects
 							(font
-								(size 1.06 1.06)
+								(size 1.27 1.27)
 							)
 						)
 					)
 				)
 				(pin passive line
-					(at -11.43 -3.81 0)
-					(length 3.81)
-					(name "~"
+					(at -2.54 -27.94 0)
+					(length 2.54)
+					(name "/WR"
 						(effects
 							(font
-								(size 1.14 1.14)
+								(size 1.27 1.27)
 							)
 						)
 					)
 					(number "11"
 						(effects
 							(font
-								(size 1.06 1.06)
+								(size 1.27 1.27)
 							)
 						)
 					)
 				)
 				(pin passive line
-					(at -11.43 -6.35 0)
-					(length 3.81)
-					(name "~"
+					(at -2.54 -30.48 0)
+					(length 2.54)
+					(name "/RD"
 						(effects
 							(font
-								(size 1.14 1.14)
+								(size 1.27 1.27)
 							)
 						)
 					)
 					(number "12"
 						(effects
 							(font
-								(size 1.06 1.06)
+								(size 1.27 1.27)
 							)
 						)
 					)
 				)
 				(pin passive line
-					(at -11.43 -8.89 0)
-					(length 3.81)
-					(name "~"
+					(at -2.54 -33.02 0)
+					(length 2.54)
+					(name "SDA"
 						(effects
 							(font
-								(size 1.14 1.14)
+								(size 1.27 1.27)
 							)
 						)
 					)
 					(number "13"
 						(effects
 							(font
-								(size 1.06 1.06)
+								(size 1.27 1.27)
 							)
 						)
 					)
 				)
 				(pin passive line
-					(at -11.43 -11.43 0)
-					(length 3.81)
-					(name "~"
+					(at -2.54 -35.56 0)
+					(length 2.54)
+					(name "SDO"
 						(effects
 							(font
-								(size 1.14 1.14)
+								(size 1.27 1.27)
 							)
 						)
 					)
 					(number "14"
 						(effects
 							(font
-								(size 1.06 1.06)
+								(size 1.27 1.27)
 							)
 						)
 					)
 				)
 				(pin passive line
-					(at -11.43 -13.97 0)
-					(length 3.81)
-					(name "~"
+					(at -2.54 -38.1 0)
+					(length 2.54)
+					(name "/RESET"
 						(effects
 							(font
-								(size 1.14 1.14)
+								(size 1.27 1.27)
 							)
 						)
 					)
 					(number "15"
 						(effects
 							(font
-								(size 1.06 1.06)
+								(size 1.27 1.27)
 							)
 						)
 					)
 				)
 				(pin passive line
-					(at -11.43 -16.51 0)
-					(length 3.81)
-					(name "~"
+					(at -2.54 -40.64 0)
+					(length 2.54)
+					(name "GND"
 						(effects
 							(font
-								(size 1.14 1.14)
+								(size 1.27 1.27)
 							)
 						)
 					)
 					(number "16"
 						(effects
 							(font
-								(size 1.06 1.06)
+								(size 1.27 1.27)
 							)
 						)
 					)
 				)
 				(pin passive line
-					(at -11.43 -19.05 0)
-					(length 3.81)
-					(name "~"
+					(at -2.54 -43.18 0)
+					(length 2.54)
+					(name "DB0"
 						(effects
 							(font
-								(size 1.14 1.14)
+								(size 1.27 1.27)
 							)
 						)
 					)
 					(number "17"
 						(effects
 							(font
-								(size 1.06 1.06)
+								(size 1.27 1.27)
 							)
 						)
 					)
 				)
 				(pin passive line
-					(at -11.43 -21.59 0)
-					(length 3.81)
-					(name "~"
+					(at -2.54 -45.72 0)
+					(length 2.54)
+					(name "DB1"
 						(effects
 							(font
-								(size 1.14 1.14)
+								(size 1.27 1.27)
 							)
 						)
 					)
 					(number "18"
 						(effects
 							(font
-								(size 1.06 1.06)
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -2.54 -48.26 0)
+					(length 2.54)
+					(name "DB2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "19"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -2.54 -50.8 0)
+					(length 2.54)
+					(name "DB3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "20"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -2.54 -53.34 0)
+					(length 2.54)
+					(name "DB4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "21"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -2.54 -55.88 0)
+					(length 2.54)
+					(name "DB5"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "22"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -2.54 -58.42 0)
+					(length 2.54)
+					(name "DB6"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "23"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -2.54 -60.96 0)
+					(length 2.54)
+					(name "DB7"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "24"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -2.54 -63.5 0)
+					(length 2.54)
+					(name "DB8"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "25"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -2.54 -66.04 0)
+					(length 2.54)
+					(name "DB9"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "26"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -2.54 -68.58 0)
+					(length 2.54)
+					(name "DB10"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "27"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -2.54 -71.12 0)
+					(length 2.54)
+					(name "DB11"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "28"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -2.54 -73.66 0)
+					(length 2.54)
+					(name "DB12"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "29"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -2.54 -76.2 0)
+					(length 2.54)
+					(name "DB13"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "30"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -2.54 -78.74 0)
+					(length 2.54)
+					(name "DB14"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "31"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -2.54 -81.28 0)
+					(length 2.54)
+					(name "DB15"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "32"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -2.54 -83.82 0)
+					(length 2.54)
+					(name "LEDA"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "33"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -2.54 -86.36 0)
+					(length 2.54)
+					(name "LEDK"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "34"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -2.54 -88.9 0)
+					(length 2.54)
+					(name "LEDK2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "35"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -2.54 -91.44 0)
+					(length 2.54)
+					(name "LEDK3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "36"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -2.54 -93.98 0)
+					(length 2.54)
+					(name "GND"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "37"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -2.54 -96.52 0)
+					(length 2.54)
+					(name "IM0"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "38"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -2.54 -99.06 0)
+					(length 2.54)
+					(name "IM1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "39"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -2.54 -101.6 0)
+					(length 2.54)
+					(name "IM2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "40"
+						(effects
+							(font
+								(size 1.27 1.27)
 							)
 						)
 					)
@@ -1674,7 +2078,7 @@
 		)
 		(uuid "59dfb6a4-2501-5d9b-b72b-9be4c9255fa4")
 	)
-	(text "01    /    CN2    ·    FPC 18P"
+	(text "01    /    CN2    ·    FPC 40P"
 		(exclude_from_sim no)
 		(at 16.51 30.48 0)
 		(effects
@@ -1715,7 +2119,7 @@
 	)
 	(text "04    /    机械操作"
 		(exclude_from_sim no)
-		(at 16.51 125.73 0)
+		(at 16.51 140.97 0)
 		(effects
 			(font
 				(size 1.52 1.52)
@@ -1803,7 +2207,7 @@
 	)
 	(text "拨轮和滑动开关的触点编号待测，未假定公共端。"
 		(exclude_from_sim no)
-		(at 17.78 168.91 0)
+		(at 18.288 175.514 0)
 		(effects
 			(font
 				(size 1.37 1.37)
@@ -1837,15 +2241,111 @@
 		)
 		(uuid "f94b6ad8-2165-50ef-9303-90947784ffb8")
 	)
+	(junction
+		(at 74.93 100.33)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "08395952-73d5-4f50-84d2-7fa436fc822c")
+	)
+	(junction
+		(at 74.93 110.49)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "0eb6560f-4d79-4dfc-beeb-704c967b89c7")
+	)
+	(junction
+		(at 74.93 105.41)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "223a0d69-1cec-41f3-9830-81f3c309ed4c")
+	)
+	(junction
+		(at 74.93 113.03)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "27b4f6a4-824d-47fc-8a8d-63fa13c6836e")
+	)
+	(junction
+		(at 74.93 87.63)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "2c206e4c-fdab-4840-a9ce-2c1ce68db2ac")
+	)
+	(junction
+		(at 74.93 95.25)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "2df614e6-e719-4934-b2f2-87cc3c046482")
+	)
+	(junction
+		(at 74.93 77.47)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "3e45a012-82a2-4942-b858-bcad2991ea02")
+	)
+	(junction
+		(at 74.93 97.79)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "61f0fa3f-d44d-4ba4-b864-3e8b5d1b97ea")
+	)
+	(junction
+		(at 74.93 80.01)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "768d337c-be84-4d1b-ada8-8c4f21903f85")
+	)
+	(junction
+		(at 74.93 115.57)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "7919f605-c517-4fc4-8cc5-dad555dbfa78")
+	)
+	(junction
+		(at 74.93 107.95)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "90e3e6c6-1881-4fe4-affd-68d6f32af246")
+	)
+	(junction
+		(at 74.93 90.17)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "aa57af3f-f0e6-45f0-9041-2bfc5bd983e9")
+	)
+	(junction
+		(at 74.93 85.09)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "b05cbda4-93ca-4e96-8ab7-e95ae375908b")
+	)
+	(junction
+		(at 74.93 92.71)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "b97bb469-1d64-4da4-bb52-7bb824c112a1")
+	)
+	(junction
+		(at 74.93 82.55)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "d7cf2725-c64b-4baa-b69c-302d097dceee")
+	)
+	(junction
+		(at 74.93 102.87)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "e23ae2b8-2712-4b63-a798-602821408b33")
+	)
 	(wire
 		(pts
-			(xy 40.64 76.2) (xy 64.77 76.2)
+			(xy 74.93 113.03) (xy 74.93 115.57)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "09244e2b-c600-554d-b426-8f53454b13c3")
+		(uuid "0e59acb7-2aef-4770-92bc-922080365201")
 	)
 	(polyline
 		(pts
@@ -1858,6 +2358,36 @@
 		)
 		(uuid "11fb147a-4f38-5e5f-a8e0-ab29ee7dfd72")
 	)
+	(wire
+		(pts
+			(xy 74.93 110.49) (xy 74.93 113.03)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "15633da3-6b39-48a4-bba2-56a9d0c85fb1")
+	)
+	(wire
+		(pts
+			(xy 74.93 102.87) (xy 74.93 105.41)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2444d267-ab9e-4946-8093-115e35f318d2")
+	)
+	(wire
+		(pts
+			(xy 74.93 107.95) (xy 74.93 110.49)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "32f84ac2-7e23-42cb-991b-514cbf50de50")
+	)
 	(polyline
 		(pts
 			(xy 16.51 181.61) (xy 171.45 181.61)
@@ -1868,6 +2398,36 @@
 			(color 155 179 185 1)
 		)
 		(uuid "40fa56f5-0ee5-5a47-a5c9-8e2e93f9efde")
+	)
+	(wire
+		(pts
+			(xy 74.93 100.33) (xy 74.93 102.87)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4a339b25-2424-4d13-a8bb-8aa34378f3a1")
+	)
+	(wire
+		(pts
+			(xy 74.93 105.41) (xy 74.93 107.95)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "56c08d93-9e71-4a69-98f7-ac015cb98ed2")
+	)
+	(wire
+		(pts
+			(xy 74.93 85.09) (xy 74.93 87.63)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "766a7dae-4e5f-4f13-91c7-a926ecc7ac7e")
 	)
 	(polyline
 		(pts
@@ -1893,7 +2453,7 @@
 	)
 	(polyline
 		(pts
-			(xy 16.51 128.905) (xy 135.89 128.905)
+			(xy 16.51 144.145) (xy 135.89 144.145)
 		)
 		(stroke
 			(width 0.2)
@@ -1901,6 +2461,56 @@
 			(color 155 179 185 1)
 		)
 		(uuid "9883dafe-c085-5b90-a447-af75f13da06f")
+	)
+	(wire
+		(pts
+			(xy 74.93 92.71) (xy 74.93 95.25)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a6460c37-82f2-47b9-9a7a-631567ad6cdd")
+	)
+	(wire
+		(pts
+			(xy 74.93 95.25) (xy 74.93 97.79)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b003f103-5899-49c8-aacd-3a1d2f2dfdd4")
+	)
+	(wire
+		(pts
+			(xy 74.93 90.17) (xy 74.93 92.71)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b2824de3-9010-4f5d-b31d-dc497f2c5f5b")
+	)
+	(wire
+		(pts
+			(xy 74.93 82.55) (xy 74.93 85.09)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b3596e6c-1932-4abe-bbc0-b8c8465382e5")
+	)
+	(wire
+		(pts
+			(xy 74.93 97.79) (xy 74.93 100.33)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b6881ad0-f4a2-4d76-bd49-3420730589fb")
 	)
 	(polyline
 		(pts
@@ -1913,6 +2523,46 @@
 		)
 		(uuid "c071d1b7-2125-5792-9651-fc4076706a0a")
 	)
+	(wire
+		(pts
+			(xy 74.93 115.57) (xy 74.93 118.11)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ca15ae92-241c-4d4f-be7c-d727ace88550")
+	)
+	(wire
+		(pts
+			(xy 72.39 77.47) (xy 74.93 77.47)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "cf8a796b-9c3c-46f4-a1af-fa591f90db6c")
+	)
+	(wire
+		(pts
+			(xy 74.93 77.47) (xy 74.93 80.01)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d61e3e76-74d1-492b-a5d5-3a1bfd0b7caf")
+	)
+	(wire
+		(pts
+			(xy 74.93 87.63) (xy 74.93 90.17)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ebcfa113-0347-4711-afb2-0d9caf1b8f55")
+	)
 	(polyline
 		(pts
 			(xy 143.51 131.445) (xy 279.4 131.445)
@@ -1923,6 +2573,38 @@
 			(color 155 179 185 1)
 		)
 		(uuid "ee5a65cd-3646-5adb-9f5c-27394a7d3a81")
+	)
+	(wire
+		(pts
+			(xy 74.93 80.01) (xy 74.93 82.55)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "fb60ec86-ad01-442c-9eb1-c589a6895183")
+	)
+	(global_label "GND"
+		(shape passive)
+		(at 72.39 77.47 180)
+		(effects
+			(font
+				(size 1.06 1.06)
+			)
+			(justify right)
+		)
+		(uuid "34782f59-0aee-49f9-82ad-469898318272")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 72.39 77.47 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 	)
 	(symbol
 		(lib_id "ZC412:Photo_R")
@@ -2616,6 +3298,202 @@
 		)
 	)
 	(symbol
+		(lib_id "PicoCNT:FPC_40P")
+		(at 77.47 36.83 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "4e93fc7c-5d8f-4aad-9322-7a86e65dbfb7")
+		(property "Reference" "U4"
+			(at 90.17 87.6299 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "FPC_40P"
+			(at 90.17 90.1699 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "PicoCNT:FPC-40P-0_5PH1_5H-30264"
+			(at 77.47 36.83 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://atta.szlcsc.com/upload/public/pdf/source/20230601/DD344302FF8F5CD5EA1DA1AF36ADCFA3.pdf"
+			(at 77.47 36.83 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 77.47 36.83 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "3"
+			(uuid "93a45e3a-3d95-4c11-b27e-fcb06f017fee")
+		)
+		(pin "7"
+			(uuid "d9e80f35-8eca-49d5-a298-587d2ea56c6d")
+		)
+		(pin "9"
+			(uuid "070d33bd-24f5-417c-a7cb-4aee743719c1")
+		)
+		(pin "14"
+			(uuid "edc937c2-021e-4c13-b6bd-e6c98786d124")
+		)
+		(pin "16"
+			(uuid "718157b6-48f3-440b-aa24-921e6f4775aa")
+		)
+		(pin "5"
+			(uuid "5f3292e1-452f-4361-948b-9a1141056001")
+		)
+		(pin "1"
+			(uuid "766da959-52b5-4ee6-8915-9519facfacbf")
+		)
+		(pin "2"
+			(uuid "3cdec9a8-3fdd-418a-9eea-b64df8e537e6")
+		)
+		(pin "4"
+			(uuid "ef1c76d9-e0e6-4fda-8c59-95bad7a80ac4")
+		)
+		(pin "6"
+			(uuid "1e15eb2c-dcec-4bbc-997b-ff4c49e6020d")
+		)
+		(pin "8"
+			(uuid "811829fe-6653-4841-91bf-f6fb7adb9ca8")
+		)
+		(pin "10"
+			(uuid "99cbf393-7f2f-448a-9df5-81cdf51b0a14")
+		)
+		(pin "11"
+			(uuid "a15ed3ec-564e-4487-b79c-e9701865f33b")
+		)
+		(pin "12"
+			(uuid "16830f46-1031-4695-b43b-66aa14da2758")
+		)
+		(pin "13"
+			(uuid "a2415fd9-afec-4099-9ceb-e710f61ecfb4")
+		)
+		(pin "15"
+			(uuid "3185f5bb-3b24-4521-8b5f-178c452b3d34")
+		)
+		(pin "17"
+			(uuid "51339571-7c18-4115-80ad-69e27158dfe8")
+		)
+		(pin "18"
+			(uuid "6749f008-d142-4db9-83c4-276aa10e449d")
+		)
+		(pin "19"
+			(uuid "117b314f-9903-4c0a-b6ab-1984950c9cdc")
+		)
+		(pin "32"
+			(uuid "ae02cb5d-f734-4d25-aead-6bcb1eb4a071")
+		)
+		(pin "22"
+			(uuid "9d492bae-6b6c-4962-9198-05223f64138e")
+		)
+		(pin "38"
+			(uuid "ceed5912-a571-45cb-be20-76ea1970f400")
+		)
+		(pin "23"
+			(uuid "f7bdbd91-cafd-4782-bf5c-35b8591f6b2b")
+		)
+		(pin "35"
+			(uuid "444ecf5b-d9b1-4d2c-a799-a2be324e2269")
+		)
+		(pin "26"
+			(uuid "103181e8-94c7-478f-b84a-055e261c2516")
+		)
+		(pin "36"
+			(uuid "dbbd5d87-71ad-43e7-b7ab-ee4a08469b4a")
+		)
+		(pin "29"
+			(uuid "b0480a8a-707b-4d46-8182-2566b81496f7")
+		)
+		(pin "39"
+			(uuid "c66566ff-eb4c-42c0-b076-53e8b1902133")
+		)
+		(pin "21"
+			(uuid "0e253b00-87bf-48a0-af29-d7b640cfa627")
+		)
+		(pin "34"
+			(uuid "d37ee68b-2988-4daa-88be-6c62965e5ce3")
+		)
+		(pin "28"
+			(uuid "1078dbd5-d497-48ba-9944-766762977457")
+		)
+		(pin "30"
+			(uuid "c657d825-b162-4239-a146-7a5195bb2e7e")
+		)
+		(pin "24"
+			(uuid "6372455f-740a-4fd9-9423-093e0903d253")
+		)
+		(pin "27"
+			(uuid "e2490f44-4a70-429a-93f7-829e2c3df7d1")
+		)
+		(pin "37"
+			(uuid "96112ed1-43b3-42bb-a511-58860d2a1119")
+		)
+		(pin "40"
+			(uuid "6d7b7a0a-f7f9-42c6-bc8d-561f5020eb36")
+		)
+		(pin "33"
+			(uuid "a9fcd2b6-4947-4af7-9e3e-1f25463f7041")
+		)
+		(pin "25"
+			(uuid "0683f0a8-c489-441c-a640-7cb5d5a79270")
+		)
+		(pin "20"
+			(uuid "d7b5240d-7c63-4297-a2a6-eb3c1cd3a9f3")
+		)
+		(pin "31"
+			(uuid "c225001b-ff39-4a09-bab3-5b07716207a9")
+		)
+		(instances
+			(project "PicoCNT_Rev1.0"
+				(path "/9fb9f14b-73f6-49f8-a5ef-606630fce0b8/6763633d-eae8-5490-82cf-09106a896162"
+					(reference "U4")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "ZC412:Photo_R")
 		(at 133.35 46.99 0)
 		(unit 1)
@@ -2845,7 +3723,7 @@
 	)
 	(symbol
 		(lib_id "ZC412:SW1_PAD")
-		(at 99.06 148.59 0)
+		(at 99.06 158.75 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -2855,7 +3733,7 @@
 		(dnp no)
 		(uuid "62e02b93-acdc-577b-a2c2-e531e79f764a")
 		(property "Reference" "SW1"
-			(at 99.06 140.97 0)
+			(at 99.06 151.13 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2865,7 +3743,7 @@
 			)
 		)
 		(property "Value" "SLIDE"
-			(at 99.06 156.21 0)
+			(at 99.06 166.37 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2875,7 +3753,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 99.06 148.59 0)
+			(at 99.06 158.75 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2886,7 +3764,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 99.06 148.59 0)
+			(at 99.06 158.75 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2897,7 +3775,7 @@
 			)
 		)
 		(property "Description" "ZC412 v0.2.8 / optical reconstruction"
-			(at 99.06 148.59 0)
+			(at 99.06 158.75 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2908,7 +3786,7 @@
 			)
 		)
 		(property "Evidence" "01:48 · 02:30–02:35"
-			(at 99.06 148.59 0)
+			(at 99.06 158.75 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2919,7 +3797,7 @@
 			)
 		)
 		(property "Identification" "触点定义待核"
-			(at 99.06 148.59 0)
+			(at 99.06 158.75 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2930,7 +3808,7 @@
 			)
 		)
 		(property "PCB marking" "SLIDE"
-			(at 99.06 148.59 0)
+			(at 99.06 158.75 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2953,166 +3831,6 @@
 			(project "PicoCNT_Rev1.0"
 				(path "/9fb9f14b-73f6-49f8-a5ef-606630fce0b8/6763633d-eae8-5490-82cf-09106a896162"
 					(reference "SW1")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "ZC412:CN2_FPC")
-		(at 76.2 74.93 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom no)
-		(on_board no)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "642e685b-7811-52ba-8494-9993b24929f7")
-		(property "Reference" "CN2"
-			(at 76.2 46.99 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.16 1.16)
-				)
-			)
-		)
-		(property "Value" "FPC 18P"
-			(at 76.2 102.87 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.13 1.13)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 76.2 74.93 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 76.2 74.93 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "ZC412 v0.2.8 / optical reconstruction"
-			(at 76.2 74.93 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Evidence" "01:48 · 02:30–02:35"
-			(at 76.2 74.93 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Identification" "可读"
-			(at 76.2 74.93 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "PCB marking" "FPC 18P"
-			(at 76.2 74.93 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "fb695609-a437-5b06-937a-428b4d48d759")
-		)
-		(pin "2"
-			(uuid "4ef973c9-04ae-540c-8c5d-b04f95d88877")
-		)
-		(pin "3"
-			(uuid "46d4e225-617c-5ce9-9a7e-4b7e05b511c6")
-		)
-		(pin "4"
-			(uuid "64c42252-05de-5731-9361-fa68755e0c43")
-		)
-		(pin "5"
-			(uuid "d61a3860-9edb-5389-9820-51db620b9350")
-		)
-		(pin "6"
-			(uuid "28da1465-eb9d-531f-9de9-606937fbe3ef")
-		)
-		(pin "7"
-			(uuid "02582492-7208-5061-9510-fc63506ba7c5")
-		)
-		(pin "8"
-			(uuid "f5bac684-b5f6-5f73-82a9-9d9e1965ab81")
-		)
-		(pin "9"
-			(uuid "2621374c-52dd-5d7c-80db-aa627f8cb807")
-		)
-		(pin "10"
-			(uuid "f7f60bbb-d290-529b-aece-7184934704d5")
-		)
-		(pin "11"
-			(uuid "dd930fd3-d688-5790-a825-c876430e7669")
-		)
-		(pin "12"
-			(uuid "6472c62c-5cff-53fe-bc52-710927d829ce")
-		)
-		(pin "13"
-			(uuid "1f604b8d-bd29-54e5-9108-e81d1e9836b9")
-		)
-		(pin "14"
-			(uuid "17828a1c-b3bc-5c79-afab-1932de1d2c13")
-		)
-		(pin "15"
-			(uuid "bb94dd8f-c79e-53e6-81fd-a62ad49106bf")
-		)
-		(pin "16"
-			(uuid "5637519d-29a1-59e2-b258-aaaf9d8ae792")
-		)
-		(pin "17"
-			(uuid "add1ab0d-5a9d-592c-a285-3a4708bc8222")
-		)
-		(pin "18"
-			(uuid "36d90b64-c05c-5e92-aaa4-19a3b7faa933")
-		)
-		(instances
-			(project "PicoCNT_Rev1.0"
-				(path "/9fb9f14b-73f6-49f8-a5ef-606630fce0b8/6763633d-eae8-5490-82cf-09106a896162"
-					(reference "CN2")
 					(unit 1)
 				)
 			)
@@ -3463,7 +4181,7 @@
 	)
 	(symbol
 		(lib_id "ZC412:SW2_PAD")
-		(at 40.64 148.59 0)
+		(at 40.64 158.75 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -3473,7 +4191,7 @@
 		(dnp no)
 		(uuid "997dd986-be96-53fc-8274-f14c08ef3bd2")
 		(property "Reference" "SW2"
-			(at 40.64 139.7 0)
+			(at 40.64 149.86 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3483,7 +4201,7 @@
 			)
 		)
 		(property "Value" "WHEEL"
-			(at 40.64 157.48 0)
+			(at 40.64 167.64 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3493,7 +4211,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 40.64 148.59 0)
+			(at 40.64 158.75 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3504,7 +4222,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 40.64 148.59 0)
+			(at 40.64 158.75 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3515,7 +4233,7 @@
 			)
 		)
 		(property "Description" "ZC412 v0.2.8 / optical reconstruction"
-			(at 40.64 148.59 0)
+			(at 40.64 158.75 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3526,7 +4244,7 @@
 			)
 		)
 		(property "Evidence" "01:48 · 02:30–02:35"
-			(at 40.64 148.59 0)
+			(at 40.64 158.75 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3537,7 +4255,7 @@
 			)
 		)
 		(property "Identification" "按可见焊点"
-			(at 40.64 148.59 0)
+			(at 40.64 158.75 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3548,7 +4266,7 @@
 			)
 		)
 		(property "PCB marking" "WHEEL"
-			(at 40.64 148.59 0)
+			(at 40.64 158.75 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)

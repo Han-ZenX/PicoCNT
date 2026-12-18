@@ -12,6 +12,594 @@
 		(comment 1 "Optical reconstruction  /  Open pins unresolved  /  Not for fabrication")
 	)
 	(lib_symbols
+		(symbol "PicoCNT:MICRO_SD"
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "U"
+				(at 12.446 1.524 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "microSD"
+				(at 12.192 -29.718 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" "PicoCNT:XDFP-0090-012"
+				(at 14.224 -13.462 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2309191218_Lian-Xin-Technology-XDFP-0090-012_C7498122.pdf"
+				(at 1.524 -13.716 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "C7498122 Lian Xin Technology SIM-SMD_LX_XDFP-0090-012 XDFP-0090-012"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "MICRO_SD_0_1"
+				(rectangle
+					(start 0 0)
+					(end 25.4 -27.94)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+			)
+			(symbol "MICRO_SD_1_1"
+				(pin passive line
+					(at -2.54 -2.54 0)
+					(length 2.54)
+					(name "DAT2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -2.54 -5.08 0)
+					(length 2.54)
+					(name "CD/DAT3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -2.54 -7.62 0)
+					(length 2.54)
+					(name "CMD"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -2.54 -10.16 0)
+					(length 2.54)
+					(name "VDD"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -2.54 -12.7 0)
+					(length 2.54)
+					(name "CLK"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "5"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -2.54 -15.24 0)
+					(length 2.54)
+					(name "VSS"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "6"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -2.54 -17.78 0)
+					(length 2.54)
+					(name "DAT0"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "7"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -2.54 -20.32 0)
+					(length 2.54)
+					(name "DAT1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "8"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -2.54 -22.86 0)
+					(length 2.54)
+					(name "CS"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "9"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -2.54 -25.4 0)
+					(length 2.54)
+					(name "EH"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "10"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "PicoCNT:XDFP-0090-012"
+			(pin_names
+				(offset 1.016)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "U"
+				(at 0 10.89 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "XDFP-0090-012"
+				(at 0 -10.89 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" "PicoCNT:XDFP-0090-012"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2309191218_Lian-Xin-Technology-XDFP-0090-012_C7498122.pdf"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "-45℃~+80℃ 2mm Connector and Ejector No Push-Push Standard SD Card With Locating Pins SMD SD Card / Memory Card Connector ROHS"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "LCSC" "C7498122"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Manufacturer" "Lian Xin Technology"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Manufacturer Part" "XDFP-0090-012"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "C7498122 Lian Xin Technology SIM-SMD_LX_XDFP-0090-012 XDFP-0090-012"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "XDFP-0090-012_0_1"
+				(circle
+					(center -10.16 5.08)
+					(radius 0.381)
+					(stroke
+						(width 0.254)
+						(type solid)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(polyline
+					(pts
+						(xy 10.922 -6.35) (xy 11.0211 -6.3402) (xy 11.1164 -6.3113) (xy 11.2042 -6.2644) (xy 11.2812 -6.2012)
+						(xy 11.3444 -6.1242) (xy 11.3913 -6.0364) (xy 11.4202 -5.9411) (xy 11.43 -5.842) (xy 11.4202 5.9411)
+						(xy 11.3913 6.0364) (xy 11.3444 6.1242) (xy 11.2812 6.2012) (xy 11.2042 6.2644) (xy 11.1164 6.3113)
+						(xy 11.0211 6.3402) (xy 10.922 6.35) (xy -11.0211 6.3402) (xy -11.1164 6.3113) (xy -11.2042 6.2644)
+						(xy -11.2812 6.2012) (xy -11.3444 6.1242) (xy -11.3913 6.0364) (xy -11.4202 5.9411) (xy -11.43 5.842)
+						(xy -11.4202 -5.9411) (xy -11.3913 -6.0364) (xy -11.3444 -6.1242) (xy -11.2812 -6.2012) (xy -11.2042 -6.2644)
+						(xy -11.1164 -6.3113) (xy -11.0211 -6.3402) (xy -10.922 -6.35) (xy 10.922 -6.35)
+					)
+					(stroke
+						(width 0.254)
+						(type solid)
+					)
+					(fill
+						(type background)
+					)
+				)
+			)
+			(symbol "XDFP-0090-012_1_1"
+				(pin passive line
+					(at -13.97 3.81 0)
+					(length 2.54)
+					(name "DAT2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -13.97 1.27 0)
+					(length 2.54)
+					(name "CD/DAT3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -13.97 -1.27 0)
+					(length 2.54)
+					(name "CMD"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -13.97 -3.81 0)
+					(length 2.54)
+					(name "VDD"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 13.97 -3.81 180)
+					(length 2.54)
+					(name "CLX"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "5"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 13.97 -1.27 180)
+					(length 2.54)
+					(name "VSS"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "6"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 13.97 1.27 180)
+					(length 2.54)
+					(name "DAT0"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "7"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 13.97 3.81 180)
+					(length 2.54)
+					(name "DAT1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "8"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -8.89 90)
+					(length 2.54)
+					(name "CS"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "9"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 8.89 270)
+					(length 2.54)
+					(name "EH"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "10"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "ZC412:D_POS"
 			(pin_names
 				(offset 0.9)
@@ -854,229 +1442,6 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "ZC412:SD_CONTACT"
-			(pin_names
-				(offset 0.9)
-			)
-			(exclude_from_sim no)
-			(in_bom no)
-			(on_board no)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "CARD"
-				(at 0 13.97 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Value" "SD_CONTACT"
-				(at 0 -13.97 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Footprint" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Datasheet" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" "ZC412 v0.2.8 / optical reconstruction"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "SD_CONTACT_0_1"
-				(rectangle
-					(start -15.24 11.43)
-					(end 15.24 -11.43)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type background)
-					)
-				)
-			)
-			(symbol "SD_CONTACT_1_1"
-				(pin passive line
-					(at -19.05 8.89 0)
-					(length 3.81)
-					(name "DAT2"
-						(effects
-							(font
-								(size 1.14 1.14)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.06 1.06)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at -19.05 6.35 0)
-					(length 3.81)
-					(name "CD/DAT3"
-						(effects
-							(font
-								(size 1.14 1.14)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1.06 1.06)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at -19.05 3.81 0)
-					(length 3.81)
-					(name "CMD"
-						(effects
-							(font
-								(size 1.14 1.14)
-							)
-						)
-					)
-					(number "3"
-						(effects
-							(font
-								(size 1.06 1.06)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at -19.05 1.27 0)
-					(length 3.81)
-					(name "VDD"
-						(effects
-							(font
-								(size 1.14 1.14)
-							)
-						)
-					)
-					(number "4"
-						(effects
-							(font
-								(size 1.06 1.06)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at -19.05 -1.27 0)
-					(length 3.81)
-					(name "CLK"
-						(effects
-							(font
-								(size 1.14 1.14)
-							)
-						)
-					)
-					(number "5"
-						(effects
-							(font
-								(size 1.06 1.06)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at -19.05 -3.81 0)
-					(length 3.81)
-					(name "VSS"
-						(effects
-							(font
-								(size 1.14 1.14)
-							)
-						)
-					)
-					(number "6"
-						(effects
-							(font
-								(size 1.06 1.06)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at -19.05 -6.35 0)
-					(length 3.81)
-					(name "DAT0"
-						(effects
-							(font
-								(size 1.14 1.14)
-							)
-						)
-					)
-					(number "7"
-						(effects
-							(font
-								(size 1.06 1.06)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at -19.05 -8.89 0)
-					(length 3.81)
-					(name "DAT1"
-						(effects
-							(font
-								(size 1.14 1.14)
-							)
-						)
-					)
-					(number "8"
-						(effects
-							(font
-								(size 1.06 1.06)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
 		(symbol "ZC412:USB_C"
 			(pin_names
 				(offset 0.9)
@@ -1674,6 +2039,111 @@
 		(uuid "e983f7f2-3ff7-5d30-baee-83dfcceede73")
 	)
 	(symbol
+		(lib_id "PicoCNT:MICRO_SD")
+		(at 34.29 54.61 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "153c0b84-e986-4214-90ac-368a9c7dd118")
+		(property "Reference" "U15"
+			(at 46.482 50.8 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "microSD"
+			(at 43.434 86.868 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "PicoCNT:XDFP-0090-012"
+			(at 48.514 68.072 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2309191218_Lian-Xin-Technology-XDFP-0090-012_C7498122.pdf"
+			(at 35.814 68.326 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 34.29 54.61 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "6"
+			(uuid "d1b6b5fb-5f31-4423-942e-d7a26975b94f")
+		)
+		(pin "1"
+			(uuid "3bcb01e5-cdec-4644-a673-4f0cde4343cf")
+		)
+		(pin "3"
+			(uuid "92c5d47d-4fd2-40fb-839f-cc512fcdd94c")
+		)
+		(pin "9"
+			(uuid "9446df59-ccc8-46e1-9f3e-412bc5d95648")
+		)
+		(pin "4"
+			(uuid "c9e56671-29e3-4207-82ba-ddea79250d9d")
+		)
+		(pin "10"
+			(uuid "1b8ce985-f7f5-461c-a5c0-cb1868940798")
+		)
+		(pin "5"
+			(uuid "c7e9600c-8b92-4614-82d3-da36aea1dc34")
+		)
+		(pin "2"
+			(uuid "775acd93-475c-4930-9afc-1bc8ab982759")
+		)
+		(pin "7"
+			(uuid "607a1c8b-f713-4d91-96e8-439078908d42")
+		)
+		(pin "8"
+			(uuid "7ac23c57-8c62-4f30-be16-b40e8d02f05f")
+		)
+		(instances
+			(project "PicoCNT_Rev1.0"
+				(path "/9fb9f14b-73f6-49f8-a5ef-606630fce0b8/7bc5c99c-1cbf-5371-a018-e3a706954105"
+					(reference "U15")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "ZC412:Photo_R")
 		(at 190.5 104.14 0)
 		(unit 1)
@@ -2255,6 +2725,145 @@
 		)
 	)
 	(symbol
+		(lib_id "PicoCNT:XDFP-0090-012")
+		(at 116.84 115.57 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "836988a2-168c-4c48-a836-9562370c7e0c")
+		(property "Reference" "U12"
+			(at 118.9833 104.14 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "XDFP-0090-012"
+			(at 118.9833 106.68 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "PicoCNT:XDFP-0090-012"
+			(at 116.84 115.57 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2309191218_Lian-Xin-Technology-XDFP-0090-012_C7498122.pdf"
+			(at 116.84 115.57 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "-45℃~+80℃ 2mm Connector and Ejector No Push-Push Standard SD Card With Locating Pins SMD SD Card / Memory Card Connector ROHS"
+			(at 116.84 115.57 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C7498122"
+			(at 116.84 115.57 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Lian Xin Technology"
+			(at 116.84 115.57 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer Part" "XDFP-0090-012"
+			(at 116.84 115.57 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "3"
+			(uuid "c6c012b5-0d18-4c30-95e8-c771ffa2cc69")
+		)
+		(pin "1"
+			(uuid "4092d5ee-76c6-4ade-a392-e1abbd0d24a1")
+		)
+		(pin "2"
+			(uuid "0db1494a-f88b-4e39-8166-94a9d202f6b7")
+		)
+		(pin "5"
+			(uuid "1cf72fe7-9960-45fb-a1d5-55aa1797c5cc")
+		)
+		(pin "7"
+			(uuid "76ef5b9f-971c-414a-886d-3307e103153f")
+		)
+		(pin "6"
+			(uuid "3258ccbf-3107-46a0-ade3-33a544b7fd35")
+		)
+		(pin "4"
+			(uuid "83c8f8b0-e708-40e5-a0e1-037f5ab38fde")
+		)
+		(pin "10"
+			(uuid "fc5f1c3d-1151-43a4-a0a9-aaec48760963")
+		)
+		(pin "8"
+			(uuid "5d685251-d3ed-4183-b843-6c2332cc2afb")
+		)
+		(pin "9"
+			(uuid "2059bf5e-663a-4def-b936-0c617a35ec15")
+		)
+		(instances
+			(project "PicoCNT_Rev1.0"
+				(path "/9fb9f14b-73f6-49f8-a5ef-606630fce0b8/7bc5c99c-1cbf-5371-a018-e3a706954105"
+					(reference "U12")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "ZC412:Photo_R")
 		(at 168.91 104.14 0)
 		(unit 1)
@@ -2743,136 +3352,6 @@
 			(project "PicoCNT_Rev1.0"
 				(path "/9fb9f14b-73f6-49f8-a5ef-606630fce0b8/7bc5c99c-1cbf-5371-a018-e3a706954105"
 					(reference "U1")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "ZC412:SD_CONTACT")
-		(at 46.99 62.23 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom no)
-		(on_board no)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "ed249b1f-5f8f-5ab2-bea2-f5756af8b1cc")
-		(property "Reference" "CARD1"
-			(at 46.99 46.99 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.16 1.16)
-				)
-			)
-		)
-		(property "Value" "microSD"
-			(at 46.99 77.47 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.13 1.13)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 46.99 62.23 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 46.99 62.23 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "ZC412 v0.2.8 / optical reconstruction"
-			(at 46.99 62.23 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Evidence" "02:31–02:38"
-			(at 46.99 62.23 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Identification" "标准卡触点 / 非卡座焊盘号"
-			(at 46.99 62.23 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "PCB marking" "microSD"
-			(at 46.99 62.23 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "b29d0001-b677-5417-9d34-bf7b85bb81c0")
-		)
-		(pin "2"
-			(uuid "dafd527c-dd78-51a6-9e37-731fa0c40139")
-		)
-		(pin "3"
-			(uuid "25ec372d-1e6c-5349-8947-c58e4060de2e")
-		)
-		(pin "4"
-			(uuid "5c562037-3024-577e-a4f8-02bb5ef2d4fe")
-		)
-		(pin "5"
-			(uuid "175dc0c7-02e9-5b26-ae14-d9946a5f9a3f")
-		)
-		(pin "6"
-			(uuid "bae46334-8e51-50dd-8bf6-98640c281769")
-		)
-		(pin "7"
-			(uuid "2fe6b68f-47cd-58d4-a89d-4ee4d9d18ce6")
-		)
-		(pin "8"
-			(uuid "43a3817b-d530-5fa5-8c81-f03032de4782")
-		)
-		(instances
-			(project "PicoCNT_Rev1.0"
-				(path "/9fb9f14b-73f6-49f8-a5ef-606630fce0b8/7bc5c99c-1cbf-5371-a018-e3a706954105"
-					(reference "CARD1")
 					(unit 1)
 				)
 			)

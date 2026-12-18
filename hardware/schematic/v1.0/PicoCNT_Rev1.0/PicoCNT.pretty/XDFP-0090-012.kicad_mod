@@ -1,0 +1,294 @@
+(footprint "XDFP-0090-012"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(descr "-45℃~+80℃ 2mm Connector and Ejector No Push-Push Standard SD Card With Locating Pins SMD SD Card / Memory Card Connector ROHS")
+	(tags "C7498122 Lian Xin Technology SIM-SMD_LX_XDFP-0090-012 XDFP-0090-012")
+	(property "Reference" "REF**"
+		(at 0 -7.1 0)
+		(layer "F.SilkS")
+		(uuid "b84e0616-7e0b-4d62-bf33-7a418b19bdea")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "~"
+		(at 0 10.7 0)
+		(layer "F.Fab")
+		(uuid "e404c0a7-2a5a-4cbc-afcb-711b6cf232ff")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2309191218_Lian-Xin-Technology-XDFP-0090-012_C7498122.pdf"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "9a95b1bd-1fa7-44ba-81f1-a92f10e9bd59")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" "-45℃~+80℃ 2mm Connector and Ejector No Push-Push Standard SD Card With Locating Pins SMD SD Card / Memory Card Connector ROHS"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "4d7c9700-4991-4b74-bee7-722e9475599e")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "LCSC" "C7498122"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "3fda0174-432b-4dd0-b4dc-3bb5bc4a52c9")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr smd)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_line
+		(start -7.4 -2.869)
+		(end -7.4 3.968826)
+		(stroke
+			(width 0.254)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "5463515c-b7fd-462a-868f-5ee88441f896")
+	)
+	(fp_line
+		(start -7.4 6.631)
+		(end -7.4 9)
+		(stroke
+			(width 0.254)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "35952689-5ca8-402e-b21c-1a2f93c155a4")
+	)
+	(fp_line
+		(start -7.4 9)
+		(end 1 9)
+		(stroke
+			(width 0.254)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "fab42670-4583-47d6-94f7-d00c256f404c")
+	)
+	(fp_line
+		(start 1 9)
+		(end 3.9 9.7)
+		(stroke
+			(width 0.254)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "5af7d325-09f4-4d43-b94d-6d45025c1d2e")
+	)
+	(fp_line
+		(start 2.831 -5.1)
+		(end 3.9 -5.1)
+		(stroke
+			(width 0.254)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "8b3fad3e-248a-4d35-acf2-e17136b3334a")
+	)
+	(fp_line
+		(start 3.9 -5.1)
+		(end 3.9 -4.8)
+		(stroke
+			(width 0.254)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "8ef19cea-2fac-448a-8153-1506fed37760")
+	)
+	(fp_line
+		(start 3.9 -4.8)
+		(end 5.9 -4.8)
+		(stroke
+			(width 0.254)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "5085d2de-4e66-4fd8-a3cf-904c495af001")
+	)
+	(fp_line
+		(start 3.9 9.7)
+		(end 7.5 9.7)
+		(stroke
+			(width 0.254)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "aed6be85-2315-4db2-96eb-1168483a4a7d")
+	)
+	(fp_line
+		(start 7.5 3.968826)
+		(end 7.5 -3.3)
+		(stroke
+			(width 0.254)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "983296fe-833d-441a-8687-73092b25d29c")
+	)
+	(fp_line
+		(start 7.5 9.7)
+		(end 7.5 6.631)
+		(stroke
+			(width 0.254)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "b7809061-1fa4-46b5-ae8b-e4bb928d1fdd")
+	)
+	(fp_circle
+		(center -4.95 5.7)
+		(end -4.75 5.7)
+		(stroke
+			(width 0.4)
+			(type solid)
+		)
+		(fill yes)
+		(layer "F.Fab")
+		(uuid "0373d036-1f1b-46d0-af77-4445021d5e3d")
+	)
+	(fp_circle
+		(center 3.05 5.7)
+		(end 3.25 5.7)
+		(stroke
+			(width 0.4)
+			(type solid)
+		)
+		(fill yes)
+		(layer "F.Fab")
+		(uuid "2b8f8a84-e49d-46ec-b2b4-e8825d192bab")
+	)
+	(pad "" np_thru_hole circle
+		(at -4.95 5.7)
+		(size 1 1)
+		(drill 1)
+		(layers "*.Cu" "*.Mask")
+		(uuid "1ea0b06f-5c15-457f-bf37-6a01b5ff8b72")
+	)
+	(pad "" np_thru_hole circle
+		(at 3.05 5.7)
+		(size 1 1)
+		(drill 1)
+		(layers "*.Cu" "*.Mask")
+		(uuid "6190cb9c-d749-484a-b555-a201786ab535")
+	)
+	(pad "1" smd rect
+		(at 2.25 -5.3)
+		(size 0.7 1.6)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "84f0096f-8ef9-436e-8ae3-61588ab0e128")
+	)
+	(pad "2" smd rect
+		(at 1.149858 -5.3)
+		(size 0.7 1.6)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "d62f843e-2492-422a-9d76-4637b6e81636")
+	)
+	(pad "3" smd rect
+		(at 0.05 -5.3)
+		(size 0.7 1.6)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "48caba93-913c-4e24-b739-addcfd145c82")
+	)
+	(pad "4" smd rect
+		(at -1.05 -5.3)
+		(size 0.7 1.6)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "30bfa5cd-c1ed-4e0c-985f-ec3340590f12")
+	)
+	(pad "5" smd rect
+		(at -2.15 -5.3)
+		(size 0.7 1.6)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "1b00287a-dc70-4efe-b296-635c756d9972")
+	)
+	(pad "6" smd rect
+		(at -3.25 -5.3)
+		(size 0.7 1.6)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "e4b5fa94-2438-4a32-9c00-901d956bbd3f")
+	)
+	(pad "7" smd rect
+		(at -4.35 -5.3)
+		(size 0.7 1.6)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "dbacb23a-53c2-45f9-96b0-0577799c7db6")
+	)
+	(pad "8" smd rect
+		(at -5.45 -5.3)
+		(size 0.7 1.6)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "8d7471c4-51ab-4939-a1d3-417e94464345")
+	)
+	(pad "9" smd rect
+		(at -6.55 -5.3)
+		(size 0.7 1.6)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "b1748aeb-283f-48f9-af06-5f52e282d53b")
+	)
+	(pad "10" smd rect
+		(at -7.75 -4 180)
+		(size 1.2 1.8)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "2500043a-c387-40a3-8751-a3b29adf5782")
+	)
+	(pad "10" smd rect
+		(at -7.75 5.3 180)
+		(size 1.2 2.2)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "f6140810-252d-4b0c-9727-1f98ee91d5f6")
+	)
+	(pad "10" smd rect
+		(at 6.850126 -4.25 90)
+		(size 1.5 1.6)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "79aaeb6b-d02c-4dc6-8586-23c9eafdb603")
+	)
+	(pad "10" smd rect
+		(at 7.75 5.3 180)
+		(size 1.2 2.2)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "3bc4725d-2d82-422f-b4c9-228f8347fa3d")
+	)
+	(embedded_fonts no)
+	(model "${KIPRJMOD}/PicoCNT.3dshapes/XDFP-0090-012.wrl"
+		(offset
+			(xyz -29.425 -9.5995 5.751862)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz -0 -0 -0)
+		)
+	)
+)
