@@ -1,0 +1,163 @@
+(footprint "TPS7A2030PDBVR"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(descr "-40℃~+125℃@(Tj) 1 10uVrms 140mV@(300mA) 300mA 3V 6V 8.5uA 92dB@(1kHz) Fixed Over Current Protection、Short Circuit Protection、Thermal shutdown、Enable control、Input under-voltage protection、Output discharge、Built-in soft-start Positive SOT-23-5 Voltage Regulators - Linear, Low Drop Out (LDO) Regulators ROHS")
+	(tags "C963429 TPS7A2030PDBVR TSOT-23-5_L2.9-W1.6-P0.95-LS2.8-BR Texas Instruments")
+	(property "Reference" "REF**"
+		(at 0 -2.609 0)
+		(layer "F.SilkS")
+		(uuid "d0fbf455-4d08-4051-b835-d7c7e2fe1ae5")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "~"
+		(at 0 2.609 0)
+		(layer "F.Fab")
+		(uuid "9da9982d-cf6d-4732-95a6-6008707bdedc")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2302221730_Texas-Instruments-TPS7A2030PDBVR_C963429.pdf"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "c1f29f89-d907-4962-97a6-53ee1ba2e1cf")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" "-40℃~+125℃@(Tj) 1 10uVrms 140mV@(300mA) 300mA 3V 6V 8.5uA 92dB@(1kHz) Fixed Over Current Protection、Short Circuit Protection、Thermal shutdown、Enable control、Input under-voltage protection、Output discharge、Built-in soft-start Positive SOT-23-5 Voltage Regulators - Linear, Low Drop Out (LDO) Regulators ROHS"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "bdcca1b7-12e4-4fcc-83d3-df257337fa44")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "LCSC" "C963429"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "a599a2f6-f304-4385-b457-40a98f78a7a2")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr smd)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_line
+		(start -0.966 0.433)
+		(end -0.966 -0.451)
+		(stroke
+			(width 0.254)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "587e8e8e-b2c1-4cff-ba1f-0910b220d29e")
+	)
+	(fp_line
+		(start -0.806 -1.609)
+		(end 0.794 -1.609)
+		(stroke
+			(width 0.254)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "c9744148-e864-4601-a6e9-e8d8d8af6c33")
+	)
+	(fp_line
+		(start -0.766 1.609)
+		(end 0.774 1.609)
+		(stroke
+			(width 0.254)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "6224fefc-bc66-432c-9ea5-d5d875b5ae23")
+	)
+	(fp_circle
+		(center 1.456 1.589)
+		(end 1.52 1.589)
+		(stroke
+			(width 0.254)
+			(type solid)
+		)
+		(fill yes)
+		(layer "F.SilkS")
+		(uuid "b591d737-f84c-488d-8d42-94f757309498")
+	)
+	(fp_circle
+		(center 1.38 1.57988)
+		(end 1.505 1.57988)
+		(stroke
+			(width 0.25)
+			(type solid)
+		)
+		(fill yes)
+		(layer "F.Fab")
+		(uuid "b3925583-9a72-4b14-be2e-d323cee4e016")
+	)
+	(fp_rect (start -2 -1.95) (end 2 1.95) (stroke (width 0.05) (type solid)) (fill none) (layer "F.CrtYd"))
+  (pad "1" smd rect
+		(at 1.2 0.951)
+		(size 1 0.6)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "a42ba6ed-c56f-4164-8291-74cc13c1c167")
+	)
+	(pad "2" smd rect
+		(at 1.2 0.001)
+		(size 1 0.6)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "a7f5c6b8-1a40-47e6-8682-49d7f0c47965")
+	)
+	(pad "3" smd rect
+		(at 1.2 -0.951)
+		(size 1 0.6)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "b1773c5f-214e-4c67-a2b5-6b217d65b913")
+	)
+	(pad "4" smd rect
+		(at -1.2 -0.951 180)
+		(size 1 0.6)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "943d0d44-069b-4b4a-9ad8-590da0ebc628")
+	)
+	(pad "5" smd rect
+		(at -1.2 0.949 180)
+		(size 1 0.6)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "21b6a002-8952-49aa-b80b-54c411cfc105")
+	)
+	(embedded_fonts no)
+	(model "${KIPRJMOD}/PicoCNT.3dshapes/TPS7A2030PDBVR.step"
+		(offset
+			(xyz 0 0 -0.0508)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 -180)
+		)
+	)
+)

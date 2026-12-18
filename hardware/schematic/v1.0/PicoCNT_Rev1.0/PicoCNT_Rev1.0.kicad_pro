@@ -240,7 +240,7 @@
       "internal_id": "",
       "mfg": "",
       "mpn": "",
-      "sch_revision": ""
+      "sch_revision": "1.0-FE3"
     },
     "layer_pairs": [],
     "layer_presets": [],
@@ -661,24 +661,48 @@
       "PicoCNT_Rev1.0"
     ],
     [
-      "6f0a3da0-42ac-53b2-b3e2-7c939ec1213c",
-      "02  MCU"
+      "912c4d59-b41e-5272-aef8-e9a668dab668",
+      "02  Input A"
     ],
     [
-      "4c52261b-5744-5420-be63-d519b506a0c8",
-      "03  Counter A"
+      "c3fb77fb-d03e-5c87-a9bb-6c67cb88bee9",
+      "03  Input B"
     ],
     [
-      "1bc9d33a-4939-5f34-a175-9022771f3e88",
-      "04  Counter B"
+      "99704d4e-8257-5959-bfba-bbd9febecd16",
+      "04  Counter A"
     ],
     [
-      "86ba86f3-9d05-58a5-afe6-4d185606c9f1",
-      "05  GNSS + DAC"
+      "d118eb8f-d70c-543e-a74b-39f52d1c1c83",
+      "05  Counter B"
     ],
     [
-      "723949d4-9725-5a93-9dce-82012d9a2810",
-      "06  Clock"
+      "cba6d16b-f3f7-5552-8a0b-2cacbbb064c5",
+      "06  MCU"
+    ],
+    [
+      "b2eb30af-bb1b-5925-acc5-17f22177dc3f",
+      "07  GNSS + DAC"
+    ],
+    [
+      "37de6c3a-089a-5fb7-9553-cf7fbb53fb02",
+      "08  Clock"
+    ],
+    [
+      "8278aa7b-1585-55ed-ae31-695fa48f3f2e",
+      "09  External"
+    ],
+    [
+      "6763633d-eae8-5490-82cf-09106a896162",
+      "10  Display"
+    ],
+    [
+      "7bc5c99c-1cbf-5371-a018-e3a706954105",
+      "11  Storage + USB"
+    ],
+    [
+      "c1fa4d25-8291-591e-912e-cecdd5e1a383",
+      "12  Power"
     ]
   ],
   "text_variables": {},

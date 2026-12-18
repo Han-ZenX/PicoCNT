@@ -1,0 +1,2881 @@
+(kicad_sch
+	(version 20260306)
+	(generator "eeschema")
+	(generator_version "10.0")
+	(uuid "f0a6c0e4-600d-59fc-b519-3478c94e673b")
+	(paper "A4")
+	(title_block
+		(title "存储与 USB    /    CARD1 与 U1")
+		(date "2026-12-15")
+		(rev "1.0-RE1")
+		(company "PicoCNT   /   tinyGTC   v0.2.8")
+		(comment 1 "Optical reconstruction  /  Open pins unresolved  /  Not for fabrication")
+	)
+	(lib_symbols
+		(symbol "ZC412:D_POS"
+			(pin_names
+				(offset 0.9)
+			)
+			(exclude_from_sim no)
+			(in_bom no)
+			(on_board no)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "D"
+				(at 0 5.08 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "D_POS"
+				(at 0 -5.08 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "ZC412 v0.2.8 / optical reconstruction"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "D_POS_0_1"
+				(rectangle
+					(start -3.81 2.54)
+					(end 3.81 -2.54)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+			)
+			(symbol "D_POS_1_1"
+				(pin passive line
+					(at -7.62 0 0)
+					(length 3.81)
+					(name "~"
+						(effects
+							(font
+								(size 1.14 1.14)
+							)
+						)
+					)
+					(number "L"
+						(effects
+							(font
+								(size 1.06 1.06)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 7.62 0 180)
+					(length 3.81)
+					(name "~"
+						(effects
+							(font
+								(size 1.14 1.14)
+							)
+						)
+					)
+					(number "R"
+						(effects
+							(font
+								(size 1.06 1.06)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "ZC412:PAD4"
+			(pin_names
+				(offset 0.9)
+			)
+			(exclude_from_sim no)
+			(in_bom no)
+			(on_board no)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "U"
+				(at 0 6.35 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "PAD4"
+				(at 0 -6.35 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "ZC412 v0.2.8 / optical reconstruction"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "PAD4_0_1"
+				(rectangle
+					(start -7.62 3.81)
+					(end 7.62 -3.81)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+			)
+			(symbol "PAD4_1_1"
+				(pin passive line
+					(at -11.43 1.27 0)
+					(length 3.81)
+					(name "~"
+						(effects
+							(font
+								(size 1.14 1.14)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.06 1.06)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -11.43 -1.27 0)
+					(length 3.81)
+					(name "~"
+						(effects
+							(font
+								(size 1.14 1.14)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.06 1.06)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 11.43 -1.27 180)
+					(length 3.81)
+					(name "~"
+						(effects
+							(font
+								(size 1.14 1.14)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.06 1.06)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 11.43 1.27 180)
+					(length 3.81)
+					(name "~"
+						(effects
+							(font
+								(size 1.14 1.14)
+							)
+						)
+					)
+					(number "4"
+						(effects
+							(font
+								(size 1.06 1.06)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "ZC412:PAD5"
+			(pin_names
+				(offset 0.9)
+			)
+			(exclude_from_sim no)
+			(in_bom no)
+			(on_board no)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "U"
+				(at 0 7.62 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "PAD5"
+				(at 0 -7.62 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "ZC412 v0.2.8 / optical reconstruction"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "PAD5_0_1"
+				(rectangle
+					(start -7.62 5.08)
+					(end 7.62 -5.08)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+			)
+			(symbol "PAD5_1_1"
+				(pin passive line
+					(at -11.43 2.54 0)
+					(length 3.81)
+					(name "~"
+						(effects
+							(font
+								(size 1.14 1.14)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.06 1.06)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -11.43 0 0)
+					(length 3.81)
+					(name "~"
+						(effects
+							(font
+								(size 1.14 1.14)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.06 1.06)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -11.43 -2.54 0)
+					(length 3.81)
+					(name "~"
+						(effects
+							(font
+								(size 1.14 1.14)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.06 1.06)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 11.43 -1.27 180)
+					(length 3.81)
+					(name "~"
+						(effects
+							(font
+								(size 1.14 1.14)
+							)
+						)
+					)
+					(number "4"
+						(effects
+							(font
+								(size 1.06 1.06)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 11.43 1.27 180)
+					(length 3.81)
+					(name "~"
+						(effects
+							(font
+								(size 1.14 1.14)
+							)
+						)
+					)
+					(number "5"
+						(effects
+							(font
+								(size 1.06 1.06)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "ZC412:Photo_C"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0.254)
+			)
+			(exclude_from_sim no)
+			(in_bom no)
+			(on_board no)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "C"
+				(at 0.635 2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Value" "C"
+				(at 0.635 -2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Footprint" ""
+				(at 0.9652 -3.81 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "Photo_C_0_1"
+				(polyline
+					(pts
+						(xy -2.032 0.762) (xy 2.032 0.762)
+					)
+					(stroke
+						(width 0.508)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -2.032 -0.762) (xy 2.032 -0.762)
+					)
+					(stroke
+						(width 0.508)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "Photo_C_1_1"
+				(pin passive line
+					(at 0 3.81 270)
+					(length 2.794)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -3.81 90)
+					(length 2.794)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "ZC412:Photo_L"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 1.016)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom no)
+			(on_board no)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "L"
+				(at -1.27 0 90)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "L"
+				(at 1.905 0 90)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "Photo_L_0_1"
+				(arc
+					(start 0 2.54)
+					(mid 0.6323 1.905)
+					(end 0 1.27)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(arc
+					(start 0 1.27)
+					(mid 0.6323 0.635)
+					(end 0 0)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(arc
+					(start 0 0)
+					(mid 0.6323 -0.635)
+					(end 0 -1.27)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(arc
+					(start 0 -1.27)
+					(mid 0.6323 -1.905)
+					(end 0 -2.54)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "Photo_L_1_1"
+				(pin passive line
+					(at 0 3.81 270)
+					(length 1.27)
+					(name "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -3.81 90)
+					(length 1.27)
+					(name "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "ZC412:Photo_R"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+			)
+			(exclude_from_sim no)
+			(in_bom no)
+			(on_board no)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "R"
+				(at 2.032 0 90)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "R"
+				(at 0 0 90)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at -1.778 0 90)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "Photo_R_0_1"
+				(rectangle
+					(start -1.016 -2.54)
+					(end 1.016 2.54)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "Photo_R_1_1"
+				(pin passive line
+					(at 0 3.81 270)
+					(length 1.27)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -3.81 90)
+					(length 1.27)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "ZC412:SD_CONTACT"
+			(pin_names
+				(offset 0.9)
+			)
+			(exclude_from_sim no)
+			(in_bom no)
+			(on_board no)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "CARD"
+				(at 0 13.97 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "SD_CONTACT"
+				(at 0 -13.97 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "ZC412 v0.2.8 / optical reconstruction"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "SD_CONTACT_0_1"
+				(rectangle
+					(start -15.24 11.43)
+					(end 15.24 -11.43)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+			)
+			(symbol "SD_CONTACT_1_1"
+				(pin passive line
+					(at -19.05 8.89 0)
+					(length 3.81)
+					(name "DAT2"
+						(effects
+							(font
+								(size 1.14 1.14)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.06 1.06)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -19.05 6.35 0)
+					(length 3.81)
+					(name "CD/DAT3"
+						(effects
+							(font
+								(size 1.14 1.14)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.06 1.06)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -19.05 3.81 0)
+					(length 3.81)
+					(name "CMD"
+						(effects
+							(font
+								(size 1.14 1.14)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.06 1.06)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -19.05 1.27 0)
+					(length 3.81)
+					(name "VDD"
+						(effects
+							(font
+								(size 1.14 1.14)
+							)
+						)
+					)
+					(number "4"
+						(effects
+							(font
+								(size 1.06 1.06)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -19.05 -1.27 0)
+					(length 3.81)
+					(name "CLK"
+						(effects
+							(font
+								(size 1.14 1.14)
+							)
+						)
+					)
+					(number "5"
+						(effects
+							(font
+								(size 1.06 1.06)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -19.05 -3.81 0)
+					(length 3.81)
+					(name "VSS"
+						(effects
+							(font
+								(size 1.14 1.14)
+							)
+						)
+					)
+					(number "6"
+						(effects
+							(font
+								(size 1.06 1.06)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -19.05 -6.35 0)
+					(length 3.81)
+					(name "DAT0"
+						(effects
+							(font
+								(size 1.14 1.14)
+							)
+						)
+					)
+					(number "7"
+						(effects
+							(font
+								(size 1.06 1.06)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -19.05 -8.89 0)
+					(length 3.81)
+					(name "DAT1"
+						(effects
+							(font
+								(size 1.14 1.14)
+							)
+						)
+					)
+					(number "8"
+						(effects
+							(font
+								(size 1.06 1.06)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "ZC412:USB_C"
+			(pin_names
+				(offset 0.9)
+			)
+			(exclude_from_sim no)
+			(in_bom no)
+			(on_board no)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "U"
+				(at 0 13.97 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "USB_C"
+				(at 0 -13.97 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "ZC412 v0.2.8 / optical reconstruction"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "USB_C_0_1"
+				(rectangle
+					(start -13.97 11.43)
+					(end 13.97 -11.43)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+			)
+			(symbol "USB_C_1_1"
+				(pin passive line
+					(at -17.78 8.89 0)
+					(length 3.81)
+					(name "~"
+						(effects
+							(font
+								(size 1.14 1.14)
+							)
+						)
+					)
+					(number "A1"
+						(effects
+							(font
+								(size 1.06 1.06)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -17.78 6.35 0)
+					(length 3.81)
+					(name "~"
+						(effects
+							(font
+								(size 1.14 1.14)
+							)
+						)
+					)
+					(number "A4"
+						(effects
+							(font
+								(size 1.06 1.06)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -17.78 3.81 0)
+					(length 3.81)
+					(name "~"
+						(effects
+							(font
+								(size 1.14 1.14)
+							)
+						)
+					)
+					(number "A5"
+						(effects
+							(font
+								(size 1.06 1.06)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -17.78 1.27 0)
+					(length 3.81)
+					(name "~"
+						(effects
+							(font
+								(size 1.14 1.14)
+							)
+						)
+					)
+					(number "A6"
+						(effects
+							(font
+								(size 1.06 1.06)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -17.78 -1.27 0)
+					(length 3.81)
+					(name "~"
+						(effects
+							(font
+								(size 1.14 1.14)
+							)
+						)
+					)
+					(number "A7"
+						(effects
+							(font
+								(size 1.06 1.06)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -17.78 -3.81 0)
+					(length 3.81)
+					(name "~"
+						(effects
+							(font
+								(size 1.14 1.14)
+							)
+						)
+					)
+					(number "A8"
+						(effects
+							(font
+								(size 1.06 1.06)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -17.78 -6.35 0)
+					(length 3.81)
+					(name "~"
+						(effects
+							(font
+								(size 1.14 1.14)
+							)
+						)
+					)
+					(number "A9"
+						(effects
+							(font
+								(size 1.06 1.06)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -17.78 -8.89 0)
+					(length 3.81)
+					(name "~"
+						(effects
+							(font
+								(size 1.14 1.14)
+							)
+						)
+					)
+					(number "A12"
+						(effects
+							(font
+								(size 1.06 1.06)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 17.78 -8.89 180)
+					(length 3.81)
+					(name "~"
+						(effects
+							(font
+								(size 1.14 1.14)
+							)
+						)
+					)
+					(number "B1"
+						(effects
+							(font
+								(size 1.06 1.06)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 17.78 -6.35 180)
+					(length 3.81)
+					(name "~"
+						(effects
+							(font
+								(size 1.14 1.14)
+							)
+						)
+					)
+					(number "B4"
+						(effects
+							(font
+								(size 1.06 1.06)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 17.78 -3.81 180)
+					(length 3.81)
+					(name "~"
+						(effects
+							(font
+								(size 1.14 1.14)
+							)
+						)
+					)
+					(number "B5"
+						(effects
+							(font
+								(size 1.06 1.06)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 17.78 -1.27 180)
+					(length 3.81)
+					(name "~"
+						(effects
+							(font
+								(size 1.14 1.14)
+							)
+						)
+					)
+					(number "B6"
+						(effects
+							(font
+								(size 1.06 1.06)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 17.78 1.27 180)
+					(length 3.81)
+					(name "~"
+						(effects
+							(font
+								(size 1.14 1.14)
+							)
+						)
+					)
+					(number "B7"
+						(effects
+							(font
+								(size 1.06 1.06)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 17.78 3.81 180)
+					(length 3.81)
+					(name "~"
+						(effects
+							(font
+								(size 1.14 1.14)
+							)
+						)
+					)
+					(number "B8"
+						(effects
+							(font
+								(size 1.06 1.06)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 17.78 6.35 180)
+					(length 3.81)
+					(name "~"
+						(effects
+							(font
+								(size 1.14 1.14)
+							)
+						)
+					)
+					(number "B9"
+						(effects
+							(font
+								(size 1.06 1.06)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 17.78 8.89 180)
+					(length 3.81)
+					(name "~"
+						(effects
+							(font
+								(size 1.14 1.14)
+							)
+						)
+					)
+					(number "B12"
+						(effects
+							(font
+								(size 1.06 1.06)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+	)
+	(text "PicoCNT   /   REV 1.0     •     ZC412   /   RE1"
+		(exclude_from_sim no)
+		(at 279.4 17.78 0)
+		(effects
+			(font
+				(size 1.2 1.2)
+				(bold yes)
+				(color 0 111 109 1)
+			)
+			(justify right)
+		)
+		(uuid "01cf95fe-3467-5678-9856-faf1d2dc216c")
+	)
+	(text "S2VH 与 U18 的 S5VH 顶标不同。"
+		(exclude_from_sim no)
+		(at 17.78 114.808 0)
+		(effects
+			(font
+				(size 1.37 1.37)
+				(color 62 91 107 1)
+			)
+			(justify left)
+		)
+		(uuid "08a4aea3-10cf-500b-9887-0df6d988e00f")
+	)
+	(text "03    /    存储边界与主控接口"
+		(exclude_from_sim no)
+		(at 16.51 140.97 0)
+		(effects
+			(font
+				(size 1.52 1.52)
+				(bold yes)
+				(color 0 111 109 1)
+			)
+			(justify left)
+		)
+		(uuid "0b4d7d66-9131-5b3c-8553-ccb7caa45263")
+	)
+	(text "板上可定位 CARD1。未见足以确认独立 Flash 料号的证据，不添加外置 Flash。"
+		(exclude_from_sim no)
+		(at 17.78 149.86 0)
+		(effects
+			(font
+				(size 1.37 1.37)
+				(color 62 91 107 1)
+			)
+			(justify left)
+		)
+		(uuid "23ce34ef-bc66-564a-b7d1-cf4b9619af59")
+	)
+	(text "视频   02:31–02:38    /    空脚待查     ·     ? 表示未知     ·     TMP 为临时索引"
+		(exclude_from_sim no)
+		(at 16.51 187.96 0)
+		(effects
+			(font
+				(size 1.15 1.15)
+				(color 62 91 107 1)
+			)
+			(justify left)
+		)
+		(uuid "2bd677d7-f680-5daa-a89c-1e9c9522003d")
+	)
+	(text "11   /   存储与 USB    /    CARD1 与 U1"
+		(exclude_from_sim no)
+		(at 16.51 17.78 0)
+		(effects
+			(font
+				(size 2.2 2.2)
+				(bold yes)
+				(color 25 60 86 1)
+			)
+			(justify left)
+		)
+		(uuid "443cb9fc-0283-5cd1-84a5-58ce4775fdf3")
+	)
+	(text "02    /    U1    ·    USB Type-C"
+		(exclude_from_sim no)
+		(at 151.13 30.48 0)
+		(effects
+			(font
+				(size 1.52 1.52)
+				(bold yes)
+				(color 0 111 109 1)
+			)
+			(justify left)
+		)
+		(uuid "5a232642-7b04-5637-83a1-f3e3dd6aa065")
+	)
+	(text "测量记录、截图、校正表属于文件功能。USB 命令、日志和 GNSS 数据属于逻辑端口，不能据此推定物理布线。"
+		(exclude_from_sim no)
+		(at 17.78 155.829 0)
+		(effects
+			(font
+				(size 1.37 1.37)
+				(color 62 91 107 1)
+			)
+			(justify left)
+		)
+		(uuid "8643e691-157e-52cb-9a83-303a94a42859")
+	)
+	(text "U1 下方的 U2、CN1 与 LED1 见第 12 页。"
+		(exclude_from_sim no)
+		(at 17.78 161.798 0)
+		(effects
+			(font
+				(size 1.37 1.37)
+				(color 62 91 107 1)
+			)
+			(justify left)
+		)
+		(uuid "8838ef8f-d279-5c56-b4ae-7ddb2107e90a")
+	)
+	(text "插座焊盘编号、内部并脚、外壳与 D1 引脚均待验证。"
+		(exclude_from_sim no)
+		(at 152.4 126.619 0)
+		(effects
+			(font
+				(size 1.37 1.37)
+				(color 62 91 107 1)
+			)
+			(justify left)
+		)
+		(uuid "a8fe1d54-3712-5df1-820b-a403a2ac52a8")
+	)
+	(text "按卡片的 8 个标准触点记录，卡座检测脚及外壳未编号。"
+		(exclude_from_sim no)
+		(at 17.78 102.87 0)
+		(effects
+			(font
+				(size 1.37 1.37)
+				(color 62 91 107 1)
+			)
+			(justify left)
+		)
+		(uuid "b5a0ac68-389b-512a-a917-3810b68f9be4")
+	)
+	(text "U1 是 USB-C 插座。符号按接口面列出 USB 2.0 触点。"
+		(exclude_from_sim no)
+		(at 152.4 120.65 0)
+		(effects
+			(font
+				(size 1.37 1.37)
+				(color 62 91 107 1)
+			)
+			(justify left)
+		)
+		(uuid "c67d84aa-16f4-54f8-bfeb-1b9dcf5071e1")
+	)
+	(text "U30 与 L8 位于卡座旁。供电去向及 SDIO / SPI 方式待核。"
+		(exclude_from_sim no)
+		(at 17.78 108.839 0)
+		(effects
+			(font
+				(size 1.37 1.37)
+				(color 62 91 107 1)
+			)
+			(justify left)
+		)
+		(uuid "f501294a-359f-5604-9ed1-82dd7ae548b5")
+	)
+	(text "01    /    CARD1    ·    microSD 触点"
+		(exclude_from_sim no)
+		(at 16.51 30.48 0)
+		(effects
+			(font
+				(size 1.52 1.52)
+				(bold yes)
+				(color 0 111 109 1)
+			)
+			(justify left)
+		)
+		(uuid "fd27124a-9b20-5c6c-9dae-3fab7ce633c5")
+	)
+	(polyline
+		(pts
+			(xy 16.51 144.145) (xy 279.4 144.145)
+		)
+		(stroke
+			(width 0.2)
+			(type solid)
+			(color 155 179 185 1)
+		)
+		(uuid "1107826f-c545-5295-a396-f6b02a86878f")
+	)
+	(polyline
+		(pts
+			(xy 16.51 33.655) (xy 143.51 33.655)
+		)
+		(stroke
+			(width 0.2)
+			(type solid)
+			(color 155 179 185 1)
+		)
+		(uuid "3ae3c4d6-0b9b-52c5-aebb-34f114a59cc7")
+	)
+	(polyline
+		(pts
+			(xy 16.51 181.61) (xy 171.45 181.61)
+		)
+		(stroke
+			(width 0.2)
+			(type solid)
+			(color 155 179 185 1)
+		)
+		(uuid "4e516009-1d0d-5ec8-9006-153bc02dbedc")
+	)
+	(polyline
+		(pts
+			(xy 16.51 22.86) (xy 279.4 22.86)
+		)
+		(stroke
+			(width 0.48)
+			(type solid)
+			(color 0 111 109 1)
+		)
+		(uuid "9b1dbac0-901b-5009-9365-c15447379156")
+	)
+	(polyline
+		(pts
+			(xy 151.13 33.655) (xy 279.4 33.655)
+		)
+		(stroke
+			(width 0.2)
+			(type solid)
+			(color 155 179 185 1)
+		)
+		(uuid "e983f7f2-3ff7-5d30-baee-83dfcceede73")
+	)
+	(symbol
+		(lib_id "ZC412:Photo_R")
+		(at 190.5 104.14 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "2934c98d-6d12-569d-8e84-5c23de3e2d2f")
+		(property "Reference" "R2"
+			(at 193.04 102.87 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.16 1.16)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "?"
+			(at 193.04 105.41 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.13 1.13)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 190.5 104.14 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 190.5 104.14 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 190.5 104.14 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Evidence" "02:31–02:38"
+			(at 190.5 104.14 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Identification" "数值待测"
+			(at 190.5 104.14 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "PCB marking" "R2"
+			(at 190.5 104.14 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "c714c42c-bcb7-5c90-901a-c8a311f77b89")
+		)
+		(pin "2"
+			(uuid "2bf0cf8f-44b6-5468-a9bd-b272b26c490f")
+		)
+		(instances
+			(project "PicoCNT_Rev1.0"
+				(path "/9fb9f14b-73f6-49f8-a5ef-606630fce0b8/7bc5c99c-1cbf-5371-a018-e3a706954105"
+					(reference "R2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "ZC412:PAD4")
+		(at 241.3 59.69 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "510e9fc0-61d4-5bfe-ac51-370c9bfff864")
+		(property "Reference" "D1"
+			(at 241.3 52.07 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.16 1.16)
+				)
+			)
+		)
+		(property "Value" "R05"
+			(at 241.3 67.31 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.13 1.13)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 241.3 59.69 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 241.3 59.69 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "ZC412 v0.2.8 / optical reconstruction"
+			(at 241.3 59.69 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Evidence" "02:31–02:38"
+			(at 241.3 59.69 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Identification" "顶标待核"
+			(at 241.3 59.69 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "PCB marking" "R05"
+			(at 241.3 59.69 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "bc90f4c9-5299-5f5f-be68-7d47e725c28e")
+		)
+		(pin "2"
+			(uuid "4562ed33-9adf-58c2-90ca-97adccbe3bac")
+		)
+		(pin "3"
+			(uuid "9d4ea02d-8328-5e3c-bea6-84864b12cc74")
+		)
+		(pin "4"
+			(uuid "5e56cc01-684e-5d16-a9ab-d904928b6f8a")
+		)
+		(instances
+			(project "PicoCNT_Rev1.0"
+				(path "/9fb9f14b-73f6-49f8-a5ef-606630fce0b8/7bc5c99c-1cbf-5371-a018-e3a706954105"
+					(reference "D1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "ZC412:Photo_C")
+		(at 123.19 82.55 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "525dee56-b668-504e-b96d-e5282dcef07c")
+		(property "Reference" "C14"
+			(at 125.73 81.28 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.16 1.16)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "?"
+			(at 125.73 83.82 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.13 1.13)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 123.19 82.55 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 123.19 82.55 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 123.19 82.55 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Evidence" "02:31–02:38"
+			(at 123.19 82.55 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Identification" "数值待测"
+			(at 123.19 82.55 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "PCB marking" "C14"
+			(at 123.19 82.55 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "af409b8e-3835-5393-b36a-29b3c10d1b3c")
+		)
+		(pin "2"
+			(uuid "e7aa3a1c-8232-5735-9c71-6a751c241277")
+		)
+		(instances
+			(project "PicoCNT_Rev1.0"
+				(path "/9fb9f14b-73f6-49f8-a5ef-606630fce0b8/7bc5c99c-1cbf-5371-a018-e3a706954105"
+					(reference "C14")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "ZC412:PAD5")
+		(at 93.98 57.15 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "68c7dde4-2881-5d2b-88b0-1044405e54d7")
+		(property "Reference" "U30"
+			(at 93.98 48.26 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.16 1.16)
+				)
+			)
+		)
+		(property "Value" "S2VH"
+			(at 93.98 66.04 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.13 1.13)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 93.98 57.15 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 93.98 57.15 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "ZC412 v0.2.8 / optical reconstruction"
+			(at 93.98 57.15 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Evidence" "02:31–02:38"
+			(at 93.98 57.15 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Identification" "顶标"
+			(at 93.98 57.15 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "PCB marking" "S2VH"
+			(at 93.98 57.15 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "a5310a30-7d06-5073-affd-aaa7733eef95")
+		)
+		(pin "2"
+			(uuid "4f8fa2f9-74b9-5136-b680-da8686b844f2")
+		)
+		(pin "3"
+			(uuid "61c935d0-51be-5521-9b14-dfc49bc41ecf")
+		)
+		(pin "4"
+			(uuid "96cdc640-d66d-56df-bfe0-63bee2d6e5ea")
+		)
+		(pin "5"
+			(uuid "f33efd9b-1094-5157-903c-db874b20f852")
+		)
+		(instances
+			(project "PicoCNT_Rev1.0"
+				(path "/9fb9f14b-73f6-49f8-a5ef-606630fce0b8/7bc5c99c-1cbf-5371-a018-e3a706954105"
+					(reference "U30")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "ZC412:Photo_L")
+		(at 77.47 82.55 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "74548338-27db-5760-a212-7b8c1af80fb8")
+		(property "Reference" "L8"
+			(at 80.01 81.28 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.16 1.16)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "?"
+			(at 80.01 83.82 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.13 1.13)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 77.47 82.55 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 77.47 82.55 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 77.47 82.55 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Evidence" "02:31–02:38"
+			(at 77.47 82.55 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Identification" "数值待测"
+			(at 77.47 82.55 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "PCB marking" "L8"
+			(at 77.47 82.55 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "185a1037-7fae-5390-9f0a-83821e40d024")
+		)
+		(pin "2"
+			(uuid "bab11faa-d67e-5ba6-9eaa-7ae9f63ecd90")
+		)
+		(instances
+			(project "PicoCNT_Rev1.0"
+				(path "/9fb9f14b-73f6-49f8-a5ef-606630fce0b8/7bc5c99c-1cbf-5371-a018-e3a706954105"
+					(reference "L8")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "ZC412:Photo_R")
+		(at 168.91 104.14 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "a66864d4-d440-51aa-a682-0c65065e9122")
+		(property "Reference" "R1"
+			(at 171.45 102.87 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.16 1.16)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "?"
+			(at 171.45 105.41 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.13 1.13)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 168.91 104.14 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 168.91 104.14 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 168.91 104.14 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Evidence" "02:31–02:38"
+			(at 168.91 104.14 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Identification" "数值待测"
+			(at 168.91 104.14 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "PCB marking" "R1"
+			(at 168.91 104.14 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "ae2fecfe-b7e1-5ad5-9eb9-52ddbdfc9f9b")
+		)
+		(pin "2"
+			(uuid "8b99ebd6-7bdf-5af4-bcff-dba58e35ecf6")
+		)
+		(instances
+			(project "PicoCNT_Rev1.0"
+				(path "/9fb9f14b-73f6-49f8-a5ef-606630fce0b8/7bc5c99c-1cbf-5371-a018-e3a706954105"
+					(reference "R1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "ZC412:D_POS")
+		(at 241.3 88.9 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "d6e558b8-9b12-527e-9dd6-66efdec575a9")
+		(property "Reference" "D4"
+			(at 241.3 82.55 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.16 1.16)
+				)
+			)
+		)
+		(property "Value" "?"
+			(at 241.3 95.25 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.13 1.13)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 241.3 88.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 241.3 88.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "ZC412 v0.2.8 / optical reconstruction"
+			(at 241.3 88.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Evidence" "02:31–02:38"
+			(at 241.3 88.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Identification" "极性待核"
+			(at 241.3 88.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "PCB marking" "?"
+			(at 241.3 88.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "L"
+			(uuid "ad75e7e0-a692-5b08-8364-a29363a91e37")
+		)
+		(pin "R"
+			(uuid "25930ee0-890f-5588-9b13-54781f592927")
+		)
+		(instances
+			(project "PicoCNT_Rev1.0"
+				(path "/9fb9f14b-73f6-49f8-a5ef-606630fce0b8/7bc5c99c-1cbf-5371-a018-e3a706954105"
+					(reference "D4")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "ZC412:Photo_C")
+		(at 100.33 82.55 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "e3508469-fbc4-58b5-9340-2768477f8e7b")
+		(property "Reference" "C83"
+			(at 102.87 81.28 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.16 1.16)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "?"
+			(at 102.87 83.82 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.13 1.13)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 100.33 82.55 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 100.33 82.55 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 100.33 82.55 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Evidence" "02:31–02:38"
+			(at 100.33 82.55 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Identification" "数值待测"
+			(at 100.33 82.55 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "PCB marking" "C83"
+			(at 100.33 82.55 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "ee9ef422-5411-553b-bcad-6f5428f6d6e6")
+		)
+		(pin "2"
+			(uuid "6618328b-f63b-5537-a6ec-a706d3d3f76a")
+		)
+		(instances
+			(project "PicoCNT_Rev1.0"
+				(path "/9fb9f14b-73f6-49f8-a5ef-606630fce0b8/7bc5c99c-1cbf-5371-a018-e3a706954105"
+					(reference "C83")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "ZC412:USB_C")
+		(at 186.69 64.77 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "e438dd2b-f3ab-5c24-8ad0-ae6430432847")
+		(property "Reference" "U1"
+			(at 186.69 49.53 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.16 1.16)
+				)
+			)
+		)
+		(property "Value" "USB-C"
+			(at 186.69 80.01 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.13 1.13)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 186.69 64.77 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 186.69 64.77 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "ZC412 v0.2.8 / optical reconstruction"
+			(at 186.69 64.77 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Evidence" "02:31–02:38"
+			(at 186.69 64.77 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Identification" "仅列 USB 2.0 接口标准触点"
+			(at 186.69 64.77 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "PCB marking" "USB-C"
+			(at 186.69 64.77 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "A1"
+			(uuid "51a1e47c-4760-5c59-901d-279153a82784")
+		)
+		(pin "A4"
+			(uuid "b37eb720-3e01-5479-8b2d-5d0f8a77a201")
+		)
+		(pin "A5"
+			(uuid "bb9a12c5-ea43-5e8b-a9b9-5202c0e75cf7")
+		)
+		(pin "A6"
+			(uuid "643f8021-0842-5cc4-89ac-1255357dd7d3")
+		)
+		(pin "A7"
+			(uuid "70b06bf2-d337-5c04-b51b-900228102eb2")
+		)
+		(pin "A8"
+			(uuid "1d493740-0d0a-53b6-a54c-450538982155")
+		)
+		(pin "A9"
+			(uuid "e459e9ac-bb2b-54fd-916d-e7f8b6584da8")
+		)
+		(pin "A12"
+			(uuid "8d545cdf-02da-5b44-9d5e-e9df8494c5bc")
+		)
+		(pin "B1"
+			(uuid "2bd1d350-041c-5146-9af0-2c12a07d9c13")
+		)
+		(pin "B4"
+			(uuid "6c0a0399-6fed-5fdf-9ad1-acdc74c76468")
+		)
+		(pin "B5"
+			(uuid "eea8344c-545a-5e78-bd72-9520a2722b57")
+		)
+		(pin "B6"
+			(uuid "0fa81428-f0c5-5950-af41-f1c8689fb2d9")
+		)
+		(pin "B7"
+			(uuid "5023a843-d1db-5725-a184-746903c91937")
+		)
+		(pin "B8"
+			(uuid "56f042ff-357b-55de-b503-ef8d8710f06e")
+		)
+		(pin "B9"
+			(uuid "5e3cd35b-9ecb-5f95-a7cd-61ae6cd07739")
+		)
+		(pin "B12"
+			(uuid "6998dbfe-5a1d-5d1c-a76f-c68c8df70824")
+		)
+		(instances
+			(project "PicoCNT_Rev1.0"
+				(path "/9fb9f14b-73f6-49f8-a5ef-606630fce0b8/7bc5c99c-1cbf-5371-a018-e3a706954105"
+					(reference "U1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "ZC412:SD_CONTACT")
+		(at 46.99 62.23 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "ed249b1f-5f8f-5ab2-bea2-f5756af8b1cc")
+		(property "Reference" "CARD1"
+			(at 46.99 46.99 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.16 1.16)
+				)
+			)
+		)
+		(property "Value" "microSD"
+			(at 46.99 77.47 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.13 1.13)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 46.99 62.23 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 46.99 62.23 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "ZC412 v0.2.8 / optical reconstruction"
+			(at 46.99 62.23 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Evidence" "02:31–02:38"
+			(at 46.99 62.23 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Identification" "标准卡触点 / 非卡座焊盘号"
+			(at 46.99 62.23 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "PCB marking" "microSD"
+			(at 46.99 62.23 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "b29d0001-b677-5417-9d34-bf7b85bb81c0")
+		)
+		(pin "2"
+			(uuid "dafd527c-dd78-51a6-9e37-731fa0c40139")
+		)
+		(pin "3"
+			(uuid "25ec372d-1e6c-5349-8947-c58e4060de2e")
+		)
+		(pin "4"
+			(uuid "5c562037-3024-577e-a4f8-02bb5ef2d4fe")
+		)
+		(pin "5"
+			(uuid "175dc0c7-02e9-5b26-ae14-d9946a5f9a3f")
+		)
+		(pin "6"
+			(uuid "bae46334-8e51-50dd-8bf6-98640c281769")
+		)
+		(pin "7"
+			(uuid "2fe6b68f-47cd-58d4-a89d-4ee4d9d18ce6")
+		)
+		(pin "8"
+			(uuid "43a3817b-d530-5fa5-8c81-f03032de4782")
+		)
+		(instances
+			(project "PicoCNT_Rev1.0"
+				(path "/9fb9f14b-73f6-49f8-a5ef-606630fce0b8/7bc5c99c-1cbf-5371-a018-e3a706954105"
+					(reference "CARD1")
+					(unit 1)
+				)
+			)
+		)
+	)
+)

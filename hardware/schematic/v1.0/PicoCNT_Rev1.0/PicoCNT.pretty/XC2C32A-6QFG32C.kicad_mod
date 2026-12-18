@@ -16,7 +16,7 @@
 			)
 		)
 	)
-	(property "Value" "~"
+	(property "Value" "XC2C32A-6QFG32C"
 		(at 0 3.9 0)
 		(layer "F.Fab")
 		(uuid "46fb5531-48dd-43d5-ae25-61418bf779bc")
@@ -157,7 +157,8 @@
 		(layer "F.Fab")
 		(uuid "a5503820-fdc2-4075-a1e7-e78983362c04")
 	)
-	(pad "1" smd oval
+	(fp_rect (start -3.2 -3.2) (end 3.2 3.2) (stroke (width 0.05) (type solid)) (fill none) (layer "F.CrtYd"))
+  (pad "1" smd oval
 		(at -2.5 -1.75)
 		(size 0.8 0.28)
 		(layers "F.Cu" "F.Mask" "F.Paste")
@@ -352,11 +353,20 @@
 	(pad "33" smd rect
 		(at -0.000127 -0.000127)
 		(size 3.5 3.5)
-		(layers "F.Cu" "F.Mask" "F.Paste")
+		(layers "F.Cu" "F.Mask")
 		(uuid "897ddd59-6419-448d-8898-bd308f425233")
 	)
-	(embedded_fonts no)
-	(model "${KIPRJMOD}/PicoCNT.3dshapes/XC2C32A-6QFG32C.wrl"
+	  (pad "" smd roundrect (at -1.15 -1.15) (size 0.9 0.9) (layers "F.Paste") (roundrect_rratio 0.1))
+  (pad "" smd roundrect (at -1.15 0) (size 0.9 0.9) (layers "F.Paste") (roundrect_rratio 0.1))
+  (pad "" smd roundrect (at -1.15 1.15) (size 0.9 0.9) (layers "F.Paste") (roundrect_rratio 0.1))
+  (pad "" smd roundrect (at 0 -1.15) (size 0.9 0.9) (layers "F.Paste") (roundrect_rratio 0.1))
+  (pad "" smd roundrect (at 0 0) (size 0.9 0.9) (layers "F.Paste") (roundrect_rratio 0.1))
+  (pad "" smd roundrect (at 0 1.15) (size 0.9 0.9) (layers "F.Paste") (roundrect_rratio 0.1))
+  (pad "" smd roundrect (at 1.15 -1.15) (size 0.9 0.9) (layers "F.Paste") (roundrect_rratio 0.1))
+  (pad "" smd roundrect (at 1.15 0) (size 0.9 0.9) (layers "F.Paste") (roundrect_rratio 0.1))
+  (pad "" smd roundrect (at 1.15 1.15) (size 0.9 0.9) (layers "F.Paste") (roundrect_rratio 0.1))
+  (embedded_fonts no)
+	(model "${KIPRJMOD}/PicoCNT.3dshapes/XC2C32A-6QFG32C.step"
 		(offset
 			(xyz 0 0 0)
 		)
