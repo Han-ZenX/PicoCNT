@@ -17738,6 +17738,212 @@
 (symbol "SN74LVC1G3157DBVR"(pin_names(offset 0.8))(exclude_from_sim no)(in_bom yes)(on_board yes)(in_pos_files yes)(duplicate_pin_numbers_are_jumpers no)(property "Reference" "U" (at 0 8.89 0)  (show_name no)(do_not_autoplace no)(effects(font(size 1.27 1.27))))(property "Value" "SN74LVC1G3157DBVR" (at 0 -8.89 0)  (show_name no)(do_not_autoplace no)(effects(font(size 1.27 1.27))))(property "Footprint" "PicoCNT:SOT-23-6" (at 0 0 0) (hide yes) (show_name no)(do_not_autoplace no)(effects(font(size 1.27 1.27))))(property "Datasheet" "https://www.ti.com/lit/ds/symlink/sn74lvc1g3157.pdf" (at 0 0 0) (hide yes) (show_name no)(do_not_autoplace no)(effects(font(size 1.27 1.27))))(property "Description" "SPDT switch, S=0 B1, S=1 B2" (at 0 0 0) (hide yes) (show_name no)(do_not_autoplace no)(effects(font(size 1.27 1.27))))(symbol "SN74LVC1G3157DBVR_0_1"(rectangle(start -7.62 6.35)(end 7.62 -6.35)(stroke(width 0.254)(type default))(fill(type background))))(symbol "SN74LVC1G3157DBVR_1_1"(pin passive line(at -11.43 0 0)(length 3.81)(name "B2"(effects(font(size 1.16 1.16))))(number "1"(effects(font(size 1.16 1.16)))))(pin power_in line(at 11.43 -3.81 180)(length 3.81)(name "GND"(effects(font(size 1.16 1.16))))(number "2"(effects(font(size 1.16 1.16)))))(pin passive line(at -11.43 3.81 0)(length 3.81)(name "B1"(effects(font(size 1.16 1.16))))(number "3"(effects(font(size 1.16 1.16)))))(pin passive line(at 11.43 0 180)(length 3.81)(name "A"(effects(font(size 1.16 1.16))))(number "4"(effects(font(size 1.16 1.16)))))(pin power_in line(at 11.43 3.81 180)(length 3.81)(name "VCC"(effects(font(size 1.16 1.16))))(number "5"(effects(font(size 1.16 1.16)))))(pin input line(at -11.43 -3.81 0)(length 3.81)(name "S"(effects(font(size 1.16 1.16))))(number "6"(effects(font(size 1.16 1.16))))) )(embedded_fonts no))
 (symbol "OPA320AIDBVR"(pin_names(offset 0.8))(exclude_from_sim no)(in_bom yes)(on_board yes)(in_pos_files yes)(duplicate_pin_numbers_are_jumpers no)(property "Reference" "U" (at 0 8.89 0)  (show_name no)(do_not_autoplace no)(effects(font(size 1.27 1.27))))(property "Value" "OPA320AIDBVR" (at 0 -8.89 0)  (show_name no)(do_not_autoplace no)(effects(font(size 1.27 1.27))))(property "Footprint" "PicoCNT:SOT-23-5" (at 0 0 0) (hide yes) (show_name no)(do_not_autoplace no)(effects(font(size 1.27 1.27))))(property "Datasheet" "https://www.ti.com/lit/ds/symlink/opa320.pdf" (at 0 0 0) (hide yes) (show_name no)(do_not_autoplace no)(effects(font(size 1.27 1.27))))(property "Description" "Precision RRIO buffer" (at 0 0 0) (hide yes) (show_name no)(do_not_autoplace no)(effects(font(size 1.27 1.27))))(symbol "OPA320AIDBVR_0_1"(rectangle(start -7.62 6.35)(end 7.62 -6.35)(stroke(width 0.254)(type default))(fill(type background))))(symbol "OPA320AIDBVR_1_1"(pin output line(at 11.43 0 180)(length 3.81)(name "OUT"(effects(font(size 1.16 1.16))))(number "1"(effects(font(size 1.16 1.16)))))(pin power_in line(at 11.43 -3.81 180)(length 3.81)(name "V–"(effects(font(size 1.16 1.16))))(number "2"(effects(font(size 1.16 1.16)))))(pin input line(at -11.43 2.54 0)(length 3.81)(name "IN+"(effects(font(size 1.16 1.16))))(number "3"(effects(font(size 1.16 1.16)))))(pin input line(at -11.43 -2.54 0)(length 3.81)(name "IN–"(effects(font(size 1.16 1.16))))(number "4"(effects(font(size 1.16 1.16)))))(pin power_in line(at 11.43 3.81 180)(length 3.81)(name "V+"(effects(font(size 1.16 1.16))))(number "5"(effects(font(size 1.16 1.16))))) )(embedded_fonts no))
 (symbol "2N7002"(pin_names(offset 0.8))(exclude_from_sim no)(in_bom yes)(on_board yes)(in_pos_files yes)(duplicate_pin_numbers_are_jumpers no)(property "Reference" "Q" (at 0 7.62 0)  (show_name no)(do_not_autoplace no)(effects(font(size 1.27 1.27))))(property "Value" "2N7002" (at 0 -7.62 0)  (show_name no)(do_not_autoplace no)(effects(font(size 1.27 1.27))))(property "Footprint" "PicoCNT:SOT-23" (at 0 0 0) (hide yes) (show_name no)(do_not_autoplace no)(effects(font(size 1.27 1.27))))(property "Datasheet" "https://assets.nexperia.com/documents/data-sheet/2N7002.pdf" (at 0 0 0) (hide yes) (show_name no)(do_not_autoplace no)(effects(font(size 1.27 1.27))))(property "Description" "NMOS, open drain enable pull-down" (at 0 0 0) (hide yes) (show_name no)(do_not_autoplace no)(effects(font(size 1.27 1.27))))(symbol "2N7002_0_1"(rectangle(start -5.08 5.08)(end 5.08 -5.08)(stroke(width 0.254)(type default))(fill(type background))))(symbol "2N7002_1_1"(pin input line(at -8.89 0 0)(length 3.81)(name "G"(effects(font(size 1.16 1.16))))(number "1"(effects(font(size 1.16 1.16)))))(pin passive line(at 8.89 -2.54 180)(length 3.81)(name "S"(effects(font(size 1.16 1.16))))(number "2"(effects(font(size 1.16 1.16)))))(pin passive line(at 8.89 2.54 180)(length 3.81)(name "D"(effects(font(size 1.16 1.16))))(number "3"(effects(font(size 1.16 1.16))))) )(embedded_fonts no))
-(symbol "CLK_AUX_8"(pin_names(offset 0.8))(exclude_from_sim no)(in_bom yes)(on_board yes)(in_pos_files yes)(duplicate_pin_numbers_are_jumpers no)(property "Reference" "P" (at 0 13.97 0)  (show_name no)(do_not_autoplace no)(effects(font(size 1.27 1.27))))(property "Value" "CLK_AUX_8" (at 0 -13.97 0)  (show_name no)(do_not_autoplace no)(effects(font(size 1.27 1.27))))(property "Footprint" "PicoCNT:PinHeader_1x08_P2.54mm_Vertical" (at 0 0 0) (hide yes) (show_name no)(do_not_autoplace no)(effects(font(size 1.27 1.27))))(property "Datasheet" "" (at 0 0 0) (hide yes) (show_name no)(do_not_autoplace no)(effects(font(size 1.27 1.27))))(property "Description" "PicoCNT proposed JTAG / Vtune header" (at 0 0 0) (hide yes) (show_name no)(do_not_autoplace no)(effects(font(size 1.27 1.27))))(symbol "CLK_AUX_8_0_1"(rectangle(start -7.62 11.43)(end 7.62 -11.43)(stroke(width 0.254)(type default))(fill(type background))))(symbol "CLK_AUX_8_1_1"(pin passive line(at -11.43 8.89 0)(length 3.81)(name "GND"(effects(font(size 1.16 1.16))))(number "1"(effects(font(size 1.16 1.16)))))(pin passive line(at -11.43 6.35 0)(length 3.81)(name "VREF"(effects(font(size 1.16 1.16))))(number "2"(effects(font(size 1.16 1.16)))))(pin passive line(at -11.43 3.81 0)(length 3.81)(name "TDO"(effects(font(size 1.16 1.16))))(number "3"(effects(font(size 1.16 1.16)))))(pin passive line(at -11.43 1.27 0)(length 3.81)(name "TDI"(effects(font(size 1.16 1.16))))(number "4"(effects(font(size 1.16 1.16)))))(pin passive line(at -11.43 -1.27 0)(length 3.81)(name "TMS"(effects(font(size 1.16 1.16))))(number "5"(effects(font(size 1.16 1.16)))))(pin passive line(at -11.43 -3.81 0)(length 3.81)(name "TCK"(effects(font(size 1.16 1.16))))(number "6"(effects(font(size 1.16 1.16)))))(pin passive line(at -11.43 -6.35 0)(length 3.81)(name "3V3"(effects(font(size 1.16 1.16))))(number "7"(effects(font(size 1.16 1.16)))))(pin passive line(at -11.43 -8.89 0)(length 3.81)(name "Vtune"(effects(font(size 1.16 1.16))))(number "8"(effects(font(size 1.16 1.16))))) )(embedded_fonts no))
+(symbol "CLK_AUX_8"(pin_names(offset 0.8))(exclude_from_sim no)(in_bom yes)(on_board yes)(in_pos_files yes)(duplicate_pin_numbers_are_jumpers no)(property "Reference" "P" (at 0 13.97 0)  (show_name no)(do_not_autoplace no)(effects(font(size 1.27 1.27))))(property "Value" "CLK_AUX_8" (at 0 -13.97 0)  (show_name no)(do_not_autoplace no)(effects(font(size 1.27 1.27))))(property "Footprint" "PicoCNT:PinHeader_1x08_P2.54mm_Vertical" (at 0 0 0) (hide yes) (show_name no)(do_not_autoplace no)(effects(font(size 1.27 1.27))))(property "Datasheet" "" (at 0 0 0) (hide yes) (show_name no)(do_not_autoplace no)(effects(font(size 1.27 1.27))))(property "Description" "PicoCNT proposed JTAG / Vtune header" (at 0 0 0) (hide yes) (show_name no)(do_not_autoplace no)(effects(font(size 1.27 1.27))))(symbol "CLK_AUX_8_0_1"(rectangle(start -7.62 11.43)(end 7.62 -11.43)(stroke(width 0.254)(type default))(fill(type background))))(symbol "CLK_AUX_8_1_1"(pin passive line(at -11.43 8.89 0)(length 3.81)(name "GND"(effects(font(size 1.16 1.16))))(number "1"(effects(font(size 1.16 1.16)))))(pin passive line(at -11.43 6.35 0)(length 3.81)(name "VREF"(effects(font(size 1.16 1.16))))(number "2"(effects(font(size 1.16 1.16)))))(pin passive line(at -11.43 3.81 0)(length 3.81)(name "TDO"(effects(font(size 1.16 1.16))))(number "3"(effects(font(size 1.16 1.16)))))(pin passive line(at -11.43 1.27 0)(length 3.81)(name "TDI"(effects(font(size 1.16 1.16))))(number "4"(effects(font(size 1.16 1.16)))))(pin passive line(at -11.43 -1.27 0)(length 3.81)(name "TMS"(effects(font(size 1.16 1.16))))(number "5"(effects(font(size 1.16 1.16)))))(pin passive line(at -11.43 -3.81 0)(length 3.81)(name "TCK"(effects(font(size 1.16 1.16))))(number "6"(effects(font(size 1.16 1.16)))))(pin passive line(at -11.43 -6.35 0)(length 3.81)(name "3V0"(effects(font(size 1.16 1.16))))(number "7"(effects(font(size 1.16 1.16)))))(pin passive line(at -11.43 -8.89 0)(length 3.81)(name "Vtune"(effects(font(size 1.16 1.16))))(number "8"(effects(font(size 1.16 1.16))))) )(embedded_fonts no))
 (symbol "FC-135_9pF" (pin_numbers (hide yes)) (pin_names (offset 0.8)) (exclude_from_sim no) (in_bom yes) (on_board yes) (in_pos_files yes) (duplicate_pin_numbers_are_jumpers no) (property "Reference" "X" (at 0 5.08 0) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) (property "Value" "FC-135_9pF" (at 0 -5.08 0) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) (property "Footprint" "PicoCNT:Crystal_SMD_3215-2Pin_3.2x1.5mm" (at 0 0 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) (property "Datasheet" "https://www.epsondevice.com/crystal/en/products/crystal-unit/fc135.html" (at 0 0 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) (property "Description" "RTC 32.768 kHz CL=9 pF" (at 0 0 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) (symbol "FC-135_9pF_0_1" (polyline (pts (xy -2.54 -2.032) (xy -2.54 2.032)) (stroke (width 0.35) (type default)) (fill (type none))) (polyline (pts (xy 2.54 -2.032) (xy 2.54 2.032)) (stroke (width 0.35) (type default)) (fill (type none))) (rectangle (start -1.27 2.54) (end 1.27 -2.54) (stroke (width 0.254) (type default)) (fill (type background)))) (symbol "FC-135_9pF_1_1" (pin passive line (at -6.35 0 0) (length 3.81) (name "" (effects (font (size 1.16 1.16)))) (number "1" (effects (font (size 1.16 1.16))))) (pin passive line (at 6.35 0 180) (length 3.81) (name "" (effects (font (size 1.16 1.16)))) (number "2" (effects (font (size 1.16 1.16)))))) (embedded_fonts no))
+	(symbol "SWD_5"
+		(pin_names
+			(offset 0.9)
+		)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(duplicate_pin_numbers_are_jumpers no)
+		(property "Reference" "P"
+			(at 0 10.16 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "SWD_5"
+			(at 0 -10.16 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "PicoCNT:PinHeader_1x05_P2.54mm_Vertical"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "AT32 SWD header, 1x05, 2.54 mm"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(symbol "SWD_5_0_1"
+			(rectangle
+				(start -12.7 7.62)
+				(end 12.7 -7.62)
+				(stroke
+					(width 0.254)
+					(type default)
+				)
+				(fill
+					(type background)
+				)
+			)
+		)
+		(symbol "SWD_5_1_1"
+			(pin passive line
+				(at -16.51 5.08 0)
+				(length 3.81)
+				(name "SWDIO"
+					(effects
+						(font
+							(size 1.14 1.14)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.06 1.06)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at -16.51 2.54 0)
+				(length 3.81)
+				(name "SWCLK"
+					(effects
+						(font
+							(size 1.14 1.14)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 1.06 1.06)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at -16.51 0 0)
+				(length 3.81)
+				(name "GND"
+					(effects
+						(font
+							(size 1.14 1.14)
+						)
+					)
+				)
+				(number "3"
+					(effects
+						(font
+							(size 1.06 1.06)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at -16.51 -2.54 0)
+				(length 3.81)
+				(name "RST"
+					(effects
+						(font
+							(size 1.14 1.14)
+						)
+					)
+				)
+				(number "4"
+					(effects
+						(font
+							(size 1.06 1.06)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at -16.51 -5.08 0)
+				(length 3.81)
+				(name "3V0"
+					(effects
+						(font
+							(size 1.14 1.14)
+						)
+					)
+				)
+				(number "5"
+					(effects
+						(font
+							(size 1.06 1.06)
+						)
+					)
+				)
+			)
+		)
+		(embedded_fonts no)
+	)
+	(symbol "CAT4104V-GT3"
+		(pin_names (offset 0.8))
+		(exclude_from_sim no) (in_bom yes) (on_board yes) (in_pos_files yes) (duplicate_pin_numbers_are_jumpers no)
+		(property "Reference" "U" (at 0 10.16 0) (effects (font (size 1.16 1.16))))
+		(property "Value" "CAT4104V-GT3" (at 0 -10.16 0) (effects (font (size 1.16 1.16))))
+		(property "Footprint" "PicoCNT:SOIC-8_3.9x4.9mm_P1.27mm" (at 0 0 0) (hide yes) (effects (font (size 1.16 1.16))))
+		(property "Datasheet" "https://www.onsemi.com/download/data-sheet/pdf/cat4104-d.pdf" (at 0 0 0) (hide yes) (effects (font (size 1.16 1.16))))
+		(property "Description" "Four-channel linear LED sink, SOIC-8" (at 0 0 0) (hide yes) (effects (font (size 1.16 1.16))))
+		(symbol "CAT4104V-GT3_0_1" (rectangle (start -7.62 7.62) (end 7.62 -7.62) (stroke (width 0.254) (type default)) (fill (type background))))
+		(symbol "CAT4104V-GT3_1_1"
+			(pin passive line (at 11.43 5.08 180) (length 3.81) (name "LED1" (effects (font (size 1.1 1.1)))) (number "1" (effects (font (size 1.1 1.1)))))
+			(pin passive line (at 11.43 2.54 180) (length 3.81) (name "LED2" (effects (font (size 1.1 1.1)))) (number "2" (effects (font (size 1.1 1.1)))))
+			(pin passive line (at 11.43 0 180) (length 3.81) (name "LED3" (effects (font (size 1.1 1.1)))) (number "3" (effects (font (size 1.1 1.1)))))
+			(pin passive line (at 11.43 -2.54 180) (length 3.81) (name "LED4" (effects (font (size 1.1 1.1)))) (number "4" (effects (font (size 1.1 1.1)))))
+			(pin power_in line (at -11.43 -5.08 0) (length 3.81) (name "GND" (effects (font (size 1.1 1.1)))) (number "5" (effects (font (size 1.1 1.1)))))
+			(pin input line (at -11.43 2.54 0) (length 3.81) (name "EN/PWM" (effects (font (size 1.1 1.1)))) (number "6" (effects (font (size 1.1 1.1)))))
+			(pin power_in line (at -11.43 5.08 0) (length 3.81) (name "VIN" (effects (font (size 1.1 1.1)))) (number "7" (effects (font (size 1.1 1.1)))))
+			(pin passive line (at -11.43 -2.54 0) (length 3.81) (name "RSET" (effects (font (size 1.1 1.1)))) (number "8" (effects (font (size 1.1 1.1)))))
+		)
+		(embedded_fonts no)
+	)
+	(symbol "MCP100T-270I/TT"
+		(pin_names (offset 0.8))
+		(exclude_from_sim no) (in_bom yes) (on_board yes) (in_pos_files yes) (duplicate_pin_numbers_are_jumpers no)
+		(property "Reference" "U" (at 0 7.62 0) (effects (font (size 1.16 1.16))))
+		(property "Value" "MCP100T-270I/TT" (at 0 -7.62 0) (effects (font (size 1.16 1.16))))
+		(property "Footprint" "PicoCNT:SOT-23" (at 0 0 0) (hide yes) (effects (font (size 1.16 1.16))))
+		(property "Datasheet" "https://ww1.microchip.com/downloads/en/DeviceDoc/11187F.pdf" (at 0 0 0) (hide yes) (effects (font (size 1.16 1.16))))
+		(property "Description" "2.7 V supervisor, active low reset, SOT-23" (at 0 0 0) (hide yes) (effects (font (size 1.16 1.16))))
+		(symbol "MCP100T-270I/TT_0_1" (rectangle (start -5.08 5.08) (end 5.08 -5.08) (stroke (width 0.254) (type default)) (fill (type background))))
+		(symbol "MCP100T-270I/TT_1_1"
+			(pin output line (at 8.89 0 180) (length 3.81) (name "~{RST}" (effects (font (size 1.1 1.1)))) (number "1" (effects (font (size 1.1 1.1)))))
+			(pin power_in line (at -8.89 2.54 0) (length 3.81) (name "VDD" (effects (font (size 1.1 1.1)))) (number "2" (effects (font (size 1.1 1.1)))))
+			(pin power_in line (at -8.89 -2.54 0) (length 3.81) (name "VSS" (effects (font (size 1.1 1.1)))) (number "3" (effects (font (size 1.1 1.1)))))
+		)
+		(embedded_fonts no)
+	)
 )

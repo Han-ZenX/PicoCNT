@@ -1,30 +1,70 @@
-# H-920B / H-9220 project context
+# AGENTS.md
 
-## Persistent project memory
+Behavioral guidelines to reduce common LLM coding mistakes. Merge with project-specific instructions as needed.
 
-The user requested a detailed codebase understanding and persistent project memory on 2026-10-21 and renewed that request on 2026-11-09.
+**Tradeoff:** These guidelines bias toward caution over speed. For trivial tasks, use judgment.
 
-Before substantial work, read `docs/项目架构与持久记忆_2026-11-09.pdf` first. It supersedes conflicting implementation and validation claims in the older notes. Use `docs/项目记忆.md` and `docs/项目代码全景与维护手册.md` as historical context, `docs/项目源码索引.md` to locate code, and `docs/项目配置与数据库字典.md` for historical defaults and schemas. Verify current source before relying on them. Save new documentation as PDF under docs. Keep memory current when changing architecture, interfaces, units, storage or validation status.
 
-Follow the existing `CLAUDE.md`: communicate in Simplified Chinese, write new code comments in English, and keep changes focused.
+## 0. 请始终使用简体中文回答。
 
-## Stable orientation
+## 0.1. 文档都保存为PDF格式，放在docs文件夹内。
 
-- `H710/H-710R/H-710R` builds H-920B; `H710/H-710R/H-7100R` builds H-9220.
-- Windows x86, Qt 5, C++11, qmake/MSVC; the top-level `H-7100R.pro` builds 20 ordered subprojects.
-- HFunction dispatches UI actions; HMeasure is the shared measurement kernel; DataObj stores per-channel `.hoc` settings/results. HDataccess/HModel and RunTestThread serve `.hor` batch projects.
-- `.hoc` and `.hor` are SQLite files. Runtime config is the application's `H-920B.ini`; new projects require the Template databases.
-- Include/commbase.cpp and visalibrary.cpp are compiled separately into multiple instrument DLLs. A shared communication change requires rebuilding affected modules.
-- KS6000X uses a TCPIP VISA resource through CommGpib; LeCroy uses ActiveDSO; ChamberBase has a separate serial implementation.
-- Logical A–J channels, station indices and physical oscilloscope C1/C3 inputs are distinct.
-- HPrinterSet is currently an executable; HPrinterChildSet is a DLL.
+## 1. Think Before Coding
 
-## Current validation and implementation boundaries
+**Don't assume. Don't hide confusion. Surface tradeoffs.**
 
-- Voltage-parameter extension (2026-11-09) is documented in `docs/H920B_新增VO_VSE_VHLD参数说明_修订版.pdf`. VO=(VH+VL)/2, VSE=VH-VL, VHLD=2*(VH-VL), using the existing probe-scaled levels. Legacy Vo codes and JSON result keys are normalized to VO on hoc load. These are registered OSC parameters, default V/four decimals, with standalone selection and consistent demo values. HMeasure debug build and 57 regression checks passed; hardware acceptance remains pending. Tests are in `tests/voltage_parameters`, isolated output in `tmp/voltage-parameters/bin`; runtime H710/bin was not replaced.
-- Current baseline is commit `3629121f79295435f98dcdb68c38e71e9830ce0d`, software 1.0.5, verified on 2026-11-09. The initial working tree was clean. Of 368 historical manifest entries, 353 match, 14 changed and waveformdata.h is absent.
-- Current KS6000X uses a fixed 1000-point ASCII request and fixed header trimming. VISA uses one 32768-byte read. The historical bounded reads, strict parsing, preamble timing and paired acquisition implementation are absent from current source, as is tests/ks6000x. Historical two-module build and 106-check results do not validate this baseline. This review performed static inspection only.
-- START T1 currently estimates time from ten divisions and sample count, and C3 storage overwrites wave_data1. MEASURE/Low_Freq_Per defaults to 0.6 and affects START T/START F formatting and limits for reference frequency <= 500000 Hz; it overwrites the converted value with scaled raw data, requiring unit-path verification.
-- Known gaps include placeholder ReadI/ReadDmmVcc and non-actuating SetStation, incomplete failure propagation and SQL connection/thread ownership issues. Consult the detailed notes; do not describe registered interfaces or commented branches as completed hardware support.
-- Source analysis, build success, simulated tests and hardware acceptance are separate evidence levels.
-- The documentation task did not authorize automatically fixing every recorded issue. Preserve any user changes found in future sessions; the old claim of existing uncommitted KS6000X work does not describe the 2026-11-09 initial working tree.
+Before implementing:
+- State your assumptions explicitly. If uncertain, ask.
+- If multiple interpretations exist, present them - don't pick silently.
+- If a simpler approach exists, say so. Push back when warranted.
+- If something is unclear, stop. Name what's confusing. Ask.
+
+## 2. Simplicity First
+
+**Minimum code that solves the problem. Nothing speculative.**
+
+- No features beyond what was asked.
+- No abstractions for single-use code.
+- No "flexibility" or "configurability" that wasn't requested.
+- No error handling for impossible scenarios.
+- If you write 200 lines and it could be 50, rewrite it.
+
+Ask yourself: "Would a senior engineer say this is overcomplicated?" If yes, simplify.
+
+## 3. Surgical Changes
+
+**Touch only what you must. Clean up only your own mess.**
+
+When editing existing code:
+- Don't "improve" adjacent code, comments, or formatting.
+- Don't refactor things that aren't broken.
+- Match existing style, even if you'd do it differently.
+- If you notice unrelated dead code, mention it - don't delete it.
+
+When your changes create orphans:
+- Remove imports/variables/functions that YOUR changes made unused.
+- Don't remove pre-existing dead code unless asked.
+
+The test: Every changed line should trace directly to the user's request.
+
+## 4. Goal-Driven Execution
+
+**Define success criteria. Loop until verified.**
+
+Transform tasks into verifiable goals:
+- "Add validation" → "Write tests for invalid inputs, then make them pass"
+- "Fix the bug" → "Write a test that reproduces it, then make it pass"
+- "Refactor X" → "Ensure tests pass before and after"
+
+For multi-step tasks, state a brief plan:
+```
+1. [Step] → verify: [check]
+2. [Step] → verify: [check]
+3. [Step] → verify: [check]
+```
+
+Strong success criteria let you loop independently. Weak criteria ("make it work") require constant clarification.
+
+---
+
+**These guidelines are working if:** fewer unnecessary changes in diffs, fewer rewrites due to overcomplication, and clarifying questions come before implementation rather than after mistakes.
