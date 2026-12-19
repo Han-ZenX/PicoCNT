@@ -2978,6 +2978,18 @@
 		)
 		(uuid "7d4887e0-49a0-5ab9-b463-d9bdcf4168fc")
 	)
+	(text "根据拆解视频，比较器的输出口连到了CPLD的1脚"
+		(exclude_from_sim no)
+		(at 16.764 36.83 0)
+		(effects
+			(font
+				(size 1.4 1.4)
+				(color 36 70 91 1)
+			)
+			(justify left)
+		)
+		(uuid "8424473f-9297-4a65-be9e-d3017528c136")
+	)
 	(text "实测校正通道偏差与延迟。"
 		(exclude_from_sim no)
 		(at 325.12 247.142 0)
@@ -4841,28 +4853,6 @@
 			)
 		)
 	)
-	(global_label "RF_REF"
-		(shape passive)
-		(at 38.1 49.53 180)
-		(effects
-			(font
-				(size 1.04 1.04)
-			)
-			(justify right)
-		)
-		(uuid "0749c78d-c18d-535e-ad50-ff26ab1012e3")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 38.1 49.53 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1 1)
-				)
-			)
-		)
-	)
 	(global_label "A_MISO"
 		(shape passive)
 		(at 185.42 68.58 0)
@@ -5205,28 +5195,6 @@
 		(uuid "441d69c7-0bbc-5135-9a2c-2eff4cb5a015")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 212.09 224.79 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1 1)
-				)
-			)
-		)
-	)
-	(global_label "A_EDGE"
-		(shape passive)
-		(at 38.1 62.23 180)
-		(effects
-			(font
-				(size 1.04 1.04)
-			)
-			(justify right)
-		)
-		(uuid "44e51b0a-a7fc-533f-bbd7-2fd7e6bc9af1")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 38.1 62.23 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5831,6 +5799,28 @@
 			)
 		)
 	)
+	(global_label "RF_REF"
+		(shape passive)
+		(at 38.1 62.23 180)
+		(effects
+			(font
+				(size 1.04 1.04)
+			)
+			(justify right)
+		)
+		(uuid "c859caad-a580-4e9c-9ae7-de089326a19a")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 38.1 62.23 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+	)
 	(global_label "GND"
 		(shape passive)
 		(at 86.36 68.58 0)
@@ -6041,6 +6031,28 @@
 		(uuid "edd90822-36c5-5619-b0b5-68573c58678a")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 262.89 214.63 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+	)
+	(global_label "A_EDGE"
+		(shape passive)
+		(at 38.1 49.53 180)
+		(effects
+			(font
+				(size 1.04 1.04)
+			)
+			(justify right)
+		)
+		(uuid "ee701709-0b6a-43ce-b48a-7d4788fb9b13")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 38.1 49.53 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
