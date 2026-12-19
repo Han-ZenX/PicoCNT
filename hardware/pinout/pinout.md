@@ -1,5 +1,41 @@
 # PicoCNT Rev1.0 拆机位号与查线记录
 
+## CL1  时基、授时与参考端口
+
+2026-12-19 · 1.0-CL1 · [KiCad 总图](../schematic/v1.0/PicoCNT_Rev1.0/PicoCNT_Rev1.0.kicad_sch) · [时钟相关三页](../../docs/hardware/PicoCNT_Clock_CL1.pdf)
+
+以第 7–9 页及第 4–6、12 页的配套连接为准。后面的 CT1 和 FE3 条目为历史记录。X2 选用户指定的 KDS DSA321SDN，照片中的 10.00 AN 对应 10 MHz VC-TCXO。四个六脚位、Q1、X3、GPIO、阻容和供电分配均为 PicoCNT 工程选型，未经原板通断核对。原丝印保存在 PCB marking 属性中。
+
+### 参考与调谐
+
+| 节点 | 硬件路径 | 首次验证 |
+|---|---|---|
+| X2 | U19 → L1 → 4 脚，2 脚接地，1 脚 Vcont，3 脚经 C501 到 U501 | 仅用 3.0 V、正斜率可调版。低电容探头检查输出。KDS 负载条件为 10 kΩ 并联 10 pF。10 MHz 需确认实际订货规格。 |
+| 调谐 | U6 A 经 R92，B 经 R90，加权低通后由 U601 跟随，U22 分配 | VDD 参考下两路理想加权为 (1000 VA + VB) / 1001。A=1914、B=2048 仅作起点，实测 TP501 接近 1.4 V 再微调。软件限制实际 Vcont 在 0.4–2.4 V。 |
+| 内参 | PA3 低，U27 选 B1，U22 接 X2，Q1 截止 | TP502 测衰减前 10 MHz。确认 XA 约 1 Vpp、XB 悬空以及冷启动锁定。 |
+| 外参 | PA3 高，U27 选 B2，U22 切向 P1.8，Q1 关断 U19，U29 禁止 REF 输出 | 先在 REF_REQ 低时用 EXT_MON 验证 9.9–10.1 MHz，初测端口实际 1–2 Vpp、无直流。注意高阻端幅度可能约为 50 Ω 标定值两倍。禁止外部驱动与本机输出同时开启。 |
+| 授时 | U16.4 经 R601 到 PA1 / TMR5_CH2 及两片 CPLD 的 10 脚。U16.2 → PA10、U16.3 ← PA9 | 确认 PPS 时序、串口有效状态和温漂后再闭环。断电不保持，失锁保持和重新捕获由固件实现。 |
+| 低速时钟 | X3 拟用 FC-135 32.768 kHz，CL 9 pF，接 PC14、PC15 | C801、C802 各 12 pF，按等效杂散 3 pF 估算。按布局实测起振及走时。 |
+
+### 合成与分配
+
+- PB6、PB7 使用 I²C1 控制 MCP4728。PB10、PB11 使用 I²C2 控制 SJWCH5351A，避免默认 7 位地址 0x60 冲突。C、D 保持前端门限用途。
+- 上电先用 HICK。先关 REF_REQ 和 OUT_EN，再设 DAC、等待 X2 起振、配置并核验合成器，最后启用外部时钟旁路。CLK0 目标为 10 MHz × 72 ÷ 174 = 120/29 MHz。U302 分给 A_REF、B_REF、CNT_HEXT。TP503 测 CLK0，U13 再 ×58 得到标称 240 MHz。切源前停采、回退 HICK，失锁后不得继续使用旧时间尺度。
+- **关键验证项**　尚无 SJWCH5351A-GT 在 XA 接受 10 MHz 注入及该 PLL 参数的规格保证。须验证输入幅度、时钟倍频与分频范围、上电及重锁、相噪。不要把其他 5351C 的 CLKIN 指标用于本器件。
+- CLK1 送 OUT_SRC，PB4 在 SWD 模式下控制 TMP9 选择 CLK1 或 PA2 定时脉冲，PC13 使能 OUT1。PB4 上电是调试功能，必须先完成引脚配置再使能。CLK2 默认 10 MHz，送 U8、U21.6、U24.6 与 REF 驱动。PB5 申请 REF 输出。CLK2 改频前须退出 GHz 档。
+- U21、U24 的 1 脚为本路 EDGE，2 脚为 OUT_SRC，6 脚为 RF_REF，8 脚为本路计时参考，13 脚测 EXT_MON。已校正 U24.6 标签偏移。P1 与 J401 共用 JTAG，P1.7 的 R39 默认不装。两处调试器不可同时驱动。
+- 单节电池低压可能造成 3.3 V 域掉压。实测 U301 的总负载及压降、MCU 输入电平、上电时序、U14 高阻时的端口钳位、负载波形与供电噪声。这里未验证原机的频率上限、功率或精度。
+
+### 文件校核
+
+KiCad 10.0.4 导出整机网表。原 290 个器件的实例和引脚 UUID 均保留，原 113 个多引脚网络的端点均保留。TMP7 的 C、S 对应标准 SMA 的 1、2。U13.VBAT 与 C19 的既有节点并入 CNT_3V3。检查了 52 组不同网络，以及 129 个器件、463 个引脚和 23 种封装的焊盘编号集合。整机 ERC 从 484 错误、5 警告变为 212 错误、4 警告。第 2–5、7–9 页为零。未完成的条目涉及显示和触摸接口、存储与 USB、调试接口、其他电源器件。未生成 PCB 布线，未实现固件和 CPLD 逻辑。
+
+[时标与计时](https://www.tinydevices.org/wiki/pmwiki.php?n=TinyGTC.Understanding) · [参考和 GPSDO](https://www.tinydevices.org/wiki/pmwiki.php?n=TinyGTC.GPSDO) · [REF 与 OUT](https://www.tinydevices.org/wiki/pmwiki.php?n=TinyGTC.Output) · [KDS 规格](https://www.kds.info/en/products/dsa321sdn-2/) · [KDS 封装图第 2 页](https://ftp.kds.info/products/DSA_DSBxxxSDN_SDNB_en.pdf#page=2) · [开关](https://www.ti.com/lit/ds/symlink/sn74lvc1g3157.pdf) · [缓冲](https://www.ti.com/lit/ds/symlink/opa320.pdf) · [AT32F403A](https://www.arterychip.com/download/DS/DS_AT32F403A_V2.04_CH.pdf)
+
+X2 使用新建 KDS 焊盘，单焊盘 0.78 × 0.90 mm，中心距 3.02 × 1.40 mm，顶视 1 脚在左下。另复用 KiCad 10 标准库 SOT-23、PinHeader_1x08_P2.54mm_Vertical 与 Crystal_SMD_3215-2Pin_3.2x1.5mm，遵循 [KiCad 库许可](https://www.kicad.org/libraries/license/)。
+
+## 历史记录
+
 2026-12-18 · 1.0-CT1 · [KiCad 总图](../schematic/v1.0/PicoCNT_Rev1.0/PicoCNT_Rev1.0.kicad_sch) · [两页计数图](../../docs/hardware/PicoCNT_Counter_AB_CT1.pdf) · [两页前端图](../../docs/hardware/PicoCNT_AB_FE3.pdf) · [FE3 十二页旧版](../../docs/hardware/PicoCNT_Rev1.0_FE3.pdf) · [FE2 旧版](../../docs/hardware/PicoCNT_Rev1.0_FE2.pdf) · [FE1 旧版](../../docs/hardware/PicoCNT_Rev1.0_FE1.pdf) · [RE1 拆机底稿](../../docs/hardware/PicoCNT_Rev1.0_RE1.pdf)
 
 本版按 tinyGTC ZC412 拆机板重建。U13 是主控，U1 是 USB-C 插座。原 D1 的电源、接口编号和 GPIO 分配不适用于本版。每次硬件改版须同步更新。
