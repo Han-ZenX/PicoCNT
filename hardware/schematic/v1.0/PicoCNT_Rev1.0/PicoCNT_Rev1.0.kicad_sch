@@ -1767,7 +1767,7 @@
 		)
 		(uuid "549f4c7e-9903-5286-afc9-a10c789cd48d")
 	)
-	(label "A_SDO"
+	(label "A_CAP"
 		(at 163.83 40.64 0)
 		(effects
 			(font
@@ -1887,7 +1887,7 @@
 		)
 		(uuid "720e4bc6-607a-5237-99fa-47e190bcb2dd")
 	)
-	(label "B_SDO"
+	(label "B_CAP"
 		(at 163.83 152.4 0)
 		(effects
 			(font
@@ -1957,7 +1957,7 @@
 		)
 		(uuid "8310d4f9-6c75-595b-90ac-92bad6f62882")
 	)
-	(label "B_RD_N"
+	(label "B_SDO"
 		(at 162.56 147.32 0)
 		(effects
 			(font
@@ -2297,7 +2297,7 @@
 		)
 		(uuid "d65cbf57-d540-53f9-a891-7f62a66540ac")
 	)
-	(label "A_RD_N"
+	(label "A_SDO"
 		(at 162.56 35.56 0)
 		(effects
 			(font
@@ -3307,7 +3307,7 @@
 				(justify right)
 			)
 		)
-		(pin "A_RD_N" input
+		(pin "A_SDO" output
 			(at 149.86 35.56 0)
 			(uuid "bf2adedb-c7ac-5001-8ae4-cebc6088c835")
 			(effects
@@ -3317,7 +3317,7 @@
 				(justify right)
 			)
 		)
-		(pin "A_SDO" output
+		(pin "A_CAP" output
 			(at 149.86 40.64 0)
 			(uuid "f88ce2ae-ff11-5ac9-8707-a6ddb1e793f6")
 			(effects
@@ -3813,7 +3813,7 @@
 				(justify left top)
 			)
 		)
-		(pin "A_RD_N" output
+		(pin "A_SDO" input
 			(at 185.42 35.56 180)
 			(uuid "e5d1a870-2238-507d-bc5b-73e6844728f5")
 			(effects
@@ -3823,7 +3823,7 @@
 				(justify left)
 			)
 		)
-		(pin "A_SDO" input
+		(pin "A_CAP" input
 			(at 185.42 40.64 180)
 			(uuid "74d3b583-52a0-5633-ae94-d461fadad107")
 			(effects
@@ -3913,7 +3913,7 @@
 				(justify left)
 			)
 		)
-		(pin "B_RD_N" output
+		(pin "B_SDO" input
 			(at 185.42 147.32 180)
 			(uuid "03b09aa7-fc8e-54a1-9ce5-40392cd36dc4")
 			(effects
@@ -3923,7 +3923,7 @@
 				(justify left)
 			)
 		)
-		(pin "B_SDO" input
+		(pin "B_CAP" input
 			(at 185.42 152.4 180)
 			(uuid "5cfec716-f406-571e-8817-daf96d0b5c45")
 			(effects
@@ -4410,7 +4410,7 @@
 				(justify right)
 			)
 		)
-		(pin "B_RD_N" input
+		(pin "B_SDO" output
 			(at 149.86 147.32 0)
 			(uuid "cb66388e-bf1e-5db8-a002-b2819c02790c")
 			(effects
@@ -4420,7 +4420,7 @@
 				(justify right)
 			)
 		)
-		(pin "B_SDO" output
+		(pin "B_CAP" output
 			(at 149.86 152.4 0)
 			(uuid "d5e57242-ab30-53ea-8222-abd7a87a087e")
 			(effects

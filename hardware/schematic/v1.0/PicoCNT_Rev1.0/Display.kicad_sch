@@ -3769,7 +3769,7 @@
 		)
 		(uuid "360a5f3d-a33f-4e04-8409-be1553cbbb44")
 	)
-	(text "SPI1 与计时 A 路共用。写屏时保持 A_CS_N、A_CFG_N 为高。"
+	(text "写屏时保持 A_CS_N、A_CFG_N 为高。"
 		(exclude_from_sim no)
 		(at 105.41 130.81 0)
 		(effects

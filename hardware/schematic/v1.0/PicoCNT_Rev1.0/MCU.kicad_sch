@@ -3345,7 +3345,7 @@
 		)
 		(uuid "48504662-e344-5a5d-b4ae-2c9b74920032")
 	)
-	(text "按 REF 节拍轮询 SDO，低速读帧。SPI3 重映射与 SDIO1 复用。"
+	(text "TMR4 按 4.1379 MHz 粗计数，CH3 / CH4 捕获 A / B，软件扩展溢出。"
 		(exclude_from_sim no)
 		(at 17.78 171.45 0)
 		(effects
@@ -5037,8 +5037,8 @@
 		)
 		(uuid "3b4cf334-eed6-5108-8318-e939d3efab54")
 	)
-	(hierarchical_label "B_RD_N"
-		(shape output)
+	(hierarchical_label "B_SDO"
+		(shape input)
 		(at 57.15 101.6 180)
 		(effects
 			(font
@@ -5081,7 +5081,7 @@
 		)
 		(uuid "7c418b1e-f49a-504c-bfba-bcf19ae4df0d")
 	)
-	(hierarchical_label "B_SDO"
+	(hierarchical_label "B_CAP"
 		(shape input)
 		(at 73.66 52.07 90)
 		(effects
@@ -5246,7 +5246,7 @@
 		)
 		(uuid "cf5946d8-c1d2-5a18-9783-25cb62037cdb")
 	)
-	(hierarchical_label "A_SDO"
+	(hierarchical_label "A_CAP"
 		(shape input)
 		(at 76.2 52.07 90)
 		(effects
@@ -5290,8 +5290,8 @@
 		)
 		(uuid "e39c9a85-42e3-4d5f-bd7c-71aac3c0642b")
 	)
-	(hierarchical_label "A_RD_N"
-		(shape output)
+	(hierarchical_label "A_SDO"
+		(shape input)
 		(at 118.11 86.36 0)
 		(effects
 			(font

@@ -4892,7 +4892,7 @@
 			)
 		)
 	)
-	(text "上电保持 B_CS_N、B_CFG_N 为高，先使卡进入 SPI 模式。"
+	(text "B_CS_N、B_CFG_N 置高后初始化 SD SPI。"
 		(exclude_from_sim no)
 		(at 17.78 120.65 0)
 		(effects

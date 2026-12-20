@@ -2833,7 +2833,7 @@
 		)
 		(uuid "021b3114-ee56-54d3-9822-fdee88b3feb3")
 	)
-	(text "CFG_N 写配置，CS_N 读写 TDC，RD_N 读计数。片选互斥。"
+	(text "CFG_N 选 CPLD，CS_N 选 TDC。片选互斥，SDO 独立读数。"
 		(exclude_from_sim no)
 		(at 252.73 95.758 0)
 		(effects
@@ -2933,7 +2933,7 @@
 		)
 		(uuid "29a6ff60-776e-5094-aa63-8ea3013d58d0")
 	)
-	(text "读帧    RD_N 拉低后按 SCK 下降沿移出，主控上升沿采样。帧含溢出、事件数和参考偏移。位宽、跨时钟同步和最高频率待综合验证。"
+	(text "CFG_N 拉低，MOSI 首位 0 写配置、1 读计数。SCK 空闲高，下降沿移出、上升沿采样。SDO 返回溢出位与被测边沿数。位宽及跨时钟同步待验证。"
 		(exclude_from_sim no)
 		(at 16.51 280.67 0)
 		(effects
@@ -2957,7 +2957,7 @@
 		)
 		(uuid "2a718ff2-134a-5808-96f4-12dc7819382b")
 	)
-	(text "按 REF 固定周期查就绪，读帧前暂停共享总线其他传输。"
+	(text "TMR4 时钟取 HEXT ×58 时再 ÷58，连续计数并扩展溢出。"
 		(exclude_from_sim no)
 		(at 252.73 102.8065 0)
 		(effects
@@ -3070,7 +3070,7 @@
 		)
 		(uuid "5711a3f3-e727-5b13-bf41-21baf844f3d0")
 	)
-	(text "01    /    U21     ·     选沿、预分频与计数"
+	(text "01    /    U21     ·     信号选择、预分频与边沿计数"
 		(exclude_from_sim no)
 		(at 16.51 29.21 0)
 		(effects
@@ -3120,7 +3120,7 @@
 		)
 		(uuid "6872796d-34c7-5ff4-8996-d61cdb6a3527")
 	)
-	(text "ARM 后首沿发 START，STOP 取安全参考沿，记录偏移周期。"
+	(text "ARM 后首沿发 START，STOP 与 CAP 取同一安全参考沿。"
 		(exclude_from_sim no)
 		(at 121.92 90.17 0)
 		(effects
@@ -3171,7 +3171,7 @@
 		)
 		(uuid "7384f90d-481a-5fa6-9a67-873df86e20a3")
 	)
-	(text "RD_N 内部上拉，SDO 高示就绪。读完再 ARM。"
+	(text "捕获 CAP 后读锁存值，读完再 ARM。"
 		(exclude_from_sim no)
 		(at 17.78 254 0)
 		(effects
@@ -3247,7 +3247,7 @@
 		)
 		(uuid "7d4887e0-49a0-5ab9-b463-d9bdcf4168fc")
 	)
-	(text "REF 同步门控，关门后冻结事件数，溢出置位。"
+	(text "CPLD 同步门控，关门锁存被测边沿数及溢出位。"
 		(exclude_from_sim no)
 		(at 16.764 36.83 0)
 		(effects
@@ -3272,7 +3272,7 @@
 		)
 		(uuid "955a80ed-2dc9-530b-884a-9ba68e6995f5")
 	)
-	(text "STOP 锁定参考周期。"
+	(text "CAP 上升沿锁存粗时间戳。"
 		(exclude_from_sim no)
 		(at 325.12 232.918 0)
 		(effects
@@ -3333,7 +3333,7 @@
 		)
 		(uuid "b491aec4-c70e-5556-b2a5-c48f1ac0c69a")
 	)
-	(text "PA8    RD_N 输出       PB8    SDO 输入    /    GPIO 读帧"
+	(text "PA8    SDO 输入        PB8    A_CAP  /  TMR4_CH3"
 		(exclude_from_sim no)
 		(at 252.73 88.7095 0)
 		(effects
@@ -3358,7 +3358,7 @@
 		)
 		(uuid "c048585e-7179-59d9-902a-488b22274a41")
 	)
-	(text "粗计时减去 TDC 实测间隔。"
+	(text "MCU 粗时间戳减去 TDC 间隔。"
 		(exclude_from_sim no)
 		(at 325.12 240.03 0)
 		(effects
@@ -5366,8 +5366,8 @@
 		)
 		(uuid "a7aa6fe5-f3c6-5d3a-9a63-269270f5a926")
 	)
-	(hierarchical_label "A_RD_N"
-		(shape input)
+	(hierarchical_label "A_SDO"
+		(shape output)
 		(at 86.36 58.42 0)
 		(effects
 			(font
@@ -5377,7 +5377,7 @@
 		)
 		(uuid "b65f0690-30f8-57fe-bda7-934dedf07eea")
 	)
-	(hierarchical_label "A_SDO"
+	(hierarchical_label "A_CAP"
 		(shape output)
 		(at 86.36 73.66 0)
 		(effects

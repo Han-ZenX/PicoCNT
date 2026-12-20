@@ -2576,7 +2576,7 @@
 		)
 		(uuid "0b20972f-d46b-49d6-a3b3-750128e4a763")
 	)
-	(text "PA0    RD_N 输出       PB9    SDO 输入    /    GPIO 读帧"
+	(text "PA0    SDO 输入        PB9    B_CAP  /  TMR4_CH4"
 		(exclude_from_sim no)
 		(at 252.73 88.7095 0)
 		(effects
@@ -2626,7 +2626,7 @@
 		)
 		(uuid "207c7553-ae04-53c6-80fc-438fc05b451d")
 	)
-	(text "REF 同步门控，关门后冻结事件数，溢出置位。"
+	(text "CPLD 同步门控，关门锁存被测边沿数及溢出位。"
 		(exclude_from_sim no)
 		(at 16.51 36.83 0)
 		(effects
@@ -2764,7 +2764,7 @@
 		)
 		(uuid "4192b8ad-28fa-57c5-aee4-42cb87df8ecd")
 	)
-	(text "粗计时减去 TDC 实测间隔。"
+	(text "MCU 粗时间戳减去 TDC 间隔。"
 		(exclude_from_sim no)
 		(at 325.12 240.03 0)
 		(effects
@@ -2838,7 +2838,7 @@
 		)
 		(uuid "4d6a2e05-26ba-5d0b-9a5a-24e71635bfaf")
 	)
-	(text "CFG_N 写配置，CS_N 读写 TDC，RD_N 读计数。片选互斥。"
+	(text "CFG_N 选 CPLD，CS_N 选 TDC。片选互斥，SDO 独立读数。"
 		(exclude_from_sim no)
 		(at 252.73 95.758 0)
 		(effects
@@ -2886,7 +2886,7 @@
 		)
 		(uuid "61d3bb77-200f-5f60-ad43-5b82b1dabb8a")
 	)
-	(text "读帧    RD_N 拉低后按 SCK 下降沿移出，主控上升沿采样。帧含溢出、事件数和参考偏移。位宽、跨时钟同步和最高频率待综合验证。"
+	(text "CFG_N 拉低，MOSI 首位 0 写配置、1 读计数。SCK 空闲高，下降沿移出、上升沿采样。SDO 返回溢出位与被测边沿数。位宽及跨时钟同步待验证。"
 		(exclude_from_sim no)
 		(at 16.51 280.67 0)
 		(effects
@@ -2910,7 +2910,7 @@
 		)
 		(uuid "6d02cca8-cf71-5613-80d8-433d9882383e")
 	)
-	(text "ARM 后首沿发 START，STOP 取安全参考沿，记录偏移周期。"
+	(text "ARM 后首沿发 START，STOP 与 CAP 取同一安全参考沿。"
 		(exclude_from_sim no)
 		(at 121.92 90.17 0)
 		(effects
@@ -2923,7 +2923,7 @@
 		)
 		(uuid "7dca6f85-677f-5150-9295-5f9b63cd508d")
 	)
-	(text "STOP 锁定参考周期。"
+	(text "CAP 上升沿锁存粗时间戳。"
 		(exclude_from_sim no)
 		(at 325.12 232.918 0)
 		(effects
@@ -3023,7 +3023,7 @@
 		)
 		(uuid "a3d9a96f-af4f-4203-97cd-9bbbbb1020ca")
 	)
-	(text "RD_N 内部上拉，SDO 高示就绪。读完再 ARM。"
+	(text "捕获 CAP 后读锁存值，读完再 ARM。"
 		(exclude_from_sim no)
 		(at 17.78 254 0)
 		(effects
@@ -3035,7 +3035,7 @@
 		)
 		(uuid "a5ab4ae9-7b9d-5447-9c66-fff16edec168")
 	)
-	(text "01    /    U24     ·     选沿、预分频与计数"
+	(text "01    /    U24     ·     信号选择、预分频与边沿计数"
 		(exclude_from_sim no)
 		(at 16.51 29.21 0)
 		(effects
@@ -4833,8 +4833,8 @@
 		)
 		(uuid "08ab9395-80a6-58ce-be52-144053be18d5")
 	)
-	(hierarchical_label "B_RD_N"
-		(shape input)
+	(hierarchical_label "B_SDO"
+		(shape output)
 		(at 86.36 58.42 0)
 		(effects
 			(font
@@ -5053,7 +5053,7 @@
 		)
 		(uuid "ee4708c8-4f16-4310-bb2d-654a8d5c4984")
 	)
-	(hierarchical_label "B_SDO"
+	(hierarchical_label "B_CAP"
 		(shape output)
 		(at 86.36 73.66 0)
 		(effects
