@@ -174,7 +174,7 @@
 					)
 				)
 			)
-			(property "Footprint" "PicoCNT:ATGM336H-5N-31"
+			(property "Footprint" "PicoCNT:ATGM336H-5N31"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -376,7 +376,7 @@
 				(pin no_connect line
 					(at -15.24 -5.08 0)
 					(length 3.81)
-					(name "Reserved"
+					(name "NC"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -538,7 +538,7 @@
 				(pin input line
 					(at 15.24 5.08 180)
 					(length 3.81)
-					(name "RXD1"
+					(name "SDA"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -556,7 +556,7 @@
 				(pin output line
 					(at 15.24 7.62 180)
 					(length 3.81)
-					(name "TXD1"
+					(name "SCL"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -2731,7 +2731,7 @@
 		)
 		(uuid "3675997e-b577-54a4-a9c1-5d2abc284f72")
 	)
-	(text "PA1 用 TMR5_CH2 捕获 PPS，避免与 B_COUNT 的 TMR2 冲突。"
+	(text "PA1 用 TMR5_CH2 捕获 PPS，供时基校准。"
 		(exclude_from_sim no)
 		(at 165.1 233.68 0)
 		(effects
@@ -2792,7 +2792,7 @@
 		)
 		(uuid "683a237f-64b6-580e-b5ac-55a56201a9ad")
 	)
-	(text "05    /    粗细加权、低通与单位增益缓冲     ·     送 U22"
+	(text "05    /    粗细加权、低通与单位增益缓冲     ·     送 U503"
 		(exclude_from_sim no)
 		(at 162.56 133.35 0)
 		(effects
@@ -8058,7 +8058,7 @@
 				)
 			)
 		)
-		(property "Footprint" "PicoCNT:ATGM336H-5N-31"
+		(property "Footprint" "PicoCNT:ATGM336H-5N31"
 			(at 63.5 63.5 0)
 			(hide yes)
 			(show_name no)
@@ -8121,6 +8121,28 @@
 			(effects
 				(font
 					(size 1.1 1.1)
+				)
+			)
+		)
+		(property "Manufacturer" "Zhongke Microelectronics (ATGM)"
+			(at 63.5 63.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer Part" "ATGM336H-5N-31"
+			(at 63.5 63.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
 				)
 			)
 		)

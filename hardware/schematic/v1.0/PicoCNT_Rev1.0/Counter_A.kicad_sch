@@ -2833,7 +2833,7 @@
 		)
 		(uuid "021b3114-ee56-54d3-9822-fdee88b3feb3")
 	)
-	(text "CFG_N 选 CPLD 写入，CS_N 选 TDC。两片选互斥，停测后切源。"
+	(text "CFG_N 写配置，CS_N 读写 TDC，RD_N 读计数。片选互斥。"
 		(exclude_from_sim no)
 		(at 252.73 95.758 0)
 		(effects
@@ -2895,7 +2895,7 @@
 		)
 		(uuid "1668e384-e9c6-51a8-8b34-0c29cc6b379d")
 	)
-	(text "参考周期约 241.7 ns。"
+	(text "REF 约 4.1379 MHz。"
 		(exclude_from_sim no)
 		(at 325.12 204.47 0)
 		(effects
@@ -2933,7 +2933,7 @@
 		)
 		(uuid "29a6ff60-776e-5094-aa63-8ea3013d58d0")
 	)
-	(text "边界    原机直通 50 MHz、÷8 档 350 MHz 仅作参考。须验证 CPLD 速度级与时序、主控计数带宽及逻辑电平。"
+	(text "读帧    RD_N 拉低后按 SCK 下降沿移出，主控上升沿采样。帧含溢出、事件数和参考偏移。位宽、跨时钟同步和最高频率待综合验证。"
 		(exclude_from_sim no)
 		(at 16.51 280.67 0)
 		(effects
@@ -2957,7 +2957,7 @@
 		)
 		(uuid "2a718ff2-134a-5808-96f4-12dc7819382b")
 	)
-	(text "模式选择、计数与捕获均需 CPLD 逻辑及固件配合。"
+	(text "按 REF 固定周期查就绪，读帧前暂停共享总线其他传输。"
 		(exclude_from_sim no)
 		(at 252.73 102.8065 0)
 		(effects
@@ -3070,7 +3070,7 @@
 		)
 		(uuid "5711a3f3-e727-5b13-bf41-21baf844f3d0")
 	)
-	(text "01    /    U21     ·     输入选择与分频"
+	(text "01    /    U21     ·     选沿、预分频与计数"
 		(exclude_from_sim no)
 		(at 16.51 29.21 0)
 		(effects
@@ -3120,7 +3120,7 @@
 		)
 		(uuid "6872796d-34c7-5ff4-8996-d61cdb6a3527")
 	)
-	(text "START 取 ARM 后的首个有效边沿。STOP 与 CAP 对齐同一参考沿。"
+	(text "ARM 后首沿发 START，STOP 取安全参考沿，记录偏移周期。"
 		(exclude_from_sim no)
 		(at 121.92 90.17 0)
 		(effects
@@ -3171,7 +3171,7 @@
 		)
 		(uuid "7384f90d-481a-5fa6-9a67-873df86e20a3")
 	)
-	(text "先稳定时钟并配置 TDC，再允许 CPLD 捕获首沿。"
+	(text "RD_N 内部上拉，SDO 高示就绪。读完再 ARM。"
 		(exclude_from_sim no)
 		(at 17.78 254 0)
 		(effects
@@ -3209,7 +3209,7 @@
 		)
 		(uuid "7933771e-cf6c-5ada-b21a-5d8d5011a20a")
 	)
-	(text "04    /    通道 A      ·      事件选择、粗计数与精细计时"
+	(text "04    /    通道 A      ·      CPLD 门控计数与 TDC 插值"
 		(exclude_from_sim no)
 		(at 16.51 16.51 0)
 		(effects
@@ -3247,7 +3247,7 @@
 		)
 		(uuid "7d4887e0-49a0-5ab9-b463-d9bdcf4168fc")
 	)
-	(text "根据拆解视频，比较器的输出口连到了CPLD的1脚"
+	(text "REF 同步门控，关门后冻结事件数，溢出置位。"
 		(exclude_from_sim no)
 		(at 16.764 36.83 0)
 		(effects
@@ -3272,7 +3272,7 @@
 		)
 		(uuid "955a80ed-2dc9-530b-884a-9ba68e6995f5")
 	)
-	(text "CAP 与 STOP 始终同周期。"
+	(text "STOP 锁定参考周期。"
 		(exclude_from_sim no)
 		(at 325.12 232.918 0)
 		(effects
@@ -3284,7 +3284,7 @@
 		)
 		(uuid "9800014a-985b-5c35-a1aa-f80f71835e64")
 	)
-	(text "EN 与 ARM 下拉，两个片选上拉，INT_N 低有效。"
+	(text "EN、ARM 下拉，片选上拉。A_TERM、RF_CE 初值低。"
 		(exclude_from_sim no)
 		(at 17.78 247.65 0)
 		(effects
@@ -3333,7 +3333,7 @@
 		)
 		(uuid "b491aec4-c70e-5556-b2a5-c48f1ac0c69a")
 	)
-	(text "PA8    COUNT  /  TMR1_CH1             PB8    CAP  /  TMR4_CH3"
+	(text "PA8    RD_N 输出       PB8    SDO 输入    /    GPIO 读帧"
 		(exclude_from_sim no)
 		(at 252.73 88.7095 0)
 		(effects
@@ -3512,20 +3512,12 @@
 		(uuid "ed14e391-4268-5753-8198-4579f5620fbf")
 	)
 	(no_connect
-		(at 41.91 90.17)
-		(uuid "4b3443bd-5dd2-521d-870b-e7cb19a1a7d4")
-	)
-	(no_connect
 		(at 82.55 86.36)
 		(uuid "594ec267-1fb2-5373-9269-e8d840551040")
 	)
 	(no_connect
 		(at 241.3 219.71)
 		(uuid "61c8d1bf-7d23-5ee8-bcb9-a69c1b213c5b")
-	)
-	(no_connect
-		(at 82.55 88.9)
-		(uuid "8c45407a-5a2a-5f1a-88e8-802729d75898")
 	)
 	(wire
 		(pts
@@ -3667,6 +3659,16 @@
 			(color 0 111 109 1)
 		)
 		(uuid "24d0ae2c-47a3-59ad-8bef-cf3953c773dc")
+	)
+	(wire
+		(pts
+			(xy 82.55 88.9) (xy 86.36 88.9)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "252dd275-b0b2-43c4-965f-002c05707389")
 	)
 	(wire
 		(pts
@@ -4596,6 +4598,16 @@
 	)
 	(wire
 		(pts
+			(xy 41.91 90.17) (xy 38.1 90.17)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c641ecb6-56ef-42d9-b15f-fdfd29fb59ef")
+	)
+	(wire
+		(pts
 			(xy 82.55 53.34) (xy 86.36 53.34)
 		)
 		(stroke
@@ -5266,6 +5278,17 @@
 		)
 		(uuid "4c4dc997-bc14-5def-9194-83b61f03382e")
 	)
+	(hierarchical_label "A_TERM"
+		(shape output)
+		(at 38.1 90.17 180)
+		(effects
+			(font
+				(size 1.04 1.04)
+			)
+			(justify right)
+		)
+		(uuid "567f665c-f98c-4ae1-9ade-8319c73751f5")
+	)
 	(hierarchical_label "A_EN"
 		(shape input)
 		(at 152.4 55.88 180)
@@ -5276,6 +5299,17 @@
 			(justify right)
 		)
 		(uuid "7226b96d-cfb8-5a75-a553-88555fb16b58")
+	)
+	(hierarchical_label "RF_CE"
+		(shape output)
+		(at 86.36 88.9 0)
+		(effects
+			(font
+				(size 1.04 1.04)
+			)
+			(justify left)
+		)
+		(uuid "72479834-a9ed-4471-b826-27bfb6317d15")
 	)
 	(hierarchical_label "A_CFG_N"
 		(shape input)
@@ -5332,8 +5366,8 @@
 		)
 		(uuid "a7aa6fe5-f3c6-5d3a-9a63-269270f5a926")
 	)
-	(hierarchical_label "A_COUNT"
-		(shape output)
+	(hierarchical_label "A_RD_N"
+		(shape input)
 		(at 86.36 58.42 0)
 		(effects
 			(font
@@ -5343,7 +5377,7 @@
 		)
 		(uuid "b65f0690-30f8-57fe-bda7-934dedf07eea")
 	)
-	(hierarchical_label "A_CAP"
+	(hierarchical_label "A_SDO"
 		(shape output)
 		(at 86.36 73.66 0)
 		(effects

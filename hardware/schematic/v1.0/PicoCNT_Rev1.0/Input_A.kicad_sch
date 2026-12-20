@@ -1130,6 +1130,221 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "PicoCNT:KH-PBJ-6508128"
+			(pin_names
+				(offset 0)
+				(hide yes)
+			)
+			(exclude_from_sim yes)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "SH"
+				(at 0 3.81 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "KH-PBJ-6508128"
+				(at 0 6.35 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" "PicoCNT:KH-PBJ-6508128"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2312071717_Shenzhen-Kinghelm-Elec-KH-PBJ-6508128_C19631112.pdf"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "301 stainless steel L6.5*W0.8*H1.28 Mist tin after base coating - Shielding clip ROHS"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "LCSC" "C19631112"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Manufacturer" "Shenzhen Kinghelm Elec"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Manufacturer Part" "KH-PBJ-6508128"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "C19631112 KH-PBJ-6508128 SMD_L6.5-W0.8_PTC0703B Shenzhen Kinghelm Elec"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "KH-PBJ-6508128_0_1"
+				(rectangle
+					(start -6.35 1.27)
+					(end 6.35 -1.27)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+			)
+			(symbol "KH-PBJ-6508128_1_1"
+				(pin passive line
+					(at -5.08 -3.81 90)
+					(length 2.54)
+					(name "GND"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -2.54 -3.81 90)
+					(length 2.54)
+					(name "GND"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -3.81 90)
+					(length 2.54)
+					(name "GND"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 2.54 -3.81 90)
+					(length 2.54)
+					(name "GND"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "4"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 5.08 -3.81 90)
+					(length 2.54)
+					(name "GND"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "5"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "PicoCNT:MAX2880ETP+"
 			(pin_names
 				(offset 0.9)
@@ -3590,6 +3805,18 @@
 		)
 		(uuid "a7166192-492e-5226-ba81-001a474f04b4")
 	)
+	(text "A 通道前端屏蔽罩    /    KH-PBJ-6508128 × 4"
+		(exclude_from_sim no)
+		(at 382.27 375.92 0)
+		(effects
+			(font
+				(size 1.6 1.6)
+				(bold yes)
+				(color 0 111 109 1)
+			)
+		)
+		(uuid "a8b53ec5-6557-4289-b187-be9e53240464")
+	)
 	(text "直流串阻与补偿预留"
 		(exclude_from_sim no)
 		(at 124.46 43.18 0)
@@ -3615,7 +3842,7 @@
 		)
 		(uuid "ad3cca22-3096-5052-ba98-5d810ac97f88")
 	)
-	(text "→ U21.6   /   反相边沿"
+	(text "→ U21.1   /   反相边沿"
 		(exclude_from_sim no)
 		(at 309.88 83.82 0)
 		(effects
@@ -3795,6 +4022,12 @@
 		(uuid "076d7976-48fe-5215-8799-72862176602f")
 	)
 	(junction
+		(at 391.16 388.62)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "10dd2995-a7ba-43f3-ab6e-a42da979f4ea")
+	)
+	(junction
 		(at 293.37 280.67)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -3811,6 +4044,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "263f56c7-e361-5ac3-accf-d7f7a63e945b")
+	)
+	(junction
+		(at 375.92 388.62)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "29ac4de5-0112-4bfa-804a-ea91418c9a67")
 	)
 	(junction
 		(at 448.31 167.64)
@@ -3861,6 +4100,24 @@
 		(uuid "3fd779b2-81da-52ef-b5d2-e08a6f0d8745")
 	)
 	(junction
+		(at 373.38 388.62)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "425a0dfa-b7ad-4e03-b117-573cb42a5fa3")
+	)
+	(junction
+		(at 408.94 388.62)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "4a59090c-3114-43b1-8414-8ded4a03a115")
+	)
+	(junction
+		(at 393.7 388.62)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "4ced3362-6fcb-43db-8cd2-7cd3cbee51d1")
+	)
+	(junction
 		(at 345.44 172.72)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -3895,6 +4152,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "600fc351-f328-5f6c-915a-9e3d1cdf9160")
+	)
+	(junction
+		(at 353.06 388.62)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "615e2b0f-2854-4429-b0df-937689c353e5")
 	)
 	(junction
 		(at 165.1 167.64)
@@ -3945,6 +4208,12 @@
 		(uuid "9c60b81f-fdef-5106-a2d6-123de0111f95")
 	)
 	(junction
+		(at 411.48 388.62)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "aeee0473-8a6d-4383-b29d-c4aeded0bada")
+	)
+	(junction
 		(at 314.96 280.67)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -3955,6 +4224,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "bd0e0ac0-223c-5004-862e-051807efedd2")
+	)
+	(junction
+		(at 406.4 388.62)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "c168a5ff-c7c9-4043-a5c1-7661aa0f1a68")
 	)
 	(junction
 		(at 454.66 312.42)
@@ -3969,16 +4244,40 @@
 		(uuid "ca86f12e-009d-545f-af6e-1cce7533b651")
 	)
 	(junction
+		(at 355.6 388.62)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "d94a6818-ae42-421f-a3f3-bac97244d0ef")
+	)
+	(junction
 		(at 177.8 73.66)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "e063ef26-66a3-5cd6-8c84-56259e86973d")
 	)
 	(junction
+		(at 370.84 388.62)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "e6683312-6259-4ea9-bfa1-e3015e496d5c")
+	)
+	(junction
+		(at 388.62 388.62)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "f3ee0813-2c51-440c-b331-0532ff355a6a")
+	)
+	(junction
 		(at 476.25 264.16)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "f4155b1e-d6f0-5eb4-99ab-cbcddd893f71")
+	)
+	(junction
+		(at 358.14 388.62)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "ff17c8e3-f1d0-4800-8cdd-35f49e54b0f3")
 	)
 	(no_connect
 		(at 114.3 175.26)
@@ -3987,6 +4286,16 @@
 	(no_connect
 		(at 147.32 288.29)
 		(uuid "8da77930-563d-513d-b6fb-a35906baf44b")
+	)
+	(wire
+		(pts
+			(xy 373.38 388.62) (xy 373.38 389.89)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "00d25d08-ecb2-4252-ab56-0b015bc3e3bf")
 	)
 	(wire
 		(pts
@@ -4087,6 +4396,16 @@
 			(type default)
 		)
 		(uuid "0f4b998d-b35c-5ac0-ac1d-1ee8db2144b6")
+	)
+	(wire
+		(pts
+			(xy 411.48 388.62) (xy 414.02 388.62)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "10f3b3c4-36ad-4626-8c14-d9306bd2a2c4")
 	)
 	(wire
 		(pts
@@ -4230,6 +4549,26 @@
 	)
 	(wire
 		(pts
+			(xy 375.92 388.62) (xy 378.46 388.62)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1b623c1b-87fe-4119-bb45-f9896d0fa592")
+	)
+	(wire
+		(pts
+			(xy 391.16 388.62) (xy 391.16 389.89)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1bc56a14-07bf-494f-9958-85994e0bac55")
+	)
+	(wire
+		(pts
 			(xy 127 187.96) (xy 127 193.04)
 		)
 		(stroke
@@ -4260,6 +4599,36 @@
 	)
 	(wire
 		(pts
+			(xy 350.52 388.62) (xy 353.06 388.62)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1e220a18-a367-48b2-9d91-ec69d6b24dba")
+	)
+	(wire
+		(pts
+			(xy 358.14 388.62) (xy 360.68 388.62)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1ea4ce62-1f33-4929-a0e5-e3448abaa65f")
+	)
+	(wire
+		(pts
+			(xy 355.6 388.62) (xy 358.14 388.62)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1eaa01b3-ffc1-42cc-b120-a84c2f489d78")
+	)
+	(wire
+		(pts
 			(xy 246.38 88.9) (xy 256.54 88.9)
 		)
 		(stroke
@@ -4267,6 +4636,16 @@
 			(type default)
 		)
 		(uuid "1f897661-3c9b-5895-9010-141a77cdc2d0")
+	)
+	(wire
+		(pts
+			(xy 403.86 388.62) (xy 406.4 388.62)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "210efc7e-dc32-4820-bac3-65d1bfdbb8e9")
 	)
 	(wire
 		(pts
@@ -4367,6 +4746,16 @@
 			(type default)
 		)
 		(uuid "2d0fe02b-0597-57e7-a64b-e87b29ac859e")
+	)
+	(wire
+		(pts
+			(xy 353.06 388.62) (xy 355.6 388.62)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2ea26c21-4557-4907-bb1c-6d01d21ffb1f")
 	)
 	(wire
 		(pts
@@ -4478,6 +4867,16 @@
 			(type default)
 		)
 		(uuid "406d1daf-6eed-5a79-97c3-bb4cb7db2b4d")
+	)
+	(wire
+		(pts
+			(xy 408.94 388.62) (xy 411.48 388.62)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "419bc2a3-ca62-4978-91d7-03a180348af5")
 	)
 	(wire
 		(pts
@@ -4741,6 +5140,26 @@
 		)
 		(uuid "6a1e77c0-0dfc-5a79-bbfb-ecfeee271513")
 	)
+	(wire
+		(pts
+			(xy 388.62 388.62) (xy 391.16 388.62)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6a6592f9-45d9-4141-9ac2-92ed5da73694")
+	)
+	(wire
+		(pts
+			(xy 406.4 388.62) (xy 408.94 388.62)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6aa355e7-ca6d-40f5-9bee-79e75ca4e3f6")
+	)
 	(polyline
 		(pts
 			(xy 391.16 33.655) (xy 575.31 33.655)
@@ -4782,6 +5201,16 @@
 			(color 155 179 185 1)
 		)
 		(uuid "73585377-871a-5c7c-9816-338be9ea277d")
+	)
+	(wire
+		(pts
+			(xy 393.7 388.62) (xy 396.24 388.62)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "763ee7d2-c422-4153-8ea4-e122aa676a3a")
 	)
 	(wire
 		(pts
@@ -5026,6 +5455,16 @@
 	)
 	(wire
 		(pts
+			(xy 408.94 388.62) (xy 408.94 389.89)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9f267fc1-161c-4172-8986-9deee513a42b")
+	)
+	(wire
+		(pts
 			(xy 474.98 314.96) (xy 466.09 314.96)
 		)
 		(stroke
@@ -5033,6 +5472,16 @@
 			(type default)
 		)
 		(uuid "9f7c14d3-a2a7-5ccb-bab6-2d950ae0b555")
+	)
+	(wire
+		(pts
+			(xy 355.6 388.62) (xy 355.6 389.89)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a0234820-8c5b-4f98-b442-edab82c25a9f")
 	)
 	(wire
 		(pts
@@ -5207,6 +5656,16 @@
 	)
 	(wire
 		(pts
+			(xy 370.84 388.62) (xy 373.38 388.62)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b71970a5-2c23-4b82-b2fe-e09db8becb31")
+	)
+	(wire
+		(pts
 			(xy 146.05 55.88) (xy 161.29 55.88)
 		)
 		(stroke
@@ -5294,6 +5753,16 @@
 			(type default)
 		)
 		(uuid "bee6d085-24fb-5c34-9f36-56829a719d4c")
+	)
+	(wire
+		(pts
+			(xy 391.16 388.62) (xy 393.7 388.62)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "bfe26339-15e7-46e1-a86d-9b9d1520d350")
 	)
 	(wire
 		(pts
@@ -5447,6 +5916,16 @@
 	)
 	(wire
 		(pts
+			(xy 373.38 388.62) (xy 375.92 388.62)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "cc4614e2-b34f-4559-8a69-7b5f9a01ad60")
+	)
+	(wire
+		(pts
 			(xy 105.41 205.74) (xy 127 205.74)
 		)
 		(stroke
@@ -5576,6 +6055,16 @@
 			(type default)
 		)
 		(uuid "da06d2f4-0a4f-52d5-814e-5cdb2ca65d32")
+	)
+	(wire
+		(pts
+			(xy 386.08 388.62) (xy 388.62 388.62)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "da18fe42-0ffb-4d7d-b931-d980b2b9dc93")
 	)
 	(wire
 		(pts
@@ -5767,6 +6256,16 @@
 			(type default)
 		)
 		(uuid "f2ff54d1-e63d-5425-9f63-3013cee99b46")
+	)
+	(wire
+		(pts
+			(xy 368.3 388.62) (xy 370.84 388.62)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f30e1f26-b7e2-4ad6-b758-6dcb9c3cd507")
 	)
 	(wire
 		(pts
@@ -7697,6 +8196,80 @@
 			(project "PicoCNT_Rev1.0"
 				(path "/9fb9f14b-73f6-49f8-a5ef-606630fce0b8/912c4d59-b41e-5272-aef8-e9a668dab668"
 					(reference "R104")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 355.6 389.89 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "2593f91d-9caf-49ac-bc99-1e39d32b7daa")
+		(property "Reference" "#PWR0291"
+			(at 355.6 386.08 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 355.6 393.7 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 355.6 389.89 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 355.6 389.89 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 355.6 389.89 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "41901fc7-cacc-474e-bd58-a5bc1bc5be65")
+		)
+		(instances
+			(project "PicoCNT_Rev1.0"
+				(path "/9fb9f14b-73f6-49f8-a5ef-606630fce0b8/912c4d59-b41e-5272-aef8-e9a668dab668"
+					(reference "#PWR0291")
 					(unit 1)
 				)
 			)
@@ -9784,6 +10357,80 @@
 		)
 	)
 	(symbol
+		(lib_id "power:GND")
+		(at 391.16 389.89 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "5e91cfc9-30ec-4465-a255-368476383ea1")
+		(property "Reference" "#PWR0293"
+			(at 391.16 386.08 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 391.16 393.7 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 391.16 389.89 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 391.16 389.89 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 391.16 389.89 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "f2c3699a-184d-4867-8a77-9132defe9b77")
+		)
+		(instances
+			(project "PicoCNT_Rev1.0"
+				(path "/9fb9f14b-73f6-49f8-a5ef-606630fce0b8/912c4d59-b41e-5272-aef8-e9a668dab668"
+					(reference "#PWR0293")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "PicoCNT:R_0603")
 		(at 82.55 86.36 0)
 		(unit 1)
@@ -9966,6 +10613,80 @@
 			(project "PicoCNT_Rev1.0"
 				(path "/9fb9f14b-73f6-49f8-a5ef-606630fce0b8/912c4d59-b41e-5272-aef8-e9a668dab668"
 					(reference "#PWR0216")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 408.94 389.89 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "64ae4b6f-d0be-404e-9a36-6aada2ea039d")
+		(property "Reference" "#PWR0294"
+			(at 408.94 386.08 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 408.94 393.7 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 408.94 389.89 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 408.94 389.89 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 408.94 389.89 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "18da807e-22b2-4884-ab93-9e2d4c8a8ae7")
+		)
+		(instances
+			(project "PicoCNT_Rev1.0"
+				(path "/9fb9f14b-73f6-49f8-a5ef-606630fce0b8/912c4d59-b41e-5272-aef8-e9a668dab668"
+					(reference "#PWR0294")
 					(unit 1)
 				)
 			)
@@ -12131,6 +12852,128 @@
 			(project "PicoCNT_Rev1.0"
 				(path "/9fb9f14b-73f6-49f8-a5ef-606630fce0b8/912c4d59-b41e-5272-aef8-e9a668dab668"
 					(reference "C23")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "PicoCNT:KH-PBJ-6508128")
+		(at 391.16 384.81 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim yes)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "aa6eb9a0-8964-494c-ab12-5dd6a77b842f")
+		(property "Reference" "SH203"
+			(at 391.16 381 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "KH-PBJ-6508128"
+			(at 391.16 378.46 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "PicoCNT:KH-PBJ-6508128"
+			(at 391.16 384.81 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2312071717_Shenzhen-Kinghelm-Elec-KH-PBJ-6508128_C19631112.pdf"
+			(at 391.16 384.81 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "301 stainless steel L6.5*W0.8*H1.28 Mist tin after base coating - Shielding clip ROHS"
+			(at 391.16 384.81 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C19631112"
+			(at 391.16 384.81 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Shenzhen Kinghelm Elec"
+			(at 391.16 384.81 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer Part" "KH-PBJ-6508128"
+			(at 391.16 384.81 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "ef9d96f3-241a-4e15-b854-8d9ce23bccaf")
+		)
+		(pin "2"
+			(uuid "664790f1-9e92-403b-8f17-e812112327e9")
+		)
+		(pin "3"
+			(uuid "2633cab9-ec7d-4645-9225-ce82e65eb4de")
+		)
+		(pin "4"
+			(uuid "9ef3fcc5-9b42-4f6c-89e7-5f7caafb760e")
+		)
+		(pin "5"
+			(uuid "32c657e1-3e13-4d36-918b-ffd8b0d6d25e")
+		)
+		(instances
+			(project "PicoCNT_Rev1.0"
+				(path "/9fb9f14b-73f6-49f8-a5ef-606630fce0b8/912c4d59-b41e-5272-aef8-e9a668dab668"
+					(reference "SH203")
 					(unit 1)
 				)
 			)
@@ -14329,6 +15172,80 @@
 		)
 	)
 	(symbol
+		(lib_id "power:GND")
+		(at 373.38 389.89 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "ce568de1-4183-42e4-9257-9f1f7ba59351")
+		(property "Reference" "#PWR0292"
+			(at 373.38 386.08 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 373.38 393.7 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 373.38 389.89 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 373.38 389.89 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 373.38 389.89 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "ba693233-f47b-4f30-837c-301aa708f156")
+		)
+		(instances
+			(project "PicoCNT_Rev1.0"
+				(path "/9fb9f14b-73f6-49f8-a5ef-606630fce0b8/912c4d59-b41e-5272-aef8-e9a668dab668"
+					(reference "#PWR0292")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "PicoCNT:C_0603")
 		(at 140.97 167.64 90)
 		(unit 1)
@@ -14771,6 +15688,128 @@
 			(project "PicoCNT_Rev1.0"
 				(path "/9fb9f14b-73f6-49f8-a5ef-606630fce0b8/912c4d59-b41e-5272-aef8-e9a668dab668"
 					(reference "R44")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "PicoCNT:KH-PBJ-6508128")
+		(at 355.6 384.81 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim yes)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "df78bb71-a066-4d6b-bed3-d41f775097f1")
+		(property "Reference" "SH201"
+			(at 355.6 381 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "KH-PBJ-6508128"
+			(at 355.6 378.46 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "PicoCNT:KH-PBJ-6508128"
+			(at 355.6 384.81 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2312071717_Shenzhen-Kinghelm-Elec-KH-PBJ-6508128_C19631112.pdf"
+			(at 355.6 384.81 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "301 stainless steel L6.5*W0.8*H1.28 Mist tin after base coating - Shielding clip ROHS"
+			(at 355.6 384.81 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C19631112"
+			(at 355.6 384.81 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Shenzhen Kinghelm Elec"
+			(at 355.6 384.81 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer Part" "KH-PBJ-6508128"
+			(at 355.6 384.81 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "31745c94-267e-413b-b54d-7ce76a62eae8")
+		)
+		(pin "2"
+			(uuid "9c3af43e-8812-41ba-9ccf-e61588900ca7")
+		)
+		(pin "3"
+			(uuid "9ac4a364-a689-46bf-8cc9-97c0d01a77d5")
+		)
+		(pin "4"
+			(uuid "0a5692bd-1c73-49fb-98f1-5f9d3914915b")
+		)
+		(pin "5"
+			(uuid "ae31bece-bfb4-4270-b872-8e2133ee3551")
+		)
+		(instances
+			(project "PicoCNT_Rev1.0"
+				(path "/9fb9f14b-73f6-49f8-a5ef-606630fce0b8/912c4d59-b41e-5272-aef8-e9a668dab668"
+					(reference "SH201")
 					(unit 1)
 				)
 			)
@@ -15227,6 +16266,128 @@
 		)
 	)
 	(symbol
+		(lib_id "PicoCNT:KH-PBJ-6508128")
+		(at 408.94 384.81 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim yes)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "f3db59c6-3fa9-4b89-b9d2-142d082a35dd")
+		(property "Reference" "SH204"
+			(at 408.94 381 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "KH-PBJ-6508128"
+			(at 408.94 378.46 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "PicoCNT:KH-PBJ-6508128"
+			(at 408.94 384.81 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2312071717_Shenzhen-Kinghelm-Elec-KH-PBJ-6508128_C19631112.pdf"
+			(at 408.94 384.81 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "301 stainless steel L6.5*W0.8*H1.28 Mist tin after base coating - Shielding clip ROHS"
+			(at 408.94 384.81 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C19631112"
+			(at 408.94 384.81 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Shenzhen Kinghelm Elec"
+			(at 408.94 384.81 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer Part" "KH-PBJ-6508128"
+			(at 408.94 384.81 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "7b4810db-8549-4329-9b38-02e1a27144a5")
+		)
+		(pin "2"
+			(uuid "b8c7a9fb-e344-4114-b87a-a45e539705f2")
+		)
+		(pin "3"
+			(uuid "bad064f6-c589-4bdf-9e52-714cdece4db3")
+		)
+		(pin "4"
+			(uuid "b68b896a-f85e-49fa-b48a-a24ec0212b57")
+		)
+		(pin "5"
+			(uuid "1ea2495a-c8d2-4b92-a11a-cb2d9f0a470c")
+		)
+		(instances
+			(project "PicoCNT_Rev1.0"
+				(path "/9fb9f14b-73f6-49f8-a5ef-606630fce0b8/912c4d59-b41e-5272-aef8-e9a668dab668"
+					(reference "SH204")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:GND")
 		(at 54.61 93.98 0)
 		(unit 1)
@@ -15407,6 +16568,128 @@
 			(project "PicoCNT_Rev1.0"
 				(path "/9fb9f14b-73f6-49f8-a5ef-606630fce0b8/912c4d59-b41e-5272-aef8-e9a668dab668"
 					(reference "R107")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "PicoCNT:KH-PBJ-6508128")
+		(at 373.38 384.81 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim yes)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "ff5b35d6-355d-4790-b1b6-b67da8538f2a")
+		(property "Reference" "SH202"
+			(at 373.38 381 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "KH-PBJ-6508128"
+			(at 373.38 378.46 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "PicoCNT:KH-PBJ-6508128"
+			(at 373.38 384.81 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2312071717_Shenzhen-Kinghelm-Elec-KH-PBJ-6508128_C19631112.pdf"
+			(at 373.38 384.81 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "301 stainless steel L6.5*W0.8*H1.28 Mist tin after base coating - Shielding clip ROHS"
+			(at 373.38 384.81 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C19631112"
+			(at 373.38 384.81 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Shenzhen Kinghelm Elec"
+			(at 373.38 384.81 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer Part" "KH-PBJ-6508128"
+			(at 373.38 384.81 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "ae19104a-e2de-4b0d-9594-489d8019609f")
+		)
+		(pin "2"
+			(uuid "cbd2210e-598e-4309-9c35-97c096f1d92c")
+		)
+		(pin "3"
+			(uuid "85f7c6da-594c-41f8-a23f-699f9da14e67")
+		)
+		(pin "4"
+			(uuid "98dc525c-1c20-4c39-93c8-1ee2633b494a")
+		)
+		(pin "5"
+			(uuid "a01238e7-5930-43c2-b034-80d09a3ddcc7")
+		)
+		(instances
+			(project "PicoCNT_Rev1.0"
+				(path "/9fb9f14b-73f6-49f8-a5ef-606630fce0b8/912c4d59-b41e-5272-aef8-e9a668dab668"
+					(reference "SH202")
 					(unit 1)
 				)
 			)

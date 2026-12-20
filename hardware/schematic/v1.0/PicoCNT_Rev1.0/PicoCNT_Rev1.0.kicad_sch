@@ -46,7 +46,7 @@
 		)
 		(uuid "42514043-7565-5d76-b311-7e9edc5bfc0a")
 	)
-	(text "CARD1  ·  U1"
+	(text "U15  ·  U1"
 		(exclude_from_sim no)
 		(at 101.6 261.62 0)
 		(effects
@@ -101,7 +101,7 @@
 		)
 		(uuid "9d769ebb-82b1-5b26-9738-4e88420dc3a2")
 	)
-	(text "第 10 页共用 SPI1 和 I²C1。存储与 USB 引脚待查。"
+	(text "显示共用 SPI1 和 I²C1。SD 共用 SPI3，USB 待查。"
 		(exclude_from_sim no)
 		(at 185.42 252.73 0)
 		(effects
@@ -156,16 +156,6 @@
 			(justify left)
 		)
 		(uuid "fc2b78cb-db27-591e-bda3-a3712cacdad9")
-	)
-	(wire
-		(pts
-			(xy 236.22 130.81) (xy 250.19 130.81)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "06c0fab5-87a5-5cf3-a857-f25e462806aa")
 	)
 	(wire
 		(pts
@@ -299,6 +289,16 @@
 	)
 	(wire
 		(pts
+			(xy 96.52 185.42) (xy 81.28 185.42)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1d0c7f6d-aeed-4e7a-b44d-8a972d6e5ef8")
+	)
+	(wire
+		(pts
 			(xy 149.86 170.18) (xy 185.42 170.18)
 		)
 		(stroke
@@ -416,6 +416,16 @@
 			(type default)
 		)
 		(uuid "32b9bb10-eabb-5747-a301-bc80b2473e53")
+	)
+	(wire
+		(pts
+			(xy 96.52 45.72) (xy 81.28 45.72)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "35429b19-64af-4540-acbc-151a6715ea8a")
 	)
 	(wire
 		(pts
@@ -829,6 +839,16 @@
 	)
 	(wire
 		(pts
+			(xy 96.52 66.04) (xy 81.28 66.04)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "95f132bd-aac0-4580-89f7-cc155e80cd0c")
+	)
+	(wire
+		(pts
 			(xy 57.15 50.8) (xy 71.12 50.8)
 		)
 		(stroke
@@ -969,16 +989,6 @@
 	)
 	(wire
 		(pts
-			(xy 185.42 113.03) (xy 171.45 113.03)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "ae300337-ee96-59c3-a2bb-67901cec5bdb")
-	)
-	(wire
-		(pts
 			(xy 149.86 81.28) (xy 185.42 81.28)
 		)
 		(stroke
@@ -1049,6 +1059,16 @@
 	)
 	(wire
 		(pts
+			(xy 57.15 274.32) (xy 72.39 274.32)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b99384cb-659b-4eef-a211-71f446988931")
+	)
+	(wire
+		(pts
 			(xy 57.15 35.56) (xy 96.52 35.56)
 		)
 		(stroke
@@ -1116,6 +1136,16 @@
 			(type default)
 		)
 		(uuid "c1050645-fc3b-5380-ad53-1b5fc87d9189")
+	)
+	(wire
+		(pts
+			(xy 236.22 213.36) (xy 251.46 213.36)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c2036492-0f96-4b05-850e-fd1590742675")
 	)
 	(wire
 		(pts
@@ -1206,16 +1236,6 @@
 			(type default)
 		)
 		(uuid "e38ee1b6-3788-53db-ac0c-2eb10b506481")
-	)
-	(wire
-		(pts
-			(xy 185.42 125.73) (xy 171.45 125.73)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "e47fb973-b2ea-577b-9e54-095674e8a43a")
 	)
 	(wire
 		(pts
@@ -1357,6 +1377,16 @@
 		)
 		(uuid "04b8a278-63a4-5dfa-8cda-037fbd1bcab2")
 	)
+	(label "RF_CE"
+		(at 81.28 66.04 0)
+		(effects
+			(font
+				(size 1.43 1.43)
+			)
+			(justify left bottom)
+		)
+		(uuid "05cd6d08-ce35-44ae-93a1-48955238328b")
+	)
 	(label "EXT_SEL"
 		(at 250.19 50.8 0)
 		(effects
@@ -1376,6 +1406,16 @@
 			(justify left bottom)
 		)
 		(uuid "08cdbd65-e8fb-5471-86ca-06f466b996c3")
+	)
+	(label "A_TERM"
+		(at 81.28 45.72 0)
+		(effects
+			(font
+				(size 1.43 1.43)
+			)
+			(justify left bottom)
+		)
+		(uuid "0c8e75a9-d8f5-49c9-96ff-06ec75cc3f08")
 	)
 	(label "FE_SCL"
 		(at 251.46 185.42 0)
@@ -1527,6 +1567,16 @@
 		)
 		(uuid "276e5cad-4917-55dd-ba1d-e13ac6888f1b")
 	)
+	(label "B_TERM"
+		(at 81.28 185.42 0)
+		(effects
+			(font
+				(size 1.43 1.43)
+			)
+			(justify left bottom)
+		)
+		(uuid "2aa2f847-8494-495d-9aa3-be332d50416b")
+	)
 	(label "A_CS_N"
 		(at 163.83 50.8 0)
 		(effects
@@ -1596,16 +1646,6 @@
 			(justify right bottom)
 		)
 		(uuid "36de814d-98bd-5920-ab99-5c4d9a713a82")
-	)
-	(label "B_TERM"
-		(at 171.45 125.73 0)
-		(effects
-			(font
-				(size 1.524 1.524)
-			)
-			(justify left bottom)
-		)
-		(uuid "3846f05c-ddbc-57e6-a7e7-a4c18dd8e47c")
 	)
 	(label "A_ARM"
 		(at 163.83 81.28 0)
@@ -1727,7 +1767,7 @@
 		)
 		(uuid "549f4c7e-9903-5286-afc9-a10c789cd48d")
 	)
-	(label "A_CAP"
+	(label "A_SDO"
 		(at 163.83 40.64 0)
 		(effects
 			(font
@@ -1777,17 +1817,7 @@
 		)
 		(uuid "5d3388e7-8e2e-52d7-863e-2bfc06f04f82")
 	)
-	(label "A_TERM"
-		(at 171.45 113.03 0)
-		(effects
-			(font
-				(size 1.524 1.524)
-			)
-			(justify left bottom)
-		)
-		(uuid "5d3427cc-0ef0-5d66-ac8e-839cce3bcbd0")
-	)
-	(label "BL_EN"
+	(label "BL_PWM"
 		(at 251.46 208.28 180)
 		(effects
 			(font
@@ -1857,7 +1887,7 @@
 		)
 		(uuid "720e4bc6-607a-5237-99fa-47e190bcb2dd")
 	)
-	(label "B_CAP"
+	(label "B_SDO"
 		(at 163.83 152.4 0)
 		(effects
 			(font
@@ -1927,7 +1957,7 @@
 		)
 		(uuid "8310d4f9-6c75-595b-90ac-92bad6f62882")
 	)
-	(label "B_COUNT"
+	(label "B_RD_N"
 		(at 162.56 147.32 0)
 		(effects
 			(font
@@ -2117,6 +2147,16 @@
 		)
 		(uuid "b66b704c-d292-5e3f-95a2-a4ef58a3daeb")
 	)
+	(label "TP_INT"
+		(at 72.39 274.32 180)
+		(effects
+			(font
+				(size 1.43 1.43)
+			)
+			(justify right bottom)
+		)
+		(uuid "b7a207cd-af56-4ae0-96c8-e4b1d24e4dcc")
+	)
 	(label "RF_DATA"
 		(at 250.19 118.11 180)
 		(effects
@@ -2257,7 +2297,7 @@
 		)
 		(uuid "d65cbf57-d540-53f9-a891-7f62a66540ac")
 	)
-	(label "A_COUNT"
+	(label "A_RD_N"
 		(at 162.56 35.56 0)
 		(effects
 			(font
@@ -2287,6 +2327,16 @@
 		)
 		(uuid "da20d945-dfef-5960-8a57-94435d37bb27")
 	)
+	(label "TP_INT"
+		(at 251.46 213.36 180)
+		(effects
+			(font
+				(size 1.43 1.43)
+			)
+			(justify right bottom)
+		)
+		(uuid "dcf6fae6-f9f6-46a5-981c-ca78c16a53a3")
+	)
 	(label "J_TDI"
 		(at 346.71 88.9 0)
 		(effects
@@ -2297,7 +2347,7 @@
 		)
 		(uuid "e261b267-66be-5d00-b374-ec69fcd2d2a6")
 	)
-	(label "BL_EN"
+	(label "BL_PWM"
 		(at 72.39 251.46 180)
 		(effects
 			(font
@@ -2346,16 +2396,6 @@
 			(justify left bottom)
 		)
 		(uuid "f8a3482d-f373-5f75-94ff-123a01c1641a")
-	)
-	(label "RF_CE"
-		(at 250.19 130.81 180)
-		(effects
-			(font
-				(size 1.524 1.524)
-			)
-			(justify right bottom)
-		)
-		(uuid "f8c7d482-a887-5d90-8209-940e66552078")
 	)
 	(label "GPS_PPS"
 		(at 250.19 167.64 0)
@@ -2595,7 +2635,7 @@
 	)
 	(sheet
 		(at 20.32 241.3)
-		(size 36.83 30.48)
+		(size 36.83 35.56)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
@@ -2621,7 +2661,7 @@
 			)
 		)
 		(property "Sheetfile" "Display.kicad_sch"
-			(at 20.32 273.05 0)
+			(at 20.32 278.13 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2651,7 +2691,7 @@
 				(justify right)
 			)
 		)
-		(pin "BL_EN" input
+		(pin "BL_PWM" input
 			(at 57.15 251.46 0)
 			(uuid "5c7f0d71-955d-4e67-8078-8570907d655f")
 			(effects
@@ -2711,6 +2751,16 @@
 				(justify right)
 			)
 		)
+		(pin "TP_INT" output
+			(at 57.15 274.32 0)
+			(uuid "a2332653-d313-42b3-8c1c-3b7062a047fc")
+			(effects
+				(font
+					(size 1.5 1.5)
+				)
+				(justify right)
+			)
+		)
 		(instances
 			(project "PicoCNT_Rev1.0"
 				(path "/9fb9f14b-73f6-49f8-a5ef-606630fce0b8"
@@ -2719,6 +2769,14 @@
 			)
 		)
 	)
+	(wire (pts (xy 149.86 248.92) (xy 156.21 248.92)) (stroke (width 0) (type default)) (uuid "1b68a038-cd2f-42ef-b27f-d0230427be5f"))
+	(label "SD_CS_N" (at 156.21 248.92 0) (effects (font (size 1.524 1.524)) (justify left bottom)) (uuid "1934e115-5958-4359-a7c5-dc33df50d6fd"))
+	(wire (pts (xy 149.86 254.0) (xy 156.21 254.0)) (stroke (width 0) (type default)) (uuid "e2adb11d-ec7a-4a6c-989b-2187d271d53f"))
+	(label "B_SCK" (at 156.21 254.0 0) (effects (font (size 1.524 1.524)) (justify left bottom)) (uuid "529a0972-b0a4-44e2-bbb5-8e749d0d3085"))
+	(wire (pts (xy 149.86 259.08) (xy 156.21 259.08)) (stroke (width 0) (type default)) (uuid "51b88caa-c920-4359-bbd6-87e28642e845"))
+	(label "B_MOSI" (at 156.21 259.08 0) (effects (font (size 1.524 1.524)) (justify left bottom)) (uuid "5be65524-eb11-45ce-a349-0e3097879dd9"))
+	(wire (pts (xy 149.86 264.16) (xy 156.21 264.16)) (stroke (width 0) (type default)) (uuid "c521c6b2-11a8-4384-8758-1277057af85c"))
+	(label "B_MISO" (at 156.21 264.16 0) (effects (font (size 1.524 1.524)) (justify left bottom)) (uuid "4ea191ae-ff4f-4ea6-851d-4ac89fa6467c"))
 	(sheet
 		(at 96.52 241.3)
 		(size 53.34 30.48)
@@ -2757,6 +2815,10 @@
 				(justify left top)
 			)
 		)
+		(pin "SD_CS_N" input (at 149.86 248.92 0) (uuid "9f4cdd54-e2bb-4f4d-bca2-da2615fe0102") (effects (font (size 1.6 1.6)) (justify right)))
+		(pin "B_SCK" input (at 149.86 254.0 0) (uuid "9054b4ab-fa61-4862-abe1-4342cde4554d") (effects (font (size 1.6 1.6)) (justify right)))
+		(pin "B_MOSI" input (at 149.86 259.08 0) (uuid "0b809ca9-894f-4b28-b2cb-b274448e0b90") (effects (font (size 1.6 1.6)) (justify right)))
+		(pin "B_MISO" bidirectional (at 149.86 264.16 0) (uuid "5115db6f-c3d1-4699-b8b6-0ebad91eb59d") (effects (font (size 1.6 1.6)) (justify right)))
 		(instances
 			(project "PicoCNT_Rev1.0"
 				(path "/9fb9f14b-73f6-49f8-a5ef-606630fce0b8"
@@ -3245,7 +3307,7 @@
 				(justify right)
 			)
 		)
-		(pin "A_COUNT" output
+		(pin "A_RD_N" input
 			(at 149.86 35.56 0)
 			(uuid "bf2adedb-c7ac-5001-8ae4-cebc6088c835")
 			(effects
@@ -3255,7 +3317,7 @@
 				(justify right)
 			)
 		)
-		(pin "A_CAP" output
+		(pin "A_SDO" output
 			(at 149.86 40.64 0)
 			(uuid "f88ce2ae-ff11-5ac9-8707-a6ddb1e793f6")
 			(effects
@@ -3353,6 +3415,26 @@
 					(size 1.6 1.6)
 				)
 				(justify right)
+			)
+		)
+		(pin "A_TERM" output
+			(at 96.52 45.72 180)
+			(uuid "4747b5d4-71c6-41c1-bc79-0bb211a50f4a")
+			(effects
+				(font
+					(size 1.5 1.5)
+				)
+				(justify left)
+			)
+		)
+		(pin "RF_CE" output
+			(at 96.52 66.04 180)
+			(uuid "87084f6e-24ad-4220-a762-9dd5b00c62df")
+			(effects
+				(font
+					(size 1.5 1.5)
+				)
+				(justify left)
 			)
 		)
 		(instances
@@ -3691,6 +3773,8 @@
 			)
 		)
 	)
+	(wire (pts (xy 185.42 210.82) (xy 163.83 210.82)) (stroke (width 0) (type default)) (uuid "b2cc8479-fee3-4c0b-b2e0-61975023196e"))
+	(label "SD_CS_N" (at 163.83 210.82 0) (effects (font (size 1.524 1.524)) (justify left bottom)) (uuid "fb750bed-a2b2-486b-8fd8-6964eed2a5d7"))
 	(sheet
 		(at 185.42 27.94)
 		(size 50.8 187.96)
@@ -3729,7 +3813,7 @@
 				(justify left top)
 			)
 		)
-		(pin "A_COUNT" input
+		(pin "A_RD_N" output
 			(at 185.42 35.56 180)
 			(uuid "e5d1a870-2238-507d-bc5b-73e6844728f5")
 			(effects
@@ -3739,7 +3823,7 @@
 				(justify left)
 			)
 		)
-		(pin "A_CAP" input
+		(pin "A_SDO" input
 			(at 185.42 40.64 180)
 			(uuid "74d3b583-52a0-5633-ae94-d461fadad107")
 			(effects
@@ -3829,7 +3913,7 @@
 				(justify left)
 			)
 		)
-		(pin "B_COUNT" input
+		(pin "B_RD_N" output
 			(at 185.42 147.32 180)
 			(uuid "03b09aa7-fc8e-54a1-9ce5-40392cd36dc4")
 			(effects
@@ -3839,7 +3923,7 @@
 				(justify left)
 			)
 		)
-		(pin "B_CAP" input
+		(pin "B_SDO" input
 			(at 185.42 152.4 180)
 			(uuid "5cfec716-f406-571e-8817-daf96d0b5c45")
 			(effects
@@ -3939,29 +4023,9 @@
 				(justify left)
 			)
 		)
-		(pin "A_TERM" output
-			(at 185.42 113.03 180)
-			(uuid "6bcc37a0-bfc2-5178-ba76-55995d01cc88")
-			(effects
-				(font
-					(size 1.6 1.6)
-				)
-				(justify left)
-			)
-		)
 		(pin "A_LVL" input
 			(at 185.42 118.11 180)
 			(uuid "dd651ff5-625f-5bb7-82d3-16a6eeab45ee")
-			(effects
-				(font
-					(size 1.6 1.6)
-				)
-				(justify left)
-			)
-		)
-		(pin "B_TERM" output
-			(at 185.42 125.73 180)
-			(uuid "9f14fd2e-9057-5917-9314-ae5850a514ee")
 			(effects
 				(font
 					(size 1.6 1.6)
@@ -4002,16 +4066,6 @@
 		(pin "RF_LE" output
 			(at 236.22 125.73 0)
 			(uuid "b9316f93-7521-543a-81c8-f9422378f4c4")
-			(effects
-				(font
-					(size 1.6 1.6)
-				)
-				(justify right)
-			)
-		)
-		(pin "RF_CE" output
-			(at 236.22 130.81 0)
-			(uuid "ffa278ec-3c98-5d4a-a2c4-ce2c64a57f2d")
 			(effects
 				(font
 					(size 1.6 1.6)
@@ -4159,7 +4213,7 @@
 				(justify right)
 			)
 		)
-		(pin "BL_EN" output
+		(pin "BL_PWM" output
 			(at 236.22 208.28 0)
 			(uuid "2ce5de12-7217-4afb-a9eb-a12010198eed")
 			(effects
@@ -4169,6 +4223,17 @@
 				(justify right)
 			)
 		)
+		(pin "TP_INT" input
+			(at 236.22 213.36 0)
+			(uuid "d56fff40-969f-431d-aa1e-b6a5899cca16")
+			(effects
+				(font
+					(size 1.5 1.5)
+				)
+				(justify right)
+			)
+		)
+		(pin "SD_CS_N" output (at 185.42 210.82 180) (uuid "9acc0bfc-fc18-420f-81b5-a2b6c39f3195") (effects (font (size 1.6 1.6)) (justify left)))
 		(instances
 			(project "PicoCNT_Rev1.0"
 				(path "/9fb9f14b-73f6-49f8-a5ef-606630fce0b8"
@@ -4345,7 +4410,7 @@
 				(justify right)
 			)
 		)
-		(pin "B_COUNT" output
+		(pin "B_RD_N" input
 			(at 149.86 147.32 0)
 			(uuid "cb66388e-bf1e-5db8-a002-b2819c02790c")
 			(effects
@@ -4355,7 +4420,7 @@
 				(justify right)
 			)
 		)
-		(pin "B_CAP" output
+		(pin "B_SDO" output
 			(at 149.86 152.4 0)
 			(uuid "d5e57242-ab30-53ea-8222-abd7a87a087e")
 			(effects
@@ -4443,6 +4508,16 @@
 					(size 1.6 1.6)
 				)
 				(justify right)
+			)
+		)
+		(pin "B_TERM" output
+			(at 96.52 185.42 180)
+			(uuid "bae1afbf-4844-4bdf-a0f9-092e42abc11e")
+			(effects
+				(font
+					(size 1.5 1.5)
+				)
+				(justify left)
 			)
 		)
 		(instances

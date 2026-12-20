@@ -2576,7 +2576,7 @@
 		)
 		(uuid "0b20972f-d46b-49d6-a3b3-750128e4a763")
 	)
-	(text "PA0    COUNT  /  TMR2_CH1             PB9    CAP  /  TMR4_CH4"
+	(text "PA0    RD_N 输出       PB9    SDO 输入    /    GPIO 读帧"
 		(exclude_from_sim no)
 		(at 252.73 88.7095 0)
 		(effects
@@ -2625,6 +2625,18 @@
 			(justify left)
 		)
 		(uuid "207c7553-ae04-53c6-80fc-438fc05b451d")
+	)
+	(text "REF 同步门控，关门后冻结事件数，溢出置位。"
+		(exclude_from_sim no)
+		(at 16.51 36.83 0)
+		(effects
+			(font
+				(size 1.4 1.4)
+				(color 36 70 91 1)
+			)
+			(justify left)
+		)
+		(uuid "2110c026-4e67-4cb5-9ea0-b9cd0ea6dd2c")
 	)
 	(text "09    /    计时约束     ·     模式 1"
 		(exclude_from_sim no)
@@ -2826,7 +2838,7 @@
 		)
 		(uuid "4d6a2e05-26ba-5d0b-9a5a-24e71635bfaf")
 	)
-	(text "CFG_N 选 CPLD 写入，CS_N 选 TDC。两片选互斥，停测后切源。"
+	(text "CFG_N 写配置，CS_N 读写 TDC，RD_N 读计数。片选互斥。"
 		(exclude_from_sim no)
 		(at 252.73 95.758 0)
 		(effects
@@ -2874,7 +2886,7 @@
 		)
 		(uuid "61d3bb77-200f-5f60-ad43-5b82b1dabb8a")
 	)
-	(text "边界    原机直通 50 MHz、÷8 档 350 MHz 仅作参考。须验证 CPLD 速度级与时序、主控计数带宽及逻辑电平。"
+	(text "读帧    RD_N 拉低后按 SCK 下降沿移出，主控上升沿采样。帧含溢出、事件数和参考偏移。位宽、跨时钟同步和最高频率待综合验证。"
 		(exclude_from_sim no)
 		(at 16.51 280.67 0)
 		(effects
@@ -2898,7 +2910,7 @@
 		)
 		(uuid "6d02cca8-cf71-5613-80d8-433d9882383e")
 	)
-	(text "START 取 ARM 后的首个有效边沿。STOP 与 CAP 对齐同一参考沿。"
+	(text "ARM 后首沿发 START，STOP 取安全参考沿，记录偏移周期。"
 		(exclude_from_sim no)
 		(at 121.92 90.17 0)
 		(effects
@@ -2911,7 +2923,7 @@
 		)
 		(uuid "7dca6f85-677f-5150-9295-5f9b63cd508d")
 	)
-	(text "CAP 与 STOP 始终同周期。"
+	(text "STOP 锁定参考周期。"
 		(exclude_from_sim no)
 		(at 325.12 232.918 0)
 		(effects
@@ -2986,7 +2998,7 @@
 		)
 		(uuid "99ed94bf-9914-54dc-96dd-4dd3f327be91")
 	)
-	(text "参考周期约 241.7 ns。"
+	(text "REF 约 4.1379 MHz。"
 		(exclude_from_sim no)
 		(at 325.12 204.47 0)
 		(effects
@@ -3011,7 +3023,7 @@
 		)
 		(uuid "a3d9a96f-af4f-4203-97cd-9bbbbb1020ca")
 	)
-	(text "先稳定时钟并配置 TDC，再允许 CPLD 捕获首沿。"
+	(text "RD_N 内部上拉，SDO 高示就绪。读完再 ARM。"
 		(exclude_from_sim no)
 		(at 17.78 254 0)
 		(effects
@@ -3023,7 +3035,7 @@
 		)
 		(uuid "a5ab4ae9-7b9d-5447-9c66-fff16edec168")
 	)
-	(text "01    /    U24     ·     输入选择与分频"
+	(text "01    /    U24     ·     选沿、预分频与计数"
 		(exclude_from_sim no)
 		(at 16.51 29.21 0)
 		(effects
@@ -3060,7 +3072,7 @@
 		)
 		(uuid "abe0aa41-bc31-468a-944b-3595a215cafd")
 	)
-	(text "05    /    通道 B      ·      事件选择、粗计数与精细计时"
+	(text "05    /    通道 B      ·      CPLD 门控计数与 TDC 插值"
 		(exclude_from_sim no)
 		(at 16.51 16.51 0)
 		(effects
@@ -3110,7 +3122,7 @@
 		)
 		(uuid "c3bee603-2d89-47d4-a5eb-d1031a0afa04")
 	)
-	(text "EN 与 ARM 下拉，两个片选上拉，INT_N 低有效。"
+	(text "EN、ARM 下拉，片选上拉。B_TERM 初值低。"
 		(exclude_from_sim no)
 		(at 17.78 247.65 0)
 		(effects
@@ -3324,10 +3336,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "fc2ce130-0827-5a87-848e-5b68dc8d520a")
-	)
-	(no_connect
-		(at 41.91 90.17)
-		(uuid "0c9d5da1-fd13-5640-b5f4-7cc472098f27")
 	)
 	(no_connect
 		(at 41.91 64.77)
@@ -3927,6 +3935,16 @@
 			(type default)
 		)
 		(uuid "78a8f87f-c756-5b6e-8f6a-4314fb0d40cd")
+	)
+	(wire
+		(pts
+			(xy 41.91 90.17) (xy 38.1 90.17)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7c5da4f6-38da-40a7-b2da-cefa2f9a9081")
 	)
 	(wire
 		(pts
@@ -4815,8 +4833,8 @@
 		)
 		(uuid "08ab9395-80a6-58ce-be52-144053be18d5")
 	)
-	(hierarchical_label "B_COUNT"
-		(shape output)
+	(hierarchical_label "B_RD_N"
+		(shape input)
 		(at 86.36 58.42 0)
 		(effects
 			(font
@@ -5013,6 +5031,17 @@
 		)
 		(uuid "bf794fe6-d5c1-5163-b08d-0cc847685eeb")
 	)
+	(hierarchical_label "B_TERM"
+		(shape output)
+		(at 38.1 90.17 180)
+		(effects
+			(font
+				(size 1.04 1.04)
+			)
+			(justify right)
+		)
+		(uuid "ea416905-496c-4ead-86ad-92c20b1b0523")
+	)
 	(hierarchical_label "B_EDGE"
 		(shape input)
 		(at 38.1 49.53 180)
@@ -5024,7 +5053,7 @@
 		)
 		(uuid "ee4708c8-4f16-4310-bb2d-654a8d5c4984")
 	)
-	(hierarchical_label "B_CAP"
+	(hierarchical_label "B_SDO"
 		(shape output)
 		(at 86.36 73.66 0)
 		(effects

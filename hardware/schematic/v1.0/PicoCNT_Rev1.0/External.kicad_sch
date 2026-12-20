@@ -1995,7 +1995,7 @@
 		)
 		(uuid "6727c790-96de-5710-bca9-a41515cf065a")
 	)
-	(text "P1.8 由 U22 经 R508、R41 输出 Vtune，外部调谐器须共地、输入高阻。"
+	(text "P1.8 由 U503 经 R508、R41 输出 Vtune，外部调谐器须共地、输入高阻。"
 		(exclude_from_sim no)
 		(at 19.05 261.112 0)
 		(effects
