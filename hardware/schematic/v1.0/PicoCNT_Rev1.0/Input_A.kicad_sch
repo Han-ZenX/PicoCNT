@@ -1015,121 +1015,6 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "PicoCNT:FE_BAT_1x02"
-			(pin_names
-				(offset 1.016)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "J"
-				(at 0 -13.97 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Value" "FE_BAT_1x02"
-				(at 0 -11.43 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Footprint" "PicoCNT:Header_1x02_P2.54"
-				(at 0 -8.89 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Datasheet" "~"
-				(at 0 -6.35 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" "Protected switched 1S battery input; not a charger"
-				(at 0 -3.81 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "FE_BAT_1x02_0_1"
-				(rectangle
-					(start -6.35 5.08)
-					(end 6.35 -5.08)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type background)
-					)
-				)
-			)
-			(symbol "FE_BAT_1x02_1_1"
-				(pin power_out line
-					(at 11.43 2.54 180)
-					(length 5.08)
-					(name "BAT+"
-						(effects
-							(font
-								(size 1.1 1.1)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.02 1.02)
-							)
-						)
-					)
-				)
-				(pin power_out line
-					(at 11.43 -2.54 180)
-					(length 5.08)
-					(name "GND"
-						(effects
-							(font
-								(size 1.1 1.1)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1.02 1.02)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
 		(symbol "PicoCNT:KH-PBJ-6508128"
 			(pin_names
 				(offset 0)
@@ -3575,7 +3460,7 @@
 		)
 		(uuid "4837dffd-699d-5834-b515-3e8862a21c68")
 	)
-	(text "J101 表示电池总线接入点。原机 CN1 的线序待核，禁止直接套用。"
+	(text "VBAT_SW 由第 12 页 U1201 输出。电池仅连接 CN1。"
 		(exclude_from_sim no)
 		(at 394.97 345.44 0)
 		(effects
@@ -3671,7 +3556,7 @@
 		)
 		(uuid "7946a5a9-13e2-549a-923d-8ec12cf87298")
 	)
-	(text "08    /    单节锂电池入口与 U8 专用稳压"
+	(text "08    /    开关后系统电源与 U8 专用稳压"
 		(exclude_from_sim no)
 		(at 391.16 242.57 0)
 		(effects
@@ -6169,16 +6054,6 @@
 	)
 	(wire
 		(pts
-			(xy 427.99 276.86) (xy 433.07 276.86)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "e6263332-7a2d-51e4-95d9-dc438d6cecfe")
-	)
-	(wire
-		(pts
 			(xy 287.02 189.23) (xy 287.02 193.04)
 		)
 		(stroke
@@ -6216,16 +6091,6 @@
 			(type default)
 		)
 		(uuid "ea5b4ddc-aeda-5c13-bb68-2df2c89af981")
-	)
-	(wire
-		(pts
-			(xy 427.99 271.78) (xy 433.07 271.78)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "ef18f8d7-1d9e-5fdf-8e4b-239b245eb006")
 	)
 	(wire
 		(pts
@@ -7188,80 +7053,6 @@
 		)
 	)
 	(symbol
-		(lib_id "power:GND")
-		(at 433.07 276.86 90)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "115350c1-7619-5f62-a112-ba991928b93e")
-		(property "Reference" "#PWR0203"
-			(at 433.07 276.86 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 437.7 276.86 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1 1)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 433.07 276.86 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 433.07 276.86 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 433.07 276.86 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "7ca2045e-db1c-5ea1-8480-16624b3e1bfd")
-		)
-		(instances
-			(project "PicoCNT_Rev1.0"
-				(path "/9fb9f14b-73f6-49f8-a5ef-606630fce0b8/912c4d59-b41e-5272-aef8-e9a668dab668"
-					(reference "#PWR0203")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "PicoCNT:C_0402")
 		(at 55.88 294.64 90)
 		(unit 1)
@@ -7605,7 +7396,7 @@
 				)
 			)
 		)
-		(property "Identification" "FE3 由 J101 经磁珠供电"
+		(property "Identification" "FE3 由 VBAT_SW 经磁珠供电"
 			(at 448.31 154.94 0)
 			(hide yes)
 			(show_name no)
@@ -12518,118 +12309,6 @@
 		)
 	)
 	(symbol
-		(lib_id "PicoCNT:FE_BAT_1x02")
-		(at 416.56 274.32 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "9c9846e4-46ae-530c-8d9a-887a0f877986")
-		(property "Reference" "J101"
-			(at 416.56 261.62 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.16 1.16)
-				)
-			)
-		)
-		(property "Value" "1S BAT IN"
-			(at 416.56 264.16 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.13 1.13)
-				)
-			)
-		)
-		(property "Footprint" "PicoCNT:Header_1x02_P2.54"
-			(at 416.56 274.32 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "~"
-			(at 416.56 274.32 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Protected switched 1S battery input; not a charger"
-			(at 416.56 274.32 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Evidence" "01:10 · 01:47 · 02:22 / FE3 设计，非实测网络"
-			(at 416.56 274.32 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Identification" "FE3 自拟"
-			(at 416.56 274.32 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "PCB marking" "新增"
-			(at 416.56 274.32 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "863b4e63-76b6-5f66-95ca-2da59d61d67e")
-		)
-		(pin "2"
-			(uuid "b79bbd2f-67e2-58e2-abac-6874e9783df2")
-		)
-		(instances
-			(project "PicoCNT_Rev1.0"
-				(path "/9fb9f14b-73f6-49f8-a5ef-606630fce0b8/912c4d59-b41e-5272-aef8-e9a668dab668"
-					(reference "J101")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "PicoCNT:C_0603")
 		(at 431.8 325.12 0)
 		(unit 1)
@@ -13236,80 +12915,6 @@
 			(project "PicoCNT_Rev1.0"
 				(path "/9fb9f14b-73f6-49f8-a5ef-606630fce0b8/912c4d59-b41e-5272-aef8-e9a668dab668"
 					(reference "#PWR0226")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:VCC")
-		(at 433.07 271.78 270)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "b3dfc434-2559-5b4e-8bc7-f949a27e60dc")
-		(property "Reference" "#PWR0239"
-			(at 433.07 271.78 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "VBAT_SW"
-			(at 439.76 271.78 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1 1)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 433.07 271.78 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 433.07 271.78 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 433.07 271.78 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "cc796b7b-f6d3-5c73-a103-18e0ac5136f9")
-		)
-		(instances
-			(project "PicoCNT_Rev1.0"
-				(path "/9fb9f14b-73f6-49f8-a5ef-606630fce0b8/912c4d59-b41e-5272-aef8-e9a668dab668"
-					(reference "#PWR0239")
 					(unit 1)
 				)
 			)

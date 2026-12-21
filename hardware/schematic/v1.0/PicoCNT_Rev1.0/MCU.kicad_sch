@@ -5528,7 +5528,7 @@
 				)
 			)
 		)
-		(property "Value" "CNT_3V0"
+		(property "Value" "MCU_3V0"
 			(at 207.01 157.42 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5853,7 +5853,7 @@
 				)
 			)
 		)
-		(property "Value" "CNT_3V0"
+		(property "Value" "MCU_3V0"
 			(at 240.03 157.42 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6001,7 +6001,7 @@
 				)
 			)
 		)
-		(property "Value" "CNT_3V0"
+		(property "Value" "MCU_3V0"
 			(at 124.8 68.58 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6199,7 +6199,7 @@
 				)
 			)
 		)
-		(property "Value" "CNT_3V0"
+		(property "Value" "MCU_3V0"
 			(at 260.35 113.09 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6607,7 +6607,7 @@
 				)
 			)
 		)
-		(property "Value" "CNT_3V0"
+		(property "Value" "MCU_3V0"
 			(at 106.68 129.88 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6943,7 +6943,7 @@
 				)
 			)
 		)
-		(property "Value" "CNT_3V0"
+		(property "Value" "MCU_3V0"
 			(at 242.57 113.09 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7017,7 +7017,7 @@
 				)
 			)
 		)
-		(property "Value" "CNT_3V0"
+		(property "Value" "MCU_3V0"
 			(at 209.55 113.09 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7091,7 +7091,7 @@
 				)
 			)
 		)
-		(property "Value" "CNT_3V0"
+		(property "Value" "MCU_3V0"
 			(at 226.06 113.09 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7541,7 +7541,7 @@
 				)
 			)
 		)
-		(property "Value" "CNT_3V0"
+		(property "Value" "MCU_3V0"
 			(at 153.33 119.38 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7837,7 +7837,7 @@
 				)
 			)
 		)
-		(property "Value" "CNT_3V0"
+		(property "Value" "MCU_3V0"
 			(at 215.56 63.5 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8099,7 +8099,7 @@
 				)
 			)
 		)
-		(property "Value" "CNT_3V0"
+		(property "Value" "MCU_3V0"
 			(at 68.58 45.38 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8731,7 +8731,7 @@
 				)
 			)
 		)
-		(property "Value" "CNT_3V0"
+		(property "Value" "MCU_3V0"
 			(at 275.59 111.82 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9965,7 +9965,7 @@
 				)
 			)
 		)
-		(property "Value" "CNT_3V0"
+		(property "Value" "MCU_3V0"
 			(at 44.45 43.24 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10780,7 +10780,7 @@
 				)
 			)
 		)
-		(property "Value" "CNT_3V0"
+		(property "Value" "MCU_3V0"
 			(at 73.66 129.88 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10928,7 +10928,7 @@
 				)
 			)
 		)
-		(property "Value" "CNT_3V0"
+		(property "Value" "MCU_3V0"
 			(at 195.58 113.09 0)
 			(show_name no)
 			(do_not_autoplace no)

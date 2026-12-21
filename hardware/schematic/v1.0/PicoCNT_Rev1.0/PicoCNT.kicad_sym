@@ -4297,7 +4297,7 @@
 					)
 				)
 			)
-			(pin unspecified line
+			(pin open_collector line
 				(at 15.24 8.89 180)
 				(length 5.08)
 				(name "#CHG"
@@ -4479,7 +4479,7 @@
 					)
 				)
 			)
-			(pin passive line
+			(pin open_collector line
 				(at 15.24 3.81 180)
 				(length 5.08)
 				(name "#PGOOD"
@@ -21847,7 +21847,7 @@
 					(type none)
 				)
 			)
-			(pin unspecified line
+			(pin passive line
 				(at 5.08 -2.54 180)
 				(length 2.54)
 				(name "G+"
