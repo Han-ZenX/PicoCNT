@@ -289,6 +289,16 @@
 	)
 	(wire
 		(pts
+			(xy 149.86 248.92) (xy 156.21 248.92)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1b68a038-cd2f-42ef-b27f-d0230427be5f")
+	)
+	(wire
+		(pts
 			(xy 96.52 185.42) (xy 81.28 185.42)
 		)
 		(stroke
@@ -536,6 +546,16 @@
 			(type default)
 		)
 		(uuid "4a401fad-ef18-57bf-8e63-3efff34a3fea")
+	)
+	(wire
+		(pts
+			(xy 149.86 259.08) (xy 156.21 259.08)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "51b88caa-c920-4359-bbd6-87e28642e845")
 	)
 	(wire
 		(pts
@@ -1029,6 +1049,16 @@
 	)
 	(wire
 		(pts
+			(xy 185.42 210.82) (xy 163.83 210.82)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b2cc8479-fee3-4c0b-b2e0-61975023196e")
+	)
+	(wire
+		(pts
 			(xy 149.86 180.34) (xy 185.42 180.34)
 		)
 		(stroke
@@ -1149,6 +1179,16 @@
 	)
 	(wire
 		(pts
+			(xy 149.86 264.16) (xy 156.21 264.16)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c521c6b2-11a8-4384-8758-1277057af85c")
+	)
+	(wire
+		(pts
 			(xy 132.08 109.22) (xy 132.08 134.62)
 		)
 		(stroke
@@ -1226,6 +1266,16 @@
 			(type default)
 		)
 		(uuid "d29f521b-3623-5cfb-91c9-65857c7c627a")
+	)
+	(wire
+		(pts
+			(xy 149.86 254) (xy 156.21 254)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e2adb11d-ec7a-4a6c-989b-2187d271d53f")
 	)
 	(wire
 		(pts
@@ -1487,6 +1537,16 @@
 		)
 		(uuid "17cde7f2-8940-5fe3-9f53-2b99e714c4dd")
 	)
+	(label "SD_CS_N"
+		(at 156.21 248.92 0)
+		(effects
+			(font
+				(size 1.524 1.524)
+			)
+			(justify left bottom)
+		)
+		(uuid "1934e115-5958-4359-a7c5-dc33df50d6fd")
+	)
 	(label "RF_LE"
 		(at 250.19 125.73 180)
 		(effects
@@ -1747,6 +1807,26 @@
 		)
 		(uuid "49db39e3-a969-58e0-8b4f-4059ef6fe731")
 	)
+	(label "B_MISO"
+		(at 156.21 264.16 0)
+		(effects
+			(font
+				(size 1.524 1.524)
+			)
+			(justify left bottom)
+		)
+		(uuid "4ea191ae-ff4f-4ea6-851d-4ac89fa6467c")
+	)
+	(label "B_SCK"
+		(at 156.21 254 0)
+		(effects
+			(font
+				(size 1.524 1.524)
+			)
+			(justify left bottom)
+		)
+		(uuid "529a0972-b0a4-44e2-bbb5-8e749d0d3085")
+	)
 	(label "J_TDI"
 		(at 82.55 200.66 0)
 		(effects
@@ -1796,6 +1876,16 @@
 			(justify right bottom)
 		)
 		(uuid "58e07cae-9db8-5838-b8e3-f99be59c04df")
+	)
+	(label "B_MOSI"
+		(at 156.21 259.08 0)
+		(effects
+			(font
+				(size 1.524 1.524)
+			)
+			(justify left bottom)
+		)
+		(uuid "5be65524-eb11-45ce-a349-0e3097879dd9")
 	)
 	(label "J_TCK"
 		(at 82.55 190.5 0)
@@ -2407,6 +2497,16 @@
 		)
 		(uuid "fb420688-d2cf-5d40-8fe1-8347576a1ef4")
 	)
+	(label "SD_CS_N"
+		(at 163.83 210.82 0)
+		(effects
+			(font
+				(size 1.524 1.524)
+			)
+			(justify left bottom)
+		)
+		(uuid "fb750bed-a2b2-486b-8fd8-6964eed2a5d7")
+	)
 	(label "B_EDGE"
 		(at 73.66 175.26 0)
 		(effects
@@ -2769,14 +2869,6 @@
 			)
 		)
 	)
-	(wire (pts (xy 149.86 248.92) (xy 156.21 248.92)) (stroke (width 0) (type default)) (uuid "1b68a038-cd2f-42ef-b27f-d0230427be5f"))
-	(label "SD_CS_N" (at 156.21 248.92 0) (effects (font (size 1.524 1.524)) (justify left bottom)) (uuid "1934e115-5958-4359-a7c5-dc33df50d6fd"))
-	(wire (pts (xy 149.86 254.0) (xy 156.21 254.0)) (stroke (width 0) (type default)) (uuid "e2adb11d-ec7a-4a6c-989b-2187d271d53f"))
-	(label "B_SCK" (at 156.21 254.0 0) (effects (font (size 1.524 1.524)) (justify left bottom)) (uuid "529a0972-b0a4-44e2-bbb5-8e749d0d3085"))
-	(wire (pts (xy 149.86 259.08) (xy 156.21 259.08)) (stroke (width 0) (type default)) (uuid "51b88caa-c920-4359-bbd6-87e28642e845"))
-	(label "B_MOSI" (at 156.21 259.08 0) (effects (font (size 1.524 1.524)) (justify left bottom)) (uuid "5be65524-eb11-45ce-a349-0e3097879dd9"))
-	(wire (pts (xy 149.86 264.16) (xy 156.21 264.16)) (stroke (width 0) (type default)) (uuid "c521c6b2-11a8-4384-8758-1277057af85c"))
-	(label "B_MISO" (at 156.21 264.16 0) (effects (font (size 1.524 1.524)) (justify left bottom)) (uuid "4ea191ae-ff4f-4ea6-851d-4ac89fa6467c"))
 	(sheet
 		(at 96.52 241.3)
 		(size 53.34 30.48)
@@ -2815,10 +2907,46 @@
 				(justify left top)
 			)
 		)
-		(pin "SD_CS_N" input (at 149.86 248.92 0) (uuid "9f4cdd54-e2bb-4f4d-bca2-da2615fe0102") (effects (font (size 1.6 1.6)) (justify right)))
-		(pin "B_SCK" input (at 149.86 254.0 0) (uuid "9054b4ab-fa61-4862-abe1-4342cde4554d") (effects (font (size 1.6 1.6)) (justify right)))
-		(pin "B_MOSI" input (at 149.86 259.08 0) (uuid "0b809ca9-894f-4b28-b2cb-b274448e0b90") (effects (font (size 1.6 1.6)) (justify right)))
-		(pin "B_MISO" bidirectional (at 149.86 264.16 0) (uuid "5115db6f-c3d1-4699-b8b6-0ebad91eb59d") (effects (font (size 1.6 1.6)) (justify right)))
+		(pin "SD_CS_N" input
+			(at 149.86 248.92 0)
+			(uuid "9f4cdd54-e2bb-4f4d-bca2-da2615fe0102")
+			(effects
+				(font
+					(size 1.6 1.6)
+				)
+				(justify right)
+			)
+		)
+		(pin "B_SCK" input
+			(at 149.86 254 0)
+			(uuid "9054b4ab-fa61-4862-abe1-4342cde4554d")
+			(effects
+				(font
+					(size 1.6 1.6)
+				)
+				(justify right)
+			)
+		)
+		(pin "B_MOSI" input
+			(at 149.86 259.08 0)
+			(uuid "0b809ca9-894f-4b28-b2cb-b274448e0b90")
+			(effects
+				(font
+					(size 1.6 1.6)
+				)
+				(justify right)
+			)
+		)
+		(pin "B_MISO" bidirectional
+			(at 149.86 264.16 0)
+			(uuid "5115db6f-c3d1-4699-b8b6-0ebad91eb59d")
+			(effects
+				(font
+					(size 1.6 1.6)
+				)
+				(justify right)
+			)
+		)
 		(instances
 			(project "PicoCNT_Rev1.0"
 				(path "/9fb9f14b-73f6-49f8-a5ef-606630fce0b8"
@@ -3773,8 +3901,6 @@
 			)
 		)
 	)
-	(wire (pts (xy 185.42 210.82) (xy 163.83 210.82)) (stroke (width 0) (type default)) (uuid "b2cc8479-fee3-4c0b-b2e0-61975023196e"))
-	(label "SD_CS_N" (at 163.83 210.82 0) (effects (font (size 1.524 1.524)) (justify left bottom)) (uuid "fb750bed-a2b2-486b-8fd8-6964eed2a5d7"))
 	(sheet
 		(at 185.42 27.94)
 		(size 50.8 187.96)
@@ -4233,7 +4359,16 @@
 				(justify right)
 			)
 		)
-		(pin "SD_CS_N" output (at 185.42 210.82 180) (uuid "9acc0bfc-fc18-420f-81b5-a2b6c39f3195") (effects (font (size 1.6 1.6)) (justify left)))
+		(pin "SD_CS_N" output
+			(at 185.42 210.82 180)
+			(uuid "9acc0bfc-fc18-420f-81b5-a2b6c39f3195")
+			(effects
+				(font
+					(size 1.6 1.6)
+				)
+				(justify left)
+			)
+		)
 		(instances
 			(project "PicoCNT_Rev1.0"
 				(path "/9fb9f14b-73f6-49f8-a5ef-606630fce0b8"

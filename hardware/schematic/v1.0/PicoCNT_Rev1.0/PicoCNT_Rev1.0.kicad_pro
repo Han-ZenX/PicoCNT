@@ -652,7 +652,7 @@
         "uuid": "9fb9f14b-73f6-49f8-a5ef-606630fce0b8"
       }
     ],
-    "used_designators": "U1,U4,U12,U15,USB1",
+    "used_designators": "U1,U4,U12,U15,U26,U303,USB1,#PWR431-435,#PWR636,#PWR1107-1110,#PWR1214-1219,D1,SW3,LED2,C38,C46,C304,C307",
     "variants": []
   },
   "sheets": [
