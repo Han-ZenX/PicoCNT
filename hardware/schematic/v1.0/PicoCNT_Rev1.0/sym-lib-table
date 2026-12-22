@@ -2,4 +2,5 @@
   (version 7)
   (lib (name "PicoCNT")(type "KiCad")(uri "${KIPRJMOD}/PicoCNT.kicad_sym")(options "")(descr ""))
   (lib (name "ZC412")(type "KiCad")(uri "${KIPRJMOD}/ZC412.kicad_sym")(options "")(descr "tinyGTC v0.2.8 - optical reconstruction"))
+  (lib (name "XWatch_Rev3.0")(type "KiCad")(uri "${KIPRJMOD}/XWatch_Rev3.0.kicad_sym")(options "")(descr ""))
 )
