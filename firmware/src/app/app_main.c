@@ -1,4 +1,5 @@
 #include "app_main.h"
+#include "drivers/spi1_bus.h"
 
 void app_init(void)
 {
@@ -9,8 +10,7 @@ void app_run(void)
 {
     app_init();
 
-    /* TODO: 主业务循环 */
     while (1) {
-        /* 业务逻辑 */
+        spi1_poll();
     }
 }

@@ -2676,7 +2676,7 @@
 		)
 		(uuid "2f31c2f1-d54a-57db-8244-c062ceabeba7")
 	)
-	(text "SPI3     PC9 / PC10 / PC11 / PC12     →     CS_N / SCK / MISO / MOSI"
+	(text "SPI1     PC9 / PA5 / PA6 / PA7     →     CS_N / SCK / MISO / MOSI"
 		(exclude_from_sim no)
 		(at 252.73 74.6125 0)
 		(effects
@@ -2973,7 +2973,7 @@
 		)
 		(uuid "8f400544-5e64-5548-8344-ebc49023a40d")
 	)
-	(text "SPI3 需重映射。PC8–12 和 PD2 已占用，不可同时用作 SDIO1。"
+	(text "两路 SO 经首页 U1301 接 PA6。片选互斥，先释放再切换。"
 		(exclude_from_sim no)
 		(at 252.73 102.8065 0)
 		(effects
@@ -3342,10 +3342,6 @@
 		(uuid "5be009e5-5874-50ce-9e01-768a5ee7e11d")
 	)
 	(no_connect
-		(at 82.55 86.36)
-		(uuid "5ddf71f4-da23-556a-9577-8b56f64b80b0")
-	)
-	(no_connect
 		(at 82.55 88.9)
 		(uuid "75c37bd9-f3d8-51f0-be9b-63fb8a36aa97")
 	)
@@ -3602,6 +3598,16 @@
 			(type default)
 		)
 		(uuid "3ba17440-c2a2-59e0-a17b-04a0e9623ee0")
+	)
+	(wire
+		(pts
+			(xy 82.55 86.36) (xy 86.36 86.36)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3e1acd19-328c-46c4-830d-df3ef7d181cc")
 	)
 	(wire
 		(pts
@@ -4690,7 +4696,7 @@
 		)
 		(uuid "7b0a8661-3462-556d-b64d-8e04f3e4334d")
 	)
-	(label "B_SCK"
+	(label "SPI1_SCK"
 		(at 185.42 60.96 0)
 		(effects
 			(font
@@ -4709,6 +4715,16 @@
 			(justify left bottom)
 		)
 		(uuid "9b729aa4-2f86-5080-b482-9c4f1edec2df")
+	)
+	(label "B_EN"
+		(at 152.4 55.88 180)
+		(effects
+			(font
+				(size 1.04 1.04)
+			)
+			(justify right bottom)
+		)
+		(uuid "9bc5615f-f4ca-452c-943e-32e72f00a2b3")
 	)
 	(label "B_TRIGG"
 		(at 99.06 76.2 0)
@@ -4729,6 +4745,16 @@
 			(justify left bottom)
 		)
 		(uuid "b1b30db1-4af3-55bd-9fc6-ed046c508df5")
+	)
+	(label "B_EN"
+		(at 86.36 86.36 0)
+		(effects
+			(font
+				(size 1.04 1.04)
+			)
+			(justify left bottom)
+		)
+		(uuid "baa6353a-2c5a-4131-a64a-a222bc0b1e71")
 	)
 	(label "B_ARM"
 		(at 58.42 214.63 90)
@@ -4760,7 +4786,7 @@
 		)
 		(uuid "d603d53a-f0ad-5ba2-b7c3-84576132ded9")
 	)
-	(label "B_MOSI"
+	(label "SPI1_MOSI"
 		(at 185.42 66.04 0)
 		(effects
 			(font
@@ -4799,17 +4825,6 @@
 			(justify left bottom)
 		)
 		(uuid "f78e3189-9710-584c-94ba-de59d0842e50")
-	)
-	(hierarchical_label "B_EN"
-		(shape input)
-		(at 152.4 55.88 180)
-		(effects
-			(font
-				(size 1.04 1.04)
-			)
-			(justify right)
-		)
-		(uuid "00ee3033-c20f-54f5-9cb1-debea03c1c15")
 	)
 	(hierarchical_label "EXT_MON"
 		(shape input)
@@ -4877,7 +4892,7 @@
 		)
 		(uuid "446330c9-46c5-5260-9d8e-960931923877")
 	)
-	(hierarchical_label "B_SCK"
+	(hierarchical_label "SPI1_SCK"
 		(shape input)
 		(at 38.1 59.69 180)
 		(effects
@@ -4943,7 +4958,7 @@
 		)
 		(uuid "819aa9e1-9909-521b-a261-91b2f646793b")
 	)
-	(hierarchical_label "B_MISO"
+	(hierarchical_label "B_SO"
 		(shape output)
 		(at 185.42 68.58 0)
 		(effects
@@ -4965,7 +4980,7 @@
 		)
 		(uuid "8f30bfee-7af7-5228-a83b-847a8d063de8")
 	)
-	(hierarchical_label "B_MOSI"
+	(hierarchical_label "SPI1_MOSI"
 		(shape input)
 		(at 38.1 69.85 180)
 		(effects

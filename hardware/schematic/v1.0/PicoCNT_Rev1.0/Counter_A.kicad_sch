@@ -3512,12 +3512,18 @@
 		(uuid "ed14e391-4268-5753-8198-4579f5620fbf")
 	)
 	(no_connect
-		(at 82.55 86.36)
-		(uuid "594ec267-1fb2-5373-9269-e8d840551040")
-	)
-	(no_connect
 		(at 241.3 219.71)
 		(uuid "61c8d1bf-7d23-5ee8-bcb9-a69c1b213c5b")
+	)
+	(wire
+		(pts
+			(xy 82.55 86.36) (xy 86.36 86.36)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "011d0800-ba0c-445a-b98e-48c2d149a436")
 	)
 	(wire
 		(pts
@@ -4900,7 +4906,7 @@
 		)
 		(uuid "ff56f015-33b5-518e-a705-77492c2525bf")
 	)
-	(label "A_SCK"
+	(label "SPI1_SCK"
 		(at 185.42 60.96 0)
 		(effects
 			(font
@@ -4971,6 +4977,16 @@
 		(uuid "4a6c0d4e-19b7-52c6-8808-e6196c717084")
 	)
 	(label "A_EN"
+		(at 86.36 86.36 0)
+		(effects
+			(font
+				(size 1.04 1.04)
+			)
+			(justify left bottom)
+		)
+		(uuid "4a96d415-cc48-47ae-aaaa-dd3b734c333c")
+	)
+	(label "A_EN"
 		(at 31.75 214.63 90)
 		(effects
 			(font
@@ -5029,6 +5045,16 @@
 			(justify right bottom)
 		)
 		(uuid "7aabec93-d625-5446-a26a-bd7b9823053e")
+	)
+	(label "A_EN"
+		(at 152.4 55.88 180)
+		(effects
+			(font
+				(size 1.04 1.04)
+			)
+			(justify right bottom)
+		)
+		(uuid "7c8f34a5-a8c2-4db2-ab10-4e3028b3c067")
 	)
 	(label "CLK_OE"
 		(at 199.39 219.71 180)
@@ -5120,7 +5146,7 @@
 		)
 		(uuid "c3041424-b199-55e3-9056-8e1abe0e85ed")
 	)
-	(label "A_MOSI"
+	(label "SPI1_MOSI"
 		(at 185.42 66.04 0)
 		(effects
 			(font
@@ -5201,7 +5227,7 @@
 		)
 		(uuid "03edf228-9c67-58bb-a475-b22c8801a99d")
 	)
-	(hierarchical_label "A_MISO"
+	(hierarchical_label "A_SO"
 		(shape output)
 		(at 185.42 68.58 0)
 		(effects
@@ -5288,17 +5314,6 @@
 			(justify right)
 		)
 		(uuid "567f665c-f98c-4ae1-9ade-8319c73751f5")
-	)
-	(hierarchical_label "A_EN"
-		(shape input)
-		(at 152.4 55.88 180)
-		(effects
-			(font
-				(size 1.04 1.04)
-			)
-			(justify right)
-		)
-		(uuid "7226b96d-cfb8-5a75-a553-88555fb16b58")
 	)
 	(hierarchical_label "RF_CE"
 		(shape output)
@@ -5421,7 +5436,7 @@
 		)
 		(uuid "c859caad-a580-4e9c-9ae7-de089326a19a")
 	)
-	(hierarchical_label "A_MOSI"
+	(hierarchical_label "SPI1_MOSI"
 		(shape input)
 		(at 38.1 69.85 180)
 		(effects
@@ -5476,7 +5491,7 @@
 		)
 		(uuid "ee701709-0b6a-43ce-b48a-7d4788fb9b13")
 	)
-	(hierarchical_label "A_SCK"
+	(hierarchical_label "SPI1_SCK"
 		(shape input)
 		(at 38.1 59.69 180)
 		(effects

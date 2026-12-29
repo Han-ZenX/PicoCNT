@@ -2004,7 +2004,7 @@
 		)
 		(uuid "08a4aea3-10cf-500b-9887-0df6d988e00f")
 	)
-	(text "B_CS_N、B_CFG_N 置高后初始化 SD SPI。"
+	(text "SD 独占 SPI3，初始化前拉高 SD_CS_N。"
 		(exclude_from_sim no)
 		(at 21.844 110.236 0)
 		(effects
@@ -2090,7 +2090,7 @@
 		)
 		(uuid "c67d84aa-16f4-54f8-bfeb-1b9dcf5071e1")
 	)
-	(text "SPI3 与计时 B 路共用，PB14 独立片选。接线及阻容为拟定方案。"
+	(text "SPI3 重映射至 PC10–12，PB14 独立片选。接线及阻容为拟定方案。"
 		(exclude_from_sim no)
 		(at 21.844 98.425 0)
 		(effects
@@ -3010,7 +3010,7 @@
 		)
 		(uuid "0d1c5820-7d82-48f1-8046-ce3b51a24ab4")
 	)
-	(hierarchical_label "B_SCK"
+	(hierarchical_label "SD_SCK"
 		(shape input)
 		(at 33.02 69.85 180)
 		(effects
@@ -3021,7 +3021,7 @@
 		)
 		(uuid "1ebb5ec3-a7d1-4c57-ab81-181d359ee251")
 	)
-	(hierarchical_label "B_MISO"
+	(hierarchical_label "SD_MISO"
 		(shape bidirectional)
 		(at 33.02 74.93 180)
 		(effects
@@ -3054,7 +3054,7 @@
 		)
 		(uuid "e9bd53b2-4083-438d-b1f4-9c603a0a9ed6")
 	)
-	(hierarchical_label "B_MOSI"
+	(hierarchical_label "SD_MOSI"
 		(shape input)
 		(at 33.02 64.77 180)
 		(effects

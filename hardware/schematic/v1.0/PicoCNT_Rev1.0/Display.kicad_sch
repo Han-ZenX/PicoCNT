@@ -2967,7 +2967,7 @@
 		)
 		(uuid "360a5f3d-a33f-4e04-8409-be1553cbbb44")
 	)
-	(text "写屏时保持 A_CS_N、A_CFG_N 为高。"
+	(text "写屏时 A/B 的 CS_N、CFG_N 均置高。"
 		(exclude_from_sim no)
 		(at 105.41 130.81 0)
 		(effects
@@ -4586,7 +4586,7 @@
 		)
 		(uuid "966a415d-27a8-420a-9aae-98bb1a775dc0")
 	)
-	(hierarchical_label "A_SCK"
+	(hierarchical_label "SPI1_SCK"
 		(shape input)
 		(at 64.77 64.77 180)
 		(effects
@@ -4630,7 +4630,7 @@
 		)
 		(uuid "c5601748-13c3-442d-baeb-4626338c8770")
 	)
-	(hierarchical_label "A_MOSI"
+	(hierarchical_label "SPI1_MOSI"
 		(shape input)
 		(at 64.77 69.85 180)
 		(effects
@@ -4641,7 +4641,7 @@
 		)
 		(uuid "f4402156-ba80-4871-b372-6123e6950f92")
 	)
-	(hierarchical_label "A_MISO"
+	(hierarchical_label "SPI1_MISO"
 		(shape passive)
 		(at 25.4 93.98 180)
 		(effects

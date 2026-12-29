@@ -5511,7 +5511,7 @@
 		)
 		(uuid "fd2e4cd3-c3c9-4ef5-b04a-e10a98fc303e")
 	)
-	(hierarchical_label "B_SCK"
+	(hierarchical_label "SD_SCK"
 		(shape output)
 		(at 101.6 52.07 90)
 		(effects
@@ -5588,7 +5588,7 @@
 		)
 		(uuid "1d005877-23a3-522a-967c-69f0c027829d")
 	)
-	(hierarchical_label "A_MISO"
+	(hierarchical_label "SPI1_MISO"
 		(shape input)
 		(at 81.28 123.19 270)
 		(effects
@@ -5643,17 +5643,6 @@
 		)
 		(uuid "2f7ea252-d676-5dfd-8b5a-55c220f18c24")
 	)
-	(hierarchical_label "A_EN"
-		(shape output)
-		(at 40.64 91.44 180)
-		(effects
-			(font
-				(size 1.04 1.04)
-			)
-			(justify right)
-		)
-		(uuid "325d3a00-60fa-40c1-9f27-45c2248be145")
-	)
 	(hierarchical_label "A_CFG_N"
 		(shape output)
 		(at 118.11 91.44 0)
@@ -5687,7 +5676,7 @@
 		)
 		(uuid "4798b98f-e397-4103-ad84-24b55097875a")
 	)
-	(hierarchical_label "A_MOSI"
+	(hierarchical_label "SPI1_MOSI"
 		(shape output)
 		(at 83.82 123.19 270)
 		(effects
@@ -5786,7 +5775,7 @@
 		)
 		(uuid "8523f05b-bc1e-4a4b-b66c-fb75a1b45d49")
 	)
-	(hierarchical_label "B_MOSI"
+	(hierarchical_label "SD_MOSI"
 		(shape output)
 		(at 96.52 52.07 90)
 		(effects
@@ -5797,7 +5786,7 @@
 		)
 		(uuid "8a006a6b-3d0a-58ee-aa9d-655cfcefd4e1")
 	)
-	(hierarchical_label "A_SCK"
+	(hierarchical_label "SPI1_SCK"
 		(shape output)
 		(at 78.74 123.19 270)
 		(effects
@@ -5818,17 +5807,6 @@
 			(justify right)
 		)
 		(uuid "a0beeb45-5d8e-59bd-bdcf-158c8b574f7d")
-	)
-	(hierarchical_label "B_EN"
-		(shape output)
-		(at 40.64 93.98 180)
-		(effects
-			(font
-				(size 1.04 1.04)
-			)
-			(justify right)
-		)
-		(uuid "a291bed8-f844-4b67-8b1f-66cdd5fb71b8")
 	)
 	(hierarchical_label "B_LVL"
 		(shape input)
@@ -5995,7 +5973,7 @@
 		)
 		(uuid "e99ec885-ba00-5475-9327-2c659282cd26")
 	)
-	(hierarchical_label "B_MISO"
+	(hierarchical_label "SD_MISO"
 		(shape input)
 		(at 99.06 52.07 90)
 		(effects
