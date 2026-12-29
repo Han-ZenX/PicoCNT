@@ -33,19 +33,15 @@ int main(void)
     assert(!spi1_submit_lcd(write_block, 64));
     ready[TDC_A] = ready[TDC_B] = true;
     spi1_poll();
-    assert(reads[TDC_A] == 1 && reads[TDC_B] == 1 && written == 0);
-
-    spi1_poll();
-    assert(written == 64);
+    assert(reads[TDC_A] == 1 && reads[TDC_B] == 1 && written == 64);
     ready[TDC_B] = true;
-    spi1_poll();
-    assert(reads[TDC_B] == 2 && written == 64);
     busy = true;
     spi1_poll();
-    assert(written == 64);
+    assert(reads[TDC_B] == 2 && written == 64);
     busy = false;
+    ready[TDC_A] = ready[TDC_B] = true;
     spi1_poll();
-    assert(written == 128);
+    assert(reads[TDC_A] == 2 && reads[TDC_B] == 3 && written == 128);
     spi1_poll();
     assert(written == 130);
     assert(spi1_submit_lcd(write_block, 2));

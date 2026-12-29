@@ -3695,7 +3695,7 @@
 	)
 	(wire
 		(pts
-			(xy 337.82 152.4) (xy 341.63 152.4)
+			(xy 337.82 152.4) (xy 340.36 152.4)
 		)
 		(stroke
 			(width 0)
@@ -3805,7 +3805,7 @@
 	)
 	(wire
 		(pts
-			(xy 337.82 144.78) (xy 341.63 144.78)
+			(xy 337.82 144.78) (xy 340.36 144.78)
 		)
 		(stroke
 			(width 0)
@@ -6536,7 +6536,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 341.63 152.4 90)
+		(at 340.36 152.4 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -6546,7 +6546,7 @@
 		(dnp no)
 		(uuid "23ec1e88-1f1f-51fb-88ac-371a9a617954")
 		(property "Reference" "#PWR0830"
-			(at 341.63 152.4 0)
+			(at 340.36 152.4 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6557,7 +6557,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 346.26 152.4 90)
+			(at 344.99 152.4 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6567,7 +6567,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 341.63 152.4 0)
+			(at 340.36 152.4 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6577,7 +6577,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 341.63 152.4 0)
+			(at 340.36 152.4 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6587,7 +6587,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 341.63 152.4 0)
+			(at 340.36 152.4 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12132,7 +12132,7 @@
 	)
 	(symbol
 		(lib_id "power:VCC")
-		(at 341.63 144.78 270)
+		(at 340.36 144.78 270)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -12142,7 +12142,7 @@
 		(dnp no)
 		(uuid "9c852ef9-cd3b-5a38-a412-32e2d1b4cb6d")
 		(property "Reference" "#PWR0819"
-			(at 341.63 144.78 0)
+			(at 340.36 144.78 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12153,7 +12153,7 @@
 			)
 		)
 		(property "Value" "CNT_3V0"
-			(at 348.32 144.78 90)
+			(at 347.05 144.78 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12163,7 +12163,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 341.63 144.78 0)
+			(at 340.36 144.78 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12173,7 +12173,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 341.63 144.78 0)
+			(at 340.36 144.78 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12183,7 +12183,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 341.63 144.78 0)
+			(at 340.36 144.78 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects

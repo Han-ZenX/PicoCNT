@@ -6,10 +6,10 @@
 	(paper "A3")
 	(title_block
 		(title "通道 A    /    可编程逻辑与精细计时")
-		(date "2026-12-19")
-		(rev "1.0-CL1")
+		(date "2026-12-29")
+		(rev "1.0-VGT7")
 		(company "PicoCNT   /   tinyGTC   v0.2.8")
-		(comment 1 "CL1   /   Proposed pinout   /   Not for fabrication")
+		(comment 1 "VGT7   /   Proposed pinout   /   Not for fabrication")
 	)
 	(lib_symbols
 		(symbol "PicoCNT:C_0402"
@@ -2921,7 +2921,7 @@
 		)
 		(uuid "19928628-f897-5b02-bdc4-7cb246c93a2a")
 	)
-	(text "PC2    EN          PC4    INT_N          PB0    ARM          PC8    CFG_N"
+	(text "PC2    EN          PC4    INT_N          PB0    ARM          PD0    CFG_N"
 		(exclude_from_sim no)
 		(at 252.73 81.661 0)
 		(effects
@@ -3284,7 +3284,7 @@
 		)
 		(uuid "9800014a-985b-5c35-a1aa-f80f71835e64")
 	)
-	(text "EN、ARM 下拉，片选上拉。A_TERM、RF_CE 初值低。"
+	(text "EN、ARM 下拉，片选上拉。U21.19 只作输入。A_TERM、RF_CE 初值低。"
 		(exclude_from_sim no)
 		(at 17.78 247.65 0)
 		(effects
@@ -3321,7 +3321,7 @@
 		)
 		(uuid "b176d68a-7776-5d05-a716-122ad0746b77")
 	)
-	(text "CNT_HEXT 送 U13.5，按外部时钟旁路配置。源端串阻靠近 U302。"
+	(text "CNT_HEXT 送 U13.12，按外部时钟旁路配置。源端串阻靠近 U302。"
 		(exclude_from_sim no)
 		(at 166.37 254 0)
 		(effects
@@ -5046,16 +5046,6 @@
 		)
 		(uuid "7aabec93-d625-5446-a26a-bd7b9823053e")
 	)
-	(label "A_EN"
-		(at 152.4 55.88 180)
-		(effects
-			(font
-				(size 1.04 1.04)
-			)
-			(justify right bottom)
-		)
-		(uuid "7c8f34a5-a8c2-4db2-ab10-4e3028b3c067")
-	)
 	(label "CLK_OE"
 		(at 199.39 219.71 180)
 		(effects
@@ -5347,6 +5337,17 @@
 			(justify right)
 		)
 		(uuid "798337dc-559a-5f14-9360-5a66c0c4a654")
+	)
+	(hierarchical_label "A_EN"
+		(shape input)
+		(at 152.4 55.88 180)
+		(effects
+			(font
+				(size 1.1 1.1)
+			)
+			(justify right)
+		)
+		(uuid "7f722d4f-2378-4fce-b62f-350d01cd600b")
 	)
 	(hierarchical_label "GPS_PPS"
 		(shape input)

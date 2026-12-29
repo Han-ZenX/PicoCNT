@@ -26,12 +26,9 @@ bool spi1_submit_lcd(lcd_write_fn write_block, size_t bytes)
 void spi1_poll(void)
 {
     if (try_read) {
-        /* 每轮都检查两路，避免 A 连续就绪时漏掉 B。 */
-        bool read_a = try_read(TDC_A);
-        bool read_b = try_read(TDC_B);
-        if (read_a || read_b) {
-            return;
-        }
+        /* A、B 分别走 SPI1、SPI3，读完后仍可通过 SPI4 写屏。 */
+        try_read(TDC_A);
+        try_read(TDC_B);
     }
 
     if (write_lcd) {

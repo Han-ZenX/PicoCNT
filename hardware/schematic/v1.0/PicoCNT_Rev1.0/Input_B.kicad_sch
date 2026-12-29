@@ -2959,7 +2959,7 @@
 		)
 		(uuid "92febd01-db76-5aeb-bb0f-2618fa2d1231")
 	)
-	(text "SCL、SDA 分别接 U13.58、U13.59。上拉及去耦见右图。"
+	(text "SCL、SDA 分别接 U13.92、U13.93。上拉及去耦见右图。"
 		(exclude_from_sim no)
 		(at 210.82 275.59 0)
 		(effects
@@ -3240,7 +3240,7 @@
 		)
 		(uuid "cf60fc36-3422-5b2a-8110-f79afdf59b19")
 	)
-	(text "输出至 U13.9   /   PC1。仅在端接开启且包络稳定后读取。"
+	(text "输出至 U13.16   /   PC1。仅在端接开启且包络稳定后读取。"
 		(exclude_from_sim no)
 		(at 198.12 214.63 0)
 		(effects

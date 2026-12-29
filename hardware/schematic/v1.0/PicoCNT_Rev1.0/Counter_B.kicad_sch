@@ -6,10 +6,10 @@
 	(paper "A3")
 	(title_block
 		(title "通道 B    /    可编程逻辑与精细计时")
-		(date "2026-12-19")
-		(rev "1.0-CL1")
+		(date "2026-12-29")
+		(rev "1.0-VGT7")
 		(company "PicoCNT   /   tinyGTC   v0.2.8")
-		(comment 1 "CL1   /   Proposed pinout   /   Not for fabrication")
+		(comment 1 "VGT7   /   Proposed pinout   /   Not for fabrication")
 	)
 	(lib_symbols
 		(symbol "PicoCNT:C_0402"
@@ -2676,7 +2676,7 @@
 		)
 		(uuid "2f31c2f1-d54a-57db-8244-c062ceabeba7")
 	)
-	(text "SPI1     PC9 / PA5 / PA6 / PA7     →     CS_N / SCK / MISO / MOSI"
+	(text "SPI3     PA15 / PB3 / PB4 / PB5     →     CS_N / SCK / MISO / MOSI"
 		(exclude_from_sim no)
 		(at 252.73 74.6125 0)
 		(effects
@@ -2752,7 +2752,7 @@
 		)
 		(uuid "40446d9f-f795-5bbd-a2d2-e36fbb85afff")
 	)
-	(text "PC3    EN          PC5    INT_N          PB1    ARM          PD2    CFG_N"
+	(text "PC3    EN          PC5    INT_N          PB1    ARM          PD1    CFG_N"
 		(exclude_from_sim no)
 		(at 252.73 81.661 0)
 		(effects
@@ -2973,7 +2973,7 @@
 		)
 		(uuid "8f400544-5e64-5548-8344-ebc49023a40d")
 	)
-	(text "两路 SO 经首页 U1301 接 PA6。片选互斥，先释放再切换。"
+	(text "B_SO 经 U1301 接 PB4。保留 SWD，关闭 JTAG 与 SWO。"
 		(exclude_from_sim no)
 		(at 252.73 102.8065 0)
 		(effects
@@ -3122,7 +3122,7 @@
 		)
 		(uuid "c3bee603-2d89-47d4-a5eb-d1031a0afa04")
 	)
-	(text "EN、ARM 下拉，片选上拉。B_TERM 初值低。"
+	(text "EN、ARM 下拉，片选上拉。U24.19 只作输入。B_TERM 初值低。"
 		(exclude_from_sim no)
 		(at 17.78 247.65 0)
 		(effects
@@ -4696,7 +4696,7 @@
 		)
 		(uuid "7b0a8661-3462-556d-b64d-8e04f3e4334d")
 	)
-	(label "SPI1_SCK"
+	(label "SPI3_SCK"
 		(at 185.42 60.96 0)
 		(effects
 			(font
@@ -4715,16 +4715,6 @@
 			(justify left bottom)
 		)
 		(uuid "9b729aa4-2f86-5080-b482-9c4f1edec2df")
-	)
-	(label "B_EN"
-		(at 152.4 55.88 180)
-		(effects
-			(font
-				(size 1.04 1.04)
-			)
-			(justify right bottom)
-		)
-		(uuid "9bc5615f-f4ca-452c-943e-32e72f00a2b3")
 	)
 	(label "B_TRIGG"
 		(at 99.06 76.2 0)
@@ -4786,7 +4776,7 @@
 		)
 		(uuid "d603d53a-f0ad-5ba2-b7c3-84576132ded9")
 	)
-	(label "SPI1_MOSI"
+	(label "SPI3_MOSI"
 		(at 185.42 66.04 0)
 		(effects
 			(font
@@ -4870,6 +4860,17 @@
 		)
 		(uuid "2ff1b51c-0a96-5cd6-9b9e-6be4a2f3f243")
 	)
+	(hierarchical_label "B_EN"
+		(shape input)
+		(at 152.4 55.88 180)
+		(effects
+			(font
+				(size 1.1 1.1)
+			)
+			(justify right)
+		)
+		(uuid "3642d84b-e9ce-4d58-8006-f369d7e6400b")
+	)
 	(hierarchical_label "J_TDI"
 		(shape passive)
 		(at 264.16 227.33 270)
@@ -4892,7 +4893,7 @@
 		)
 		(uuid "446330c9-46c5-5260-9d8e-960931923877")
 	)
-	(hierarchical_label "SPI1_SCK"
+	(hierarchical_label "SPI3_SCK"
 		(shape input)
 		(at 38.1 59.69 180)
 		(effects
@@ -4980,7 +4981,7 @@
 		)
 		(uuid "8f30bfee-7af7-5228-a83b-847a8d063de8")
 	)
-	(hierarchical_label "SPI1_MOSI"
+	(hierarchical_label "SPI3_MOSI"
 		(shape input)
 		(at 38.1 69.85 180)
 		(effects

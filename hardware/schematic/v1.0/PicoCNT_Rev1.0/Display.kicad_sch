@@ -6,8 +6,8 @@
 	(paper "A4")
 	(title_block
 		(title "4.0 英寸 IPS    /    ST7796 系列与 FT6336U 电容触摸")
-		(date "2026-12-19")
-		(rev "1.0-IPS")
+		(date "2026-12-29")
+		(rev "1.0-VGT7")
 		(company "PicoCNT   /   tinyGTC   v0.2.8")
 		(comment 1 "IPS interface proposal  /  Verify FPC and backlight before fabrication")
 	)
@@ -2796,7 +2796,7 @@
 	)
 	(text "U902 上电复位典型 350 ms。释放后至少等 300 ms 再读取触摸。"
 		(exclude_from_sim no)
-		(at 105.41 124.46 0)
+		(at 105.41 133.35 0)
 		(effects
 			(font
 				(size 1.23 1.23)
@@ -2820,7 +2820,7 @@
 	)
 	(text "按 ST7796S 四线模式，核对模组跳线。"
 		(exclude_from_sim no)
-		(at 16.51 139.7 0)
+		(at 16.51 148.59 0)
 		(effects
 			(font
 				(size 1.11 1.11)
@@ -2843,9 +2843,9 @@
 		)
 		(uuid "11090403-54d3-4713-a771-1cf399c2bb9f")
 	)
-	(text "PA5 → /WR      PA7 → SDA"
+	(text "PE2 → /WR      PE6 → SDA"
 		(exclude_from_sim no)
-		(at 16.51 57.15 0)
+		(at 16.51 66.04 0)
 		(effects
 			(font
 				(size 1.23 1.23)
@@ -2870,7 +2870,7 @@
 	)
 	(text "依据    屏厂 40P / 6P 引脚表    ·    NanoVNA-H4 Rev 4.3 P4    ·    ST7796S §8.1    ·    FT6336U 表 3-5    ·    NanoVNA-H4 U15 / Q1"
 		(exclude_from_sim no)
-		(at 16.51 187.96 0)
+		(at 16.256 167.386 0)
 		(effects
 			(font
 				(size 1.05 1.05)
@@ -2894,7 +2894,7 @@
 	)
 	(text "04    /    屏与触摸共用低有效复位"
 		(exclude_from_sim no)
-		(at 105.41 91.44 0)
+		(at 105.41 100.33 0)
 		(effects
 			(font
 				(size 1.52 1.52)
@@ -2930,9 +2930,9 @@
 		)
 		(uuid "247c35f4-db7a-458a-a691-6dd3772df16c")
 	)
-	(text "PA15、PB3 须先释放 JTAG，保留 SWD。片选上拉，默认不选屏。"
+	(text "SPI4 独立驱动显示。PE4 作 GPIO，片选上拉。"
 		(exclude_from_sim no)
-		(at 105.41 137.16 0)
+		(at 105.41 146.05 0)
 		(effects
 			(font
 				(size 1.23 1.23)
@@ -2967,9 +2967,9 @@
 		)
 		(uuid "360a5f3d-a33f-4e04-8409-be1553cbbb44")
 	)
-	(text "写屏时 A/B 的 CS_N、CFG_N 均置高。"
+	(text "PE5 预留屏幕数据读回。"
 		(exclude_from_sim no)
-		(at 105.41 130.81 0)
+		(at 105.41 139.7 0)
 		(effects
 			(font
 				(size 1.23 1.23)
@@ -2981,7 +2981,7 @@
 	)
 	(text "1–4 为电阻触摸电极，本版悬空。"
 		(exclude_from_sim no)
-		(at 16.51 40.64 0)
+		(at 16.51 49.53 0)
 		(effects
 			(font
 				(size 1.23 1.23)
@@ -2993,7 +2993,7 @@
 	)
 	(text "/RD 拉高，DB0–15 接地。"
 		(exclude_from_sim no)
-		(at 16.51 62.23 0)
+		(at 16.51 71.12 0)
 		(effects
 			(font
 				(size 1.23 1.23)
@@ -3003,7 +3003,7 @@
 		)
 		(uuid "6f05a4eb-fca4-43a6-9397-4ea54662323a")
 	)
-	(text "01    /    U4    ·    四线 SPI    /    40P"
+	(text "01    /    U4    ·    四线 SPI4    /    40P"
 		(exclude_from_sim no)
 		(at 16.51 30.48 0)
 		(effects
@@ -3018,7 +3018,7 @@
 	)
 	(text "三路汇入 BL_K。逐路测流时降低占空比。"
 		(exclude_from_sim no)
-		(at 16.51 128.27 0)
+		(at 16.51 137.16 0)
 		(effects
 			(font
 				(size 1.23 1.23)
@@ -3028,9 +3028,9 @@
 		)
 		(uuid "8d8cd17d-d0f7-42b0-9e25-de2dec0818f2")
 	)
-	(text "PA15 → /CS      PB3 → RS"
+	(text "PE4 → /CS      PE3 → RS"
 		(exclude_from_sim no)
-		(at 16.51 52.07 0)
+		(at 16.51 60.96 0)
 		(effects
 			(font
 				(size 1.23 1.23)
@@ -3042,7 +3042,7 @@
 	)
 	(text "R901 默认不装。读回前验证 SDO 三态。"
 		(exclude_from_sim no)
-		(at 16.51 100.33 0)
+		(at 16.51 109.22 0)
 		(effects
 			(font
 				(size 1.14 1.14)
@@ -3066,7 +3066,7 @@
 	)
 	(text "IM2 / IM1 / IM0 = 1 / 1 / 1"
 		(exclude_from_sim no)
-		(at 16.51 134.62 0)
+		(at 16.51 143.51 0)
 		(effects
 			(font
 				(size 1.3 1.3)
@@ -3091,7 +3091,7 @@
 	)
 	(text "U5 替代原 A63A。低电量时检查压差，屏和触摸须保持 2.8–3.3 V。"
 		(exclude_from_sim no)
-		(at 105.41 66.04 0)
+		(at 105.41 74.93 0)
 		(effects
 			(font
 				(size 1.23 1.23)
@@ -3103,7 +3103,7 @@
 	)
 	(text "8 脚 NC / FMARK 悬空。"
 		(exclude_from_sim no)
-		(at 16.51 45.72 0)
+		(at 16.51 54.61 0)
 		(effects
 			(font
 				(size 1.23 1.23)
@@ -3141,7 +3141,7 @@
 	)
 	(text "U4.7"
 		(exclude_from_sim no)
-		(at 149.86 77.47 0)
+		(at 149.86 86.36 0)
 		(effects
 			(font
 				(size 1.12 1.12)
@@ -3153,7 +3153,7 @@
 	)
 	(text "U4.6"
 		(exclude_from_sim no)
-		(at 123.19 77.47 0)
+		(at 123.19 86.36 0)
 		(effects
 			(font
 				(size 1.12 1.12)
@@ -3165,7 +3165,7 @@
 	)
 	(text "U1.1"
 		(exclude_from_sim no)
-		(at 176.53 77.47 0)
+		(at 176.53 86.36 0)
 		(effects
 			(font
 				(size 1.12 1.12)
@@ -3176,7 +3176,7 @@
 		(uuid "fafce0e8-cb29-42ea-912f-1c7bdff2383c")
 	)
 	(junction
-		(at 74.93 100.33)
+		(at 74.93 109.22)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "08395952-73d5-4f50-84d2-7fa436fc822c")
@@ -3194,61 +3194,61 @@
 		(uuid "0a56e63f-e19e-4620-98a4-c422f62bfb66")
 	)
 	(junction
-		(at 74.93 110.49)
+		(at 74.93 119.38)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "0eb6560f-4d79-4dfc-beeb-704c967b89c7")
 	)
 	(junction
-		(at 74.93 105.41)
+		(at 74.93 114.3)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "223a0d69-1cec-41f3-9830-81f3c309ed4c")
 	)
 	(junction
-		(at 74.93 113.03)
+		(at 74.93 121.92)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "27b4f6a4-824d-47fc-8a8d-63fa13c6836e")
 	)
 	(junction
-		(at 74.93 87.63)
+		(at 74.93 96.52)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "2c206e4c-fdab-4840-a9ce-2c1ce68db2ac")
 	)
 	(junction
-		(at 74.93 95.25)
+		(at 74.93 104.14)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "2df614e6-e719-4934-b2f2-87cc3c046482")
 	)
 	(junction
-		(at 74.93 77.47)
+		(at 74.93 86.36)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "3e45a012-82a2-4942-b858-bcad2991ea02")
 	)
 	(junction
-		(at 129.54 45.72)
+		(at 129.54 54.61)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "5ffb0df3-82af-44d6-b990-7e91e4a78a6c")
 	)
 	(junction
-		(at 74.93 97.79)
+		(at 74.93 106.68)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "61f0fa3f-d44d-4ba4-b864-3e8b5d1b97ea")
 	)
 	(junction
-		(at 74.93 80.01)
+		(at 74.93 88.9)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "768d337c-be84-4d1b-ada8-8c4f21903f85")
 	)
 	(junction
-		(at 74.93 115.57)
+		(at 74.93 124.46)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "7919f605-c517-4fc4-8cc5-dad555dbfa78")
@@ -3260,49 +3260,49 @@
 		(uuid "85a4e343-9a03-4567-a9df-bb3a0c1bf9a5")
 	)
 	(junction
-		(at 74.93 107.95)
+		(at 74.93 116.84)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "90e3e6c6-1881-4fe4-affd-68d6f32af246")
 	)
 	(junction
-		(at 74.93 90.17)
+		(at 74.93 99.06)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "aa57af3f-f0e6-45f0-9041-2bfc5bd983e9")
 	)
 	(junction
-		(at 74.93 85.09)
+		(at 74.93 93.98)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "b05cbda4-93ca-4e96-8ab7-e95ae375908b")
 	)
 	(junction
-		(at 74.93 92.71)
+		(at 74.93 101.6)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "b97bb469-1d64-4da4-bb52-7bb824c112a1")
 	)
 	(junction
-		(at 120.65 45.72)
+		(at 120.65 54.61)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "cd3186c5-7a30-4bc9-8601-bf5c2b516415")
 	)
 	(junction
-		(at 74.93 82.55)
+		(at 74.93 91.44)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "d7cf2725-c64b-4baa-b69c-302d097dceee")
 	)
 	(junction
-		(at 74.93 102.87)
+		(at 74.93 111.76)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "e23ae2b8-2712-4b63-a798-602821408b33")
 	)
 	(junction
-		(at 170.18 45.72)
+		(at 170.18 54.61)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "ed031e45-5002-4eea-85ed-d797c443eef6")
@@ -3314,32 +3314,32 @@
 		(uuid "fa09c314-ba65-4ed9-9c27-39d025b2843e")
 	)
 	(no_connect
-		(at 74.93 46.99)
+		(at 74.93 55.88)
 		(uuid "30c87915-90b8-4983-8e41-3adff1a47d1e")
 	)
 	(no_connect
-		(at 154.94 50.8)
+		(at 154.94 59.69)
 		(uuid "51f914ce-18b7-4ed8-a2c7-c92cad9aa5a0")
 	)
 	(no_connect
-		(at 74.93 57.15)
+		(at 74.93 66.04)
 		(uuid "897d3e0c-7d2d-4f73-b06b-25cacfaf4856")
 	)
 	(no_connect
-		(at 74.93 41.91)
+		(at 74.93 50.8)
 		(uuid "c5ea6fba-ca9b-4132-b4d5-317a74d9d5d3")
 	)
 	(no_connect
-		(at 74.93 39.37)
+		(at 74.93 48.26)
 		(uuid "e4f7ef01-5616-4f7d-8dc9-3392fccd64e0")
 	)
 	(no_connect
-		(at 74.93 44.45)
+		(at 74.93 53.34)
 		(uuid "fcfca77d-3df2-483c-8ee8-548b8adfb5e0")
 	)
 	(wire
 		(pts
-			(xy 120.65 45.72) (xy 129.54 45.72)
+			(xy 120.65 54.61) (xy 129.54 54.61)
 		)
 		(stroke
 			(width 0)
@@ -3359,7 +3359,7 @@
 	)
 	(wire
 		(pts
-			(xy 74.93 62.23) (xy 64.77 62.23)
+			(xy 74.93 71.12) (xy 64.77 71.12)
 		)
 		(stroke
 			(width 0)
@@ -3369,7 +3369,7 @@
 	)
 	(wire
 		(pts
-			(xy 25.4 93.98) (xy 30.48 93.98)
+			(xy 25.4 102.87) (xy 30.48 102.87)
 		)
 		(stroke
 			(width 0)
@@ -3379,7 +3379,7 @@
 	)
 	(wire
 		(pts
-			(xy 170.18 45.72) (xy 182.88 45.72)
+			(xy 170.18 54.61) (xy 182.88 54.61)
 		)
 		(stroke
 			(width 0)
@@ -3389,7 +3389,7 @@
 	)
 	(wire
 		(pts
-			(xy 74.93 113.03) (xy 74.93 115.57)
+			(xy 74.93 121.92) (xy 74.93 124.46)
 		)
 		(stroke
 			(width 0)
@@ -3409,7 +3409,7 @@
 	)
 	(wire
 		(pts
-			(xy 74.93 110.49) (xy 74.93 113.03)
+			(xy 74.93 119.38) (xy 74.93 121.92)
 		)
 		(stroke
 			(width 0)
@@ -3419,7 +3419,7 @@
 	)
 	(wire
 		(pts
-			(xy 74.93 128.27) (xy 64.77 128.27)
+			(xy 74.93 137.16) (xy 64.77 137.16)
 		)
 		(stroke
 			(width 0)
@@ -3429,7 +3429,7 @@
 	)
 	(wire
 		(pts
-			(xy 26.67 77.47) (xy 26.67 80.01)
+			(xy 26.67 86.36) (xy 26.67 88.9)
 		)
 		(stroke
 			(width 0)
@@ -3439,7 +3439,7 @@
 	)
 	(wire
 		(pts
-			(xy 129.54 45.72) (xy 137.16 45.72)
+			(xy 129.54 54.61) (xy 137.16 54.61)
 		)
 		(stroke
 			(width 0)
@@ -3459,7 +3459,7 @@
 	)
 	(wire
 		(pts
-			(xy 74.93 102.87) (xy 74.93 105.41)
+			(xy 74.93 111.76) (xy 74.93 114.3)
 		)
 		(stroke
 			(width 0)
@@ -3479,7 +3479,7 @@
 	)
 	(wire
 		(pts
-			(xy 74.93 64.77) (xy 64.77 64.77)
+			(xy 74.93 73.66) (xy 64.77 73.66)
 		)
 		(stroke
 			(width 0)
@@ -3489,7 +3489,7 @@
 	)
 	(wire
 		(pts
-			(xy 154.94 109.22) (xy 171.45 109.22)
+			(xy 154.94 118.11) (xy 171.45 118.11)
 		)
 		(stroke
 			(width 0)
@@ -3520,7 +3520,7 @@
 	)
 	(wire
 		(pts
-			(xy 74.93 107.95) (xy 74.93 110.49)
+			(xy 74.93 116.84) (xy 74.93 119.38)
 		)
 		(stroke
 			(width 0)
@@ -3540,7 +3540,7 @@
 	)
 	(wire
 		(pts
-			(xy 74.93 133.35) (xy 60.96 133.35)
+			(xy 74.93 142.24) (xy 60.96 142.24)
 		)
 		(stroke
 			(width 0)
@@ -3550,7 +3550,7 @@
 	)
 	(wire
 		(pts
-			(xy 120.65 106.68) (xy 137.16 106.68)
+			(xy 120.65 115.57) (xy 137.16 115.57)
 		)
 		(stroke
 			(width 0)
@@ -3580,7 +3580,7 @@
 	)
 	(wire
 		(pts
-			(xy 74.93 135.89) (xy 60.96 135.89)
+			(xy 74.93 144.78) (xy 60.96 144.78)
 		)
 		(stroke
 			(width 0)
@@ -3590,7 +3590,7 @@
 	)
 	(wire
 		(pts
-			(xy 74.93 100.33) (xy 74.93 102.87)
+			(xy 74.93 109.22) (xy 74.93 111.76)
 		)
 		(stroke
 			(width 0)
@@ -3600,7 +3600,7 @@
 	)
 	(wire
 		(pts
-			(xy 74.93 67.31) (xy 60.96 67.31)
+			(xy 74.93 76.2) (xy 60.96 76.2)
 		)
 		(stroke
 			(width 0)
@@ -3610,7 +3610,7 @@
 	)
 	(wire
 		(pts
-			(xy 74.93 138.43) (xy 60.96 138.43)
+			(xy 74.93 147.32) (xy 60.96 147.32)
 		)
 		(stroke
 			(width 0)
@@ -3620,7 +3620,7 @@
 	)
 	(wire
 		(pts
-			(xy 74.93 105.41) (xy 74.93 107.95)
+			(xy 74.93 114.3) (xy 74.93 116.84)
 		)
 		(stroke
 			(width 0)
@@ -3630,7 +3630,7 @@
 	)
 	(wire
 		(pts
-			(xy 72.39 49.53) (xy 74.93 49.53)
+			(xy 72.39 58.42) (xy 74.93 58.42)
 		)
 		(stroke
 			(width 0)
@@ -3640,7 +3640,7 @@
 	)
 	(wire
 		(pts
-			(xy 129.54 45.72) (xy 129.54 50.8)
+			(xy 129.54 54.61) (xy 129.54 59.69)
 		)
 		(stroke
 			(width 0)
@@ -3650,7 +3650,7 @@
 	)
 	(wire
 		(pts
-			(xy 74.93 125.73) (xy 64.77 125.73)
+			(xy 74.93 134.62) (xy 64.77 134.62)
 		)
 		(stroke
 			(width 0)
@@ -3680,7 +3680,7 @@
 	)
 	(wire
 		(pts
-			(xy 74.93 85.09) (xy 74.93 87.63)
+			(xy 74.93 93.98) (xy 74.93 96.52)
 		)
 		(stroke
 			(width 0)
@@ -3690,7 +3690,7 @@
 	)
 	(wire
 		(pts
-			(xy 120.65 45.72) (xy 120.65 50.8)
+			(xy 120.65 54.61) (xy 120.65 59.69)
 		)
 		(stroke
 			(width 0)
@@ -3700,7 +3700,7 @@
 	)
 	(wire
 		(pts
-			(xy 33.02 116.84) (xy 33.02 120.65)
+			(xy 33.02 125.73) (xy 33.02 129.54)
 		)
 		(stroke
 			(width 0)
@@ -3742,7 +3742,7 @@
 	)
 	(wire
 		(pts
-			(xy 38.1 93.98) (xy 48.26 93.98)
+			(xy 38.1 102.87) (xy 48.26 102.87)
 		)
 		(stroke
 			(width 0)
@@ -3772,7 +3772,7 @@
 	)
 	(wire
 		(pts
-			(xy 115.57 45.72) (xy 120.65 45.72)
+			(xy 115.57 54.61) (xy 120.65 54.61)
 		)
 		(stroke
 			(width 0)
@@ -3782,7 +3782,7 @@
 	)
 	(wire
 		(pts
-			(xy 74.93 54.61) (xy 60.96 54.61)
+			(xy 74.93 63.5) (xy 60.96 63.5)
 		)
 		(stroke
 			(width 0)
@@ -3792,7 +3792,7 @@
 	)
 	(wire
 		(pts
-			(xy 170.18 45.72) (xy 170.18 50.8)
+			(xy 170.18 54.61) (xy 170.18 59.69)
 		)
 		(stroke
 			(width 0)
@@ -3834,7 +3834,7 @@
 	)
 	(wire
 		(pts
-			(xy 74.93 92.71) (xy 74.93 95.25)
+			(xy 74.93 101.6) (xy 74.93 104.14)
 		)
 		(stroke
 			(width 0)
@@ -3854,7 +3854,7 @@
 	)
 	(wire
 		(pts
-			(xy 74.93 95.25) (xy 74.93 97.79)
+			(xy 74.93 104.14) (xy 74.93 106.68)
 		)
 		(stroke
 			(width 0)
@@ -3864,7 +3864,7 @@
 	)
 	(wire
 		(pts
-			(xy 72.39 130.81) (xy 74.93 130.81)
+			(xy 72.39 139.7) (xy 74.93 139.7)
 		)
 		(stroke
 			(width 0)
@@ -3884,7 +3884,7 @@
 	)
 	(wire
 		(pts
-			(xy 74.93 90.17) (xy 74.93 92.71)
+			(xy 74.93 99.06) (xy 74.93 101.6)
 		)
 		(stroke
 			(width 0)
@@ -3894,7 +3894,7 @@
 	)
 	(wire
 		(pts
-			(xy 74.93 72.39) (xy 60.96 72.39)
+			(xy 74.93 81.28) (xy 60.96 81.28)
 		)
 		(stroke
 			(width 0)
@@ -3904,7 +3904,7 @@
 	)
 	(wire
 		(pts
-			(xy 74.93 82.55) (xy 74.93 85.09)
+			(xy 74.93 91.44) (xy 74.93 93.98)
 		)
 		(stroke
 			(width 0)
@@ -3934,7 +3934,7 @@
 	)
 	(wire
 		(pts
-			(xy 74.93 97.79) (xy 74.93 100.33)
+			(xy 74.93 106.68) (xy 74.93 109.22)
 		)
 		(stroke
 			(width 0)
@@ -3944,7 +3944,7 @@
 	)
 	(wire
 		(pts
-			(xy 129.54 50.8) (xy 137.16 50.8)
+			(xy 129.54 59.69) (xy 137.16 59.69)
 		)
 		(stroke
 			(width 0)
@@ -3974,7 +3974,7 @@
 	)
 	(wire
 		(pts
-			(xy 20.32 109.22) (xy 20.32 107.95)
+			(xy 20.32 118.11) (xy 20.32 116.84)
 		)
 		(stroke
 			(width 0)
@@ -3984,7 +3984,7 @@
 	)
 	(wire
 		(pts
-			(xy 74.93 115.57) (xy 74.93 118.11)
+			(xy 74.93 124.46) (xy 74.93 127)
 		)
 		(stroke
 			(width 0)
@@ -3994,7 +3994,7 @@
 	)
 	(polyline
 		(pts
-			(xy 105.41 94.615) (xy 196.85 94.615)
+			(xy 105.41 103.505) (xy 196.85 103.505)
 		)
 		(stroke
 			(width 0.2)
@@ -4005,7 +4005,7 @@
 	)
 	(wire
 		(pts
-			(xy 45.72 109.22) (xy 45.72 107.95)
+			(xy 45.72 118.11) (xy 45.72 116.84)
 		)
 		(stroke
 			(width 0)
@@ -4035,7 +4035,7 @@
 	)
 	(wire
 		(pts
-			(xy 72.39 77.47) (xy 74.93 77.47)
+			(xy 72.39 86.36) (xy 74.93 86.36)
 		)
 		(stroke
 			(width 0)
@@ -4045,7 +4045,7 @@
 	)
 	(wire
 		(pts
-			(xy 45.72 116.84) (xy 45.72 120.65)
+			(xy 45.72 125.73) (xy 45.72 129.54)
 		)
 		(stroke
 			(width 0)
@@ -4055,7 +4055,7 @@
 	)
 	(wire
 		(pts
-			(xy 154.94 45.72) (xy 170.18 45.72)
+			(xy 154.94 54.61) (xy 170.18 54.61)
 		)
 		(stroke
 			(width 0)
@@ -4065,7 +4065,7 @@
 	)
 	(wire
 		(pts
-			(xy 74.93 77.47) (xy 74.93 80.01)
+			(xy 74.93 86.36) (xy 74.93 88.9)
 		)
 		(stroke
 			(width 0)
@@ -4095,7 +4095,7 @@
 	)
 	(wire
 		(pts
-			(xy 74.93 120.65) (xy 72.39 120.65)
+			(xy 74.93 129.54) (xy 72.39 129.54)
 		)
 		(stroke
 			(width 0)
@@ -4105,7 +4105,7 @@
 	)
 	(wire
 		(pts
-			(xy 74.93 69.85) (xy 64.77 69.85)
+			(xy 74.93 78.74) (xy 64.77 78.74)
 		)
 		(stroke
 			(width 0)
@@ -4115,7 +4115,7 @@
 	)
 	(wire
 		(pts
-			(xy 74.93 87.63) (xy 74.93 90.17)
+			(xy 74.93 96.52) (xy 74.93 99.06)
 		)
 		(stroke
 			(width 0)
@@ -4125,7 +4125,7 @@
 	)
 	(wire
 		(pts
-			(xy 20.32 116.84) (xy 20.32 120.65)
+			(xy 20.32 125.73) (xy 20.32 129.54)
 		)
 		(stroke
 			(width 0)
@@ -4145,7 +4145,7 @@
 	)
 	(wire
 		(pts
-			(xy 74.93 74.93) (xy 60.96 74.93)
+			(xy 74.93 83.82) (xy 60.96 83.82)
 		)
 		(stroke
 			(width 0)
@@ -4155,7 +4155,7 @@
 	)
 	(wire
 		(pts
-			(xy 33.02 109.22) (xy 33.02 107.95)
+			(xy 33.02 118.11) (xy 33.02 116.84)
 		)
 		(stroke
 			(width 0)
@@ -4165,7 +4165,7 @@
 	)
 	(wire
 		(pts
-			(xy 74.93 123.19) (xy 64.77 123.19)
+			(xy 74.93 132.08) (xy 64.77 132.08)
 		)
 		(stroke
 			(width 0)
@@ -4185,7 +4185,7 @@
 	)
 	(wire
 		(pts
-			(xy 74.93 80.01) (xy 74.93 82.55)
+			(xy 74.93 88.9) (xy 74.93 91.44)
 		)
 		(stroke
 			(width 0)
@@ -4195,7 +4195,7 @@
 	)
 	(wire
 		(pts
-			(xy 74.93 52.07) (xy 60.96 52.07)
+			(xy 74.93 60.96) (xy 60.96 60.96)
 		)
 		(stroke
 			(width 0)
@@ -4215,7 +4215,7 @@
 	)
 	(wire
 		(pts
-			(xy 74.93 59.69) (xy 64.77 59.69)
+			(xy 74.93 68.58) (xy 64.77 68.58)
 		)
 		(stroke
 			(width 0)
@@ -4224,7 +4224,7 @@
 		(uuid "fdba202f-37d9-479d-bccf-08222554f872")
 	)
 	(label "LCD_3V0"
-		(at 60.96 54.61 180)
+		(at 60.96 63.5 180)
 		(effects
 			(font
 				(size 1.06 1.06)
@@ -4234,7 +4234,7 @@
 		(uuid "04f7b74e-0cd7-48f2-8d5d-e13e73a14afb")
 	)
 	(label "LEDK1"
-		(at 20.32 120.65 0)
+		(at 20.32 129.54 0)
 		(effects
 			(font
 				(size 1.06 1.06)
@@ -4244,7 +4244,7 @@
 		(uuid "0d0cedf2-4e05-48d4-9e1c-2e5fb0edcbfd")
 	)
 	(label "LEDK3"
-		(at 45.72 120.65 0)
+		(at 45.72 129.54 0)
 		(effects
 			(font
 				(size 1.06 1.06)
@@ -4254,7 +4254,7 @@
 		(uuid "125a8758-70f2-4dbe-b280-d0c8427067f2")
 	)
 	(label "LCD_SDO"
-		(at 48.26 93.98 180)
+		(at 48.26 102.87 180)
 		(effects
 			(font
 				(size 1.06 1.06)
@@ -4264,7 +4264,7 @@
 		(uuid "146fb24f-a3df-44c4-bb13-7435e5585ff3")
 	)
 	(label "LCD_3V0"
-		(at 166.37 73.66 0)
+		(at 166.37 82.55 0)
 		(effects
 			(font
 				(size 1.06 1.06)
@@ -4274,7 +4274,7 @@
 		(uuid "15254ed1-e13a-41fc-bb7c-932d542a41c1")
 	)
 	(label "LEDK1"
-		(at 64.77 123.19 180)
+		(at 64.77 132.08 180)
 		(effects
 			(font
 				(size 1.06 1.06)
@@ -4284,7 +4284,7 @@
 		(uuid "25a11d35-9523-4a92-8905-2e890fefde6d")
 	)
 	(label "DISP_RST_N"
-		(at 60.96 74.93 180)
+		(at 60.96 83.82 180)
 		(effects
 			(font
 				(size 1.06 1.06)
@@ -4294,7 +4294,7 @@
 		(uuid "2bce276a-247b-4f6c-8b59-60ed303ef846")
 	)
 	(label "LCD_3V0"
-		(at 113.03 73.66 0)
+		(at 113.03 82.55 0)
 		(effects
 			(font
 				(size 1.06 1.06)
@@ -4314,7 +4314,7 @@
 		(uuid "3735b04a-4263-49d7-8eeb-e26528e65d6d")
 	)
 	(label "LCD_3V0"
-		(at 60.96 138.43 180)
+		(at 60.96 147.32 180)
 		(effects
 			(font
 				(size 1.06 1.06)
@@ -4324,7 +4324,7 @@
 		(uuid "4721fe23-c842-4a57-90d3-1dd5e7c2b6cb")
 	)
 	(label "BL_K"
-		(at 20.32 107.95 0)
+		(at 20.32 116.84 0)
 		(effects
 			(font
 				(size 1.06 1.06)
@@ -4334,7 +4334,7 @@
 		(uuid "489f7265-9f2d-40e6-9639-1e591504d638")
 	)
 	(label "LCD_3V0"
-		(at 120.65 106.68 180)
+		(at 120.65 115.57 180)
 		(effects
 			(font
 				(size 1.06 1.06)
@@ -4364,7 +4364,7 @@
 		(uuid "5ac23407-0c5b-4026-9907-3424f8e3506a")
 	)
 	(label "LCD_3V0"
-		(at 60.96 135.89 180)
+		(at 60.96 144.78 180)
 		(effects
 			(font
 				(size 1.06 1.06)
@@ -4374,7 +4374,7 @@
 		(uuid "5ef763b5-765d-42b8-9c5d-377c62e0101d")
 	)
 	(label "LEDK2"
-		(at 33.02 120.65 0)
+		(at 33.02 129.54 0)
 		(effects
 			(font
 				(size 1.06 1.06)
@@ -4384,7 +4384,7 @@
 		(uuid "6019aacf-9d07-4c86-b69e-35e587b85763")
 	)
 	(label "LEDK3"
-		(at 64.77 128.27 180)
+		(at 64.77 137.16 180)
 		(effects
 			(font
 				(size 1.06 1.06)
@@ -4394,7 +4394,7 @@
 		(uuid "6f39d47c-02cb-4130-9644-3ee5e5a2e18f")
 	)
 	(label "BL_K"
-		(at 45.72 107.95 0)
+		(at 45.72 116.84 0)
 		(effects
 			(font
 				(size 1.06 1.06)
@@ -4404,7 +4404,7 @@
 		(uuid "704c6a8d-0f52-499f-8e62-96537dacee3a")
 	)
 	(label "LCD_3V0"
-		(at 26.67 69.85 0)
+		(at 26.67 78.74 0)
 		(effects
 			(font
 				(size 1.06 1.06)
@@ -4414,7 +4414,7 @@
 		(uuid "76f7790e-0c56-4440-a60a-07f1528b8f62")
 	)
 	(label "LEDK2"
-		(at 64.77 125.73 180)
+		(at 64.77 134.62 180)
 		(effects
 			(font
 				(size 1.06 1.06)
@@ -4424,7 +4424,7 @@
 		(uuid "7f0bf73d-5fc6-44e2-9bee-44e49bdd1278")
 	)
 	(label "LCD_CS_N"
-		(at 26.67 80.01 0)
+		(at 26.67 88.9 0)
 		(effects
 			(font
 				(size 1.06 1.06)
@@ -4434,7 +4434,7 @@
 		(uuid "92b90204-81aa-4279-af57-1067d1b2f5fb")
 	)
 	(label "LCD_3V0"
-		(at 182.88 45.72 0)
+		(at 182.88 54.61 0)
 		(effects
 			(font
 				(size 1.06 1.06)
@@ -4444,7 +4444,7 @@
 		(uuid "a6fab726-5496-40c6-b305-f827ae159379")
 	)
 	(label "LCD_SDO"
-		(at 60.96 72.39 180)
+		(at 60.96 81.28 180)
 		(effects
 			(font
 				(size 1.06 1.06)
@@ -4454,7 +4454,7 @@
 		(uuid "bdb723d1-9c7f-421e-b2d7-dcb00d2188bb")
 	)
 	(label "DISP_RST_N"
-		(at 171.45 109.22 0)
+		(at 171.45 118.11 0)
 		(effects
 			(font
 				(size 1.06 1.06)
@@ -4474,7 +4474,7 @@
 		(uuid "cb0ef518-2249-43cf-b526-5826b46176fb")
 	)
 	(label "LCD_3V0"
-		(at 60.96 133.35 180)
+		(at 60.96 142.24 180)
 		(effects
 			(font
 				(size 1.06 1.06)
@@ -4484,7 +4484,7 @@
 		(uuid "d0b42253-da80-4a0d-9827-fbff7087e775")
 	)
 	(label "LCD_3V0"
-		(at 139.7 73.66 0)
+		(at 139.7 82.55 0)
 		(effects
 			(font
 				(size 1.06 1.06)
@@ -4504,7 +4504,7 @@
 		(uuid "d329a3f4-9a8f-487c-b074-eedd5aa029af")
 	)
 	(label "LCD_3V0"
-		(at 60.96 67.31 180)
+		(at 60.96 76.2 180)
 		(effects
 			(font
 				(size 1.06 1.06)
@@ -4524,7 +4524,7 @@
 		(uuid "e9dedab3-1844-468b-a351-a8d4e83388c9")
 	)
 	(label "LCD_3V0"
-		(at 60.96 52.07 180)
+		(at 60.96 60.96 180)
 		(effects
 			(font
 				(size 1.06 1.06)
@@ -4544,7 +4544,7 @@
 		(uuid "ee874e4a-9d80-455b-a168-f9f6a716b293")
 	)
 	(label "BL_K"
-		(at 33.02 107.95 0)
+		(at 33.02 116.84 0)
 		(effects
 			(font
 				(size 1.06 1.06)
@@ -4586,9 +4586,9 @@
 		)
 		(uuid "966a415d-27a8-420a-9aae-98bb1a775dc0")
 	)
-	(hierarchical_label "SPI1_SCK"
+	(hierarchical_label "SPI4_SCK"
 		(shape input)
-		(at 64.77 64.77 180)
+		(at 64.77 73.66 180)
 		(effects
 			(font
 				(size 1.06 1.06)
@@ -4610,7 +4610,7 @@
 	)
 	(hierarchical_label "LCD_RS"
 		(shape input)
-		(at 64.77 62.23 180)
+		(at 64.77 71.12 180)
 		(effects
 			(font
 				(size 1.06 1.06)
@@ -4621,7 +4621,7 @@
 	)
 	(hierarchical_label "LCD_CS_N"
 		(shape input)
-		(at 64.77 59.69 180)
+		(at 64.77 68.58 180)
 		(effects
 			(font
 				(size 1.06 1.06)
@@ -4630,9 +4630,9 @@
 		)
 		(uuid "c5601748-13c3-442d-baeb-4626338c8770")
 	)
-	(hierarchical_label "SPI1_MOSI"
+	(hierarchical_label "SPI4_MOSI"
 		(shape input)
-		(at 64.77 69.85 180)
+		(at 64.77 78.74 180)
 		(effects
 			(font
 				(size 1.06 1.06)
@@ -4641,9 +4641,9 @@
 		)
 		(uuid "f4402156-ba80-4871-b372-6123e6950f92")
 	)
-	(hierarchical_label "SPI1_MISO"
+	(hierarchical_label "SPI4_MISO"
 		(shape passive)
-		(at 25.4 93.98 180)
+		(at 25.4 102.87 180)
 		(effects
 			(font
 				(size 1.06 1.06)
@@ -4654,7 +4654,7 @@
 	)
 	(symbol
 		(lib_id "PicoCNT:R_0402")
-		(at 26.67 73.66 0)
+		(at 26.67 82.55 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -4664,7 +4664,7 @@
 		(dnp no)
 		(uuid "13bfc23f-b760-5d3f-bbf6-8ffbdf576947")
 		(property "Reference" "R16"
-			(at 29.21 72.1995 0)
+			(at 29.21 81.0895 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4675,7 +4675,7 @@
 			)
 		)
 		(property "Value" "10k"
-			(at 29.21 75.1205 0)
+			(at 29.21 84.0105 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4686,7 +4686,7 @@
 			)
 		)
 		(property "Footprint" "PicoCNT:R_0402_1005Metric"
-			(at 26.67 73.66 0)
+			(at 26.67 82.55 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4697,7 +4697,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 26.67 73.66 0)
+			(at 26.67 82.55 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4708,7 +4708,7 @@
 			)
 		)
 		(property "Description" "R 0402 imperial, specify value and ratings"
-			(at 26.67 73.66 0)
+			(at 26.67 82.55 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4719,7 +4719,7 @@
 			)
 		)
 		(property "Evidence" "PicoCNT / IPS 40P + FT6336U"
-			(at 26.67 73.66 0)
+			(at 26.67 82.55 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4730,7 +4730,7 @@
 			)
 		)
 		(property "Identification" "按屏幕接口设计"
-			(at 26.67 73.66 0)
+			(at 26.67 82.55 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4741,7 +4741,7 @@
 			)
 		)
 		(property "PCB marking" ""
-			(at 26.67 73.66 0)
+			(at 26.67 82.55 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4752,7 +4752,7 @@
 			)
 		)
 		(property "Design" "Display / proposed connectivity"
-			(at 26.67 73.66 0)
+			(at 26.67 82.55 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5018,7 +5018,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 120.65 114.3 0)
+		(at 120.65 123.19 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -5028,7 +5028,7 @@
 		(dnp no)
 		(uuid "2624a5b3-abcf-469a-8772-95f81c8510c0")
 		(property "Reference" "#PWR1012"
-			(at 120.65 114.3 0)
+			(at 120.65 123.19 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5039,7 +5039,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 120.65 117.95 0)
+			(at 120.65 126.84 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5049,7 +5049,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 120.65 114.3 0)
+			(at 120.65 123.19 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5059,7 +5059,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 120.65 114.3 0)
+			(at 120.65 123.19 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5069,7 +5069,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 120.65 114.3 0)
+			(at 120.65 123.19 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5092,7 +5092,7 @@
 	)
 	(symbol
 		(lib_id "PicoCNT:R_0402")
-		(at 34.29 93.98 90)
+		(at 34.29 102.87 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -5102,7 +5102,7 @@
 		(dnp yes)
 		(uuid "300c9385-bb8f-4373-847b-5d123fd862ee")
 		(property "Reference" "R901"
-			(at 34.29 88.265 90)
+			(at 34.29 97.155 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5112,7 +5112,7 @@
 			)
 		)
 		(property "Value" "0R"
-			(at 34.29 90.805 90)
+			(at 34.29 99.695 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5122,7 +5122,7 @@
 			)
 		)
 		(property "Footprint" "PicoCNT:R_0402_1005Metric"
-			(at 34.29 93.98 90)
+			(at 34.29 102.87 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5133,7 +5133,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 34.29 93.98 90)
+			(at 34.29 102.87 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5144,7 +5144,7 @@
 			)
 		)
 		(property "Description" "R 0402 imperial, specify value and ratings"
-			(at 34.29 93.98 90)
+			(at 34.29 102.87 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5155,7 +5155,7 @@
 			)
 		)
 		(property "Evidence" "PicoCNT / IPS 40P + FT6336U"
-			(at 34.29 93.98 90)
+			(at 34.29 102.87 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5166,7 +5166,7 @@
 			)
 		)
 		(property "Identification" "按屏幕接口设计"
-			(at 34.29 93.98 90)
+			(at 34.29 102.87 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5177,7 +5177,7 @@
 			)
 		)
 		(property "PCB marking" ""
-			(at 34.29 93.98 90)
+			(at 34.29 102.87 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5188,7 +5188,7 @@
 			)
 		)
 		(property "Design" "Display / proposed connectivity"
-			(at 34.29 93.98 90)
+			(at 34.29 102.87 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5215,7 +5215,7 @@
 	)
 	(symbol
 		(lib_id "PicoCNT:C_0402")
-		(at 113.03 77.47 0)
+		(at 113.03 86.36 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -5225,7 +5225,7 @@
 		(dnp no)
 		(uuid "3066b335-7d43-4bd2-9d56-d9ea407fd3e1")
 		(property "Reference" "C901"
-			(at 115.57 76.0095 0)
+			(at 115.57 84.8995 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5236,7 +5236,7 @@
 			)
 		)
 		(property "Value" "100n"
-			(at 115.57 78.9305 0)
+			(at 115.57 87.8205 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5247,7 +5247,7 @@
 			)
 		)
 		(property "Footprint" "PicoCNT:C_0402_1005Metric"
-			(at 113.03 77.47 0)
+			(at 113.03 86.36 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5258,7 +5258,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 113.03 77.47 0)
+			(at 113.03 86.36 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5269,7 +5269,7 @@
 			)
 		)
 		(property "Description" "C 0402 imperial, specify value and ratings"
-			(at 113.03 77.47 0)
+			(at 113.03 86.36 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5280,7 +5280,7 @@
 			)
 		)
 		(property "Evidence" "PicoCNT / IPS 40P + FT6336U"
-			(at 113.03 77.47 0)
+			(at 113.03 86.36 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5291,7 +5291,7 @@
 			)
 		)
 		(property "Identification" "按屏幕接口设计"
-			(at 113.03 77.47 0)
+			(at 113.03 86.36 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5302,7 +5302,7 @@
 			)
 		)
 		(property "PCB marking" ""
-			(at 113.03 77.47 0)
+			(at 113.03 86.36 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5313,7 +5313,7 @@
 			)
 		)
 		(property "Design" "Display / proposed connectivity"
-			(at 113.03 77.47 0)
+			(at 113.03 86.36 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5340,7 +5340,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 72.39 49.53 270)
+		(at 72.39 58.42 270)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -5350,7 +5350,7 @@
 		(dnp no)
 		(uuid "31127655-f351-4a04-9a06-6aa97dd06a12")
 		(property "Reference" "#PWR1001"
-			(at 72.39 49.53 0)
+			(at 72.39 58.42 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5361,7 +5361,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 67.76 49.53 90)
+			(at 67.76 58.42 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5371,7 +5371,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 72.39 49.53 0)
+			(at 72.39 58.42 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5381,7 +5381,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 72.39 49.53 0)
+			(at 72.39 58.42 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5391,7 +5391,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 72.39 49.53 0)
+			(at 72.39 58.42 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5414,7 +5414,7 @@
 	)
 	(symbol
 		(lib_id "power:VCC")
-		(at 72.39 120.65 90)
+		(at 72.39 129.54 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -5424,7 +5424,7 @@
 		(dnp no)
 		(uuid "32eb3944-ecb9-4303-a363-d700ee0f3a38")
 		(property "Reference" "#PWR1004"
-			(at 72.39 120.65 0)
+			(at 72.39 129.54 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5435,7 +5435,7 @@
 			)
 		)
 		(property "Value" "VBAT_SW"
-			(at 65.7 120.65 90)
+			(at 65.7 129.54 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5445,7 +5445,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 72.39 120.65 0)
+			(at 72.39 129.54 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5455,7 +5455,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 72.39 120.65 0)
+			(at 72.39 129.54 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5465,7 +5465,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 72.39 120.65 0)
+			(at 72.39 129.54 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5488,7 +5488,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 72.39 77.47 270)
+		(at 72.39 86.36 270)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -5498,7 +5498,7 @@
 		(dnp no)
 		(uuid "34782f59-0aee-49f9-82ad-469898318272")
 		(property "Reference" "#PWR1002"
-			(at 72.39 77.47 0)
+			(at 72.39 86.36 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5509,7 +5509,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 67.76 77.47 90)
+			(at 67.76 86.36 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5519,7 +5519,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 72.39 77.47 0)
+			(at 72.39 86.36 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5529,7 +5529,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 72.39 77.47 0)
+			(at 72.39 86.36 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5539,7 +5539,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 72.39 77.47 0)
+			(at 72.39 86.36 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5562,7 +5562,7 @@
 	)
 	(symbol
 		(lib_id "PicoCNT:R_0402")
-		(at 20.32 113.03 0)
+		(at 20.32 121.92 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -5572,7 +5572,7 @@
 		(dnp no)
 		(uuid "394ccd4e-68ea-5052-8008-84a6312cd974")
 		(property "Reference" "R10"
-			(at 22.86 111.5695 0)
+			(at 22.86 120.4595 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5583,7 +5583,7 @@
 			)
 		)
 		(property "Value" "0R"
-			(at 22.86 114.4905 0)
+			(at 22.86 123.3805 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5594,7 +5594,7 @@
 			)
 		)
 		(property "Footprint" "PicoCNT:R_0402_1005Metric"
-			(at 20.32 113.03 0)
+			(at 20.32 121.92 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5605,7 +5605,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 20.32 113.03 0)
+			(at 20.32 121.92 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5616,7 +5616,7 @@
 			)
 		)
 		(property "Description" "R 0402 imperial, specify value and ratings"
-			(at 20.32 113.03 0)
+			(at 20.32 121.92 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5627,7 +5627,7 @@
 			)
 		)
 		(property "Evidence" "PicoCNT / IPS 40P + FT6336U"
-			(at 20.32 113.03 0)
+			(at 20.32 121.92 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5638,7 +5638,7 @@
 			)
 		)
 		(property "Identification" "按屏幕接口设计"
-			(at 20.32 113.03 0)
+			(at 20.32 121.92 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5649,7 +5649,7 @@
 			)
 		)
 		(property "PCB marking" ""
-			(at 20.32 113.03 0)
+			(at 20.32 121.92 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5660,7 +5660,7 @@
 			)
 		)
 		(property "Design" "Display / proposed connectivity"
-			(at 20.32 113.03 0)
+			(at 20.32 121.92 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5687,7 +5687,7 @@
 	)
 	(symbol
 		(lib_id "PicoCNT:TPS7A2030PDBVR")
-		(at 146.05 48.26 0)
+		(at 146.05 57.15 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -5697,7 +5697,7 @@
 		(dnp no)
 		(uuid "3ec19b22-7e6d-5248-8b9f-acff1a9a6846")
 		(property "Reference" "U5"
-			(at 146.05 39.37 0)
+			(at 146.05 48.26 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5707,7 +5707,7 @@
 			)
 		)
 		(property "Value" "TPS7A2030PDBVR"
-			(at 146.05 57.15 0)
+			(at 146.05 66.04 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5717,7 +5717,7 @@
 			)
 		)
 		(property "Footprint" "PicoCNT:TPS7A2030PDBVR"
-			(at 146.05 48.26 0)
+			(at 146.05 57.15 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5728,7 +5728,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.ti.com/lit/ds/symlink/tps7a20.pdf"
-			(at 146.05 48.26 0)
+			(at 146.05 57.15 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5739,7 +5739,7 @@
 			)
 		)
 		(property "Description" "3.0 V fixed LDO, SOT-23-5, DBV"
-			(at 146.05 48.26 0)
+			(at 146.05 57.15 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5750,7 +5750,7 @@
 			)
 		)
 		(property "Evidence" "PicoCNT / IPS 40P + FT6336U"
-			(at 146.05 48.26 0)
+			(at 146.05 57.15 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5761,7 +5761,7 @@
 			)
 		)
 		(property "Identification" "按屏幕接口设计"
-			(at 146.05 48.26 0)
+			(at 146.05 57.15 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5772,7 +5772,7 @@
 			)
 		)
 		(property "PCB marking" "A63A"
-			(at 146.05 48.26 0)
+			(at 146.05 57.15 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5783,7 +5783,7 @@
 			)
 		)
 		(property "Design" "Display / proposed connectivity"
-			(at 146.05 48.26 0)
+			(at 146.05 57.15 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5794,7 +5794,7 @@
 			)
 		)
 		(property "Manufacturer" "Texas Instruments"
-			(at 146.05 48.26 0)
+			(at 146.05 57.15 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5805,7 +5805,7 @@
 			)
 		)
 		(property "Manufacturer Part" "TPS7A2030PDBVR"
-			(at 146.05 48.26 0)
+			(at 146.05 57.15 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5816,7 +5816,7 @@
 			)
 		)
 		(property "LCSC" "C963429"
-			(at 146.05 48.26 0)
+			(at 146.05 57.15 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5852,7 +5852,7 @@
 	)
 	(symbol
 		(lib_id "PicoCNT:C_0603")
-		(at 120.65 54.61 0)
+		(at 120.65 63.5 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -5862,7 +5862,7 @@
 		(dnp no)
 		(uuid "3f9ce4bb-906b-521d-b1ff-bbd682e79812")
 		(property "Reference" "C13"
-			(at 123.19 53.1495 0)
+			(at 123.19 62.0395 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5873,7 +5873,7 @@
 			)
 		)
 		(property "Value" "2u2"
-			(at 123.19 56.0705 0)
+			(at 123.19 64.9605 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5884,7 +5884,7 @@
 			)
 		)
 		(property "Footprint" "PicoCNT:C_0603_1608Metric"
-			(at 120.65 54.61 0)
+			(at 120.65 63.5 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5895,7 +5895,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 120.65 54.61 0)
+			(at 120.65 63.5 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5906,7 +5906,7 @@
 			)
 		)
 		(property "Description" "C 0603 imperial, specify value and ratings"
-			(at 120.65 54.61 0)
+			(at 120.65 63.5 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5917,7 +5917,7 @@
 			)
 		)
 		(property "Evidence" "PicoCNT / IPS 40P + FT6336U"
-			(at 120.65 54.61 0)
+			(at 120.65 63.5 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5928,7 +5928,7 @@
 			)
 		)
 		(property "Identification" "按屏幕接口设计"
-			(at 120.65 54.61 0)
+			(at 120.65 63.5 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5939,7 +5939,7 @@
 			)
 		)
 		(property "PCB marking" ""
-			(at 120.65 54.61 0)
+			(at 120.65 63.5 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5950,7 +5950,7 @@
 			)
 		)
 		(property "Design" "Display / proposed connectivity"
-			(at 120.65 54.61 0)
+			(at 120.65 63.5 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6125,7 +6125,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 170.18 58.42 0)
+		(at 170.18 67.31 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -6135,7 +6135,7 @@
 		(dnp no)
 		(uuid "46e3c4ed-031c-497c-b743-4ae9beaf21c5")
 		(property "Reference" "#PWR1007"
-			(at 170.18 58.42 0)
+			(at 170.18 67.31 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6146,7 +6146,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 170.18 62.07 0)
+			(at 170.18 70.96 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6156,7 +6156,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 170.18 58.42 0)
+			(at 170.18 67.31 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6166,7 +6166,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 170.18 58.42 0)
+			(at 170.18 67.31 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6176,7 +6176,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 170.18 58.42 0)
+			(at 170.18 67.31 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6199,7 +6199,7 @@
 	)
 	(symbol
 		(lib_id "PicoCNT:C_0402")
-		(at 120.65 110.49 0)
+		(at 120.65 119.38 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -6209,7 +6209,7 @@
 		(dnp no)
 		(uuid "4e046fc5-0809-4129-925d-413fa23ac025")
 		(property "Reference" "C903"
-			(at 123.19 109.0295 0)
+			(at 123.19 117.9195 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6220,7 +6220,7 @@
 			)
 		)
 		(property "Value" "100n"
-			(at 123.19 111.9505 0)
+			(at 123.19 120.8405 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6231,7 +6231,7 @@
 			)
 		)
 		(property "Footprint" "PicoCNT:C_0402_1005Metric"
-			(at 120.65 110.49 0)
+			(at 120.65 119.38 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6242,7 +6242,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 120.65 110.49 0)
+			(at 120.65 119.38 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6253,7 +6253,7 @@
 			)
 		)
 		(property "Description" "C 0402 imperial, specify value and ratings"
-			(at 120.65 110.49 0)
+			(at 120.65 119.38 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6264,7 +6264,7 @@
 			)
 		)
 		(property "Evidence" "PicoCNT / IPS 40P + FT6336U"
-			(at 120.65 110.49 0)
+			(at 120.65 119.38 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6275,7 +6275,7 @@
 			)
 		)
 		(property "Identification" "按屏幕接口设计"
-			(at 120.65 110.49 0)
+			(at 120.65 119.38 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6286,7 +6286,7 @@
 			)
 		)
 		(property "PCB marking" ""
-			(at 120.65 110.49 0)
+			(at 120.65 119.38 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6297,7 +6297,7 @@
 			)
 		)
 		(property "Design" "Display / proposed connectivity"
-			(at 120.65 110.49 0)
+			(at 120.65 119.38 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6324,7 +6324,7 @@
 	)
 	(symbol
 		(lib_id "PicoCNT:FPC_40P")
-		(at 77.47 36.83 0)
+		(at 77.47 45.72 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -6335,7 +6335,7 @@
 		(fields_autoplaced yes)
 		(uuid "4e93fc7c-5d8f-4aad-9322-7a86e65dbfb7")
 		(property "Reference" "U4"
-			(at 90.17 87.6299 0)
+			(at 90.17 96.5199 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6346,7 +6346,7 @@
 			)
 		)
 		(property "Value" "FPC_40P"
-			(at 90.17 90.1699 0)
+			(at 90.17 99.0599 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6357,7 +6357,7 @@
 			)
 		)
 		(property "Footprint" "PicoCNT:FPC-40P-0_5PH1_5H-30264"
-			(at 77.47 36.83 0)
+			(at 77.47 45.72 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6368,7 +6368,7 @@
 			)
 		)
 		(property "Datasheet" "https://atta.szlcsc.com/upload/public/pdf/source/20230601/DD344302FF8F5CD5EA1DA1AF36ADCFA3.pdf"
-			(at 77.47 36.83 0)
+			(at 77.47 45.72 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6379,7 +6379,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 77.47 36.83 0)
+			(at 77.47 45.72 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6520,7 +6520,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 72.39 130.81 270)
+		(at 72.39 139.7 270)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -6530,7 +6530,7 @@
 		(dnp no)
 		(uuid "4f35d7d1-7623-4df3-a1d7-e76e3b8328c6")
 		(property "Reference" "#PWR1003"
-			(at 72.39 130.81 0)
+			(at 72.39 139.7 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6541,7 +6541,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 67.76 130.81 90)
+			(at 67.76 139.7 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6551,7 +6551,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 72.39 130.81 0)
+			(at 72.39 139.7 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6561,7 +6561,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 72.39 130.81 0)
+			(at 72.39 139.7 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6571,7 +6571,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 72.39 130.81 0)
+			(at 72.39 139.7 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6717,7 +6717,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 137.16 111.76 270)
+		(at 137.16 120.65 270)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -6727,7 +6727,7 @@
 		(dnp no)
 		(uuid "538ed1c2-73de-47c5-8f5d-9beb44d7475b")
 		(property "Reference" "#PWR1013"
-			(at 137.16 111.76 0)
+			(at 137.16 120.65 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6738,7 +6738,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 132.53 111.76 90)
+			(at 132.53 120.65 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6748,7 +6748,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 137.16 111.76 0)
+			(at 137.16 120.65 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6758,7 +6758,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 137.16 111.76 0)
+			(at 137.16 120.65 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6768,7 +6768,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 137.16 111.76 0)
+			(at 137.16 120.65 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6791,7 +6791,7 @@
 	)
 	(symbol
 		(lib_id "PicoCNT:R_0402")
-		(at 33.02 113.03 0)
+		(at 33.02 121.92 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -6801,7 +6801,7 @@
 		(dnp no)
 		(uuid "574f7620-b2d1-58c0-918c-d8af3829dda0")
 		(property "Reference" "R11"
-			(at 35.56 111.5695 0)
+			(at 35.56 120.4595 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6812,7 +6812,7 @@
 			)
 		)
 		(property "Value" "0R"
-			(at 35.56 114.4905 0)
+			(at 35.56 123.3805 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6823,7 +6823,7 @@
 			)
 		)
 		(property "Footprint" "PicoCNT:R_0402_1005Metric"
-			(at 33.02 113.03 0)
+			(at 33.02 121.92 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6834,7 +6834,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 33.02 113.03 0)
+			(at 33.02 121.92 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6845,7 +6845,7 @@
 			)
 		)
 		(property "Description" "R 0402 imperial, specify value and ratings"
-			(at 33.02 113.03 0)
+			(at 33.02 121.92 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6856,7 +6856,7 @@
 			)
 		)
 		(property "Evidence" "PicoCNT / IPS 40P + FT6336U"
-			(at 33.02 113.03 0)
+			(at 33.02 121.92 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6867,7 +6867,7 @@
 			)
 		)
 		(property "Identification" "按屏幕接口设计"
-			(at 33.02 113.03 0)
+			(at 33.02 121.92 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6878,7 +6878,7 @@
 			)
 		)
 		(property "PCB marking" ""
-			(at 33.02 113.03 0)
+			(at 33.02 121.92 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6889,7 +6889,7 @@
 			)
 		)
 		(property "Design" "Display / proposed connectivity"
-			(at 33.02 113.03 0)
+			(at 33.02 121.92 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7041,7 +7041,7 @@
 	)
 	(symbol
 		(lib_id "PicoCNT:R_0402")
-		(at 45.72 113.03 0)
+		(at 45.72 121.92 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -7051,7 +7051,7 @@
 		(dnp no)
 		(uuid "5aa7c4c2-f6fa-5156-9d3c-e338a41d0798")
 		(property "Reference" "R12"
-			(at 48.26 111.5695 0)
+			(at 48.26 120.4595 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7062,7 +7062,7 @@
 			)
 		)
 		(property "Value" "0R"
-			(at 48.26 114.4905 0)
+			(at 48.26 123.3805 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7073,7 +7073,7 @@
 			)
 		)
 		(property "Footprint" "PicoCNT:R_0402_1005Metric"
-			(at 45.72 113.03 0)
+			(at 45.72 121.92 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7084,7 +7084,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 45.72 113.03 0)
+			(at 45.72 121.92 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7095,7 +7095,7 @@
 			)
 		)
 		(property "Description" "R 0402 imperial, specify value and ratings"
-			(at 45.72 113.03 0)
+			(at 45.72 121.92 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7106,7 +7106,7 @@
 			)
 		)
 		(property "Evidence" "PicoCNT / IPS 40P + FT6336U"
-			(at 45.72 113.03 0)
+			(at 45.72 121.92 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7117,7 +7117,7 @@
 			)
 		)
 		(property "Identification" "按屏幕接口设计"
-			(at 45.72 113.03 0)
+			(at 45.72 121.92 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7128,7 +7128,7 @@
 			)
 		)
 		(property "PCB marking" ""
-			(at 45.72 113.03 0)
+			(at 45.72 121.92 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7139,7 +7139,7 @@
 			)
 		)
 		(property "Design" "Display / proposed connectivity"
-			(at 45.72 113.03 0)
+			(at 45.72 121.92 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7534,7 +7534,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 120.65 58.42 0)
+		(at 120.65 67.31 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -7544,7 +7544,7 @@
 		(dnp no)
 		(uuid "63e385ef-ab2e-4e8e-9fef-cf2f34edeac5")
 		(property "Reference" "#PWR1006"
-			(at 120.65 58.42 0)
+			(at 120.65 67.31 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7555,7 +7555,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 120.65 62.07 0)
+			(at 120.65 70.96 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7565,7 +7565,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 120.65 58.42 0)
+			(at 120.65 67.31 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7575,7 +7575,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 120.65 58.42 0)
+			(at 120.65 67.31 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7585,7 +7585,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 120.65 58.42 0)
+			(at 120.65 67.31 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7682,7 +7682,7 @@
 	)
 	(symbol
 		(lib_id "PicoCNT:C_0603")
-		(at 170.18 54.61 0)
+		(at 170.18 63.5 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -7692,7 +7692,7 @@
 		(dnp no)
 		(uuid "68a3c645-6088-5e3a-997a-8df7dc68d6dd")
 		(property "Reference" "C15"
-			(at 172.72 53.1495 0)
+			(at 172.72 62.0395 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7703,7 +7703,7 @@
 			)
 		)
 		(property "Value" "2u2"
-			(at 172.72 56.0705 0)
+			(at 172.72 64.9605 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7714,7 +7714,7 @@
 			)
 		)
 		(property "Footprint" "PicoCNT:C_0603_1608Metric"
-			(at 170.18 54.61 0)
+			(at 170.18 63.5 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7725,7 +7725,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 170.18 54.61 0)
+			(at 170.18 63.5 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7736,7 +7736,7 @@
 			)
 		)
 		(property "Description" "C 0603 imperial, specify value and ratings"
-			(at 170.18 54.61 0)
+			(at 170.18 63.5 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7747,7 +7747,7 @@
 			)
 		)
 		(property "Evidence" "PicoCNT / IPS 40P + FT6336U"
-			(at 170.18 54.61 0)
+			(at 170.18 63.5 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7758,7 +7758,7 @@
 			)
 		)
 		(property "Identification" "按屏幕接口设计"
-			(at 170.18 54.61 0)
+			(at 170.18 63.5 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7769,7 +7769,7 @@
 			)
 		)
 		(property "PCB marking" ""
-			(at 170.18 54.61 0)
+			(at 170.18 63.5 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7780,7 +7780,7 @@
 			)
 		)
 		(property "Design" "Display / proposed connectivity"
-			(at 170.18 54.61 0)
+			(at 170.18 63.5 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7900,7 +7900,7 @@
 	)
 	(symbol
 		(lib_id "power:VCC")
-		(at 115.57 45.72 90)
+		(at 115.57 54.61 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -7910,7 +7910,7 @@
 		(dnp no)
 		(uuid "751c767e-6d55-4099-bba9-3c6e0b61da0c")
 		(property "Reference" "#PWR1005"
-			(at 115.57 45.72 0)
+			(at 115.57 54.61 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7921,7 +7921,7 @@
 			)
 		)
 		(property "Value" "VBAT_SW"
-			(at 108.88 45.72 90)
+			(at 108.88 54.61 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7931,7 +7931,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 115.57 45.72 0)
+			(at 115.57 54.61 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7941,7 +7941,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 115.57 45.72 0)
+			(at 115.57 54.61 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7951,7 +7951,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 115.57 45.72 0)
+			(at 115.57 54.61 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8048,7 +8048,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 139.7 81.28 0)
+		(at 139.7 90.17 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -8058,7 +8058,7 @@
 		(dnp no)
 		(uuid "8f3b9b7e-2b48-466a-8e24-82ea5a19f11f")
 		(property "Reference" "#PWR1010"
-			(at 139.7 81.28 0)
+			(at 139.7 90.17 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8069,7 +8069,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 139.7 84.93 0)
+			(at 139.7 93.82 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8079,7 +8079,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 139.7 81.28 0)
+			(at 139.7 90.17 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8089,7 +8089,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 139.7 81.28 0)
+			(at 139.7 90.17 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8099,7 +8099,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 139.7 81.28 0)
+			(at 139.7 90.17 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8122,7 +8122,7 @@
 	)
 	(symbol
 		(lib_id "PicoCNT:MCP100T-270I/TT")
-		(at 146.05 109.22 0)
+		(at 146.05 118.11 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -8132,7 +8132,7 @@
 		(dnp no)
 		(uuid "94489ce3-ac64-442b-bf7a-a9177421efd8")
 		(property "Reference" "U902"
-			(at 146.05 101.6 0)
+			(at 146.05 110.49 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8142,7 +8142,7 @@
 			)
 		)
 		(property "Value" "MCP100T-270I/TT"
-			(at 146.05 116.84 0)
+			(at 146.05 125.73 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8152,7 +8152,7 @@
 			)
 		)
 		(property "Footprint" "PicoCNT:SOT-23"
-			(at 146.05 109.22 0)
+			(at 146.05 118.11 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8163,7 +8163,7 @@
 			)
 		)
 		(property "Datasheet" "https://ww1.microchip.com/downloads/en/DeviceDoc/11187F.pdf"
-			(at 146.05 109.22 0)
+			(at 146.05 118.11 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8174,7 +8174,7 @@
 			)
 		)
 		(property "Description" "2.7 V supervisor, active low reset, SOT-23"
-			(at 146.05 109.22 0)
+			(at 146.05 118.11 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8204,7 +8204,7 @@
 	)
 	(symbol
 		(lib_id "PicoCNT:C_0402")
-		(at 166.37 77.47 0)
+		(at 166.37 86.36 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -8214,7 +8214,7 @@
 		(dnp no)
 		(uuid "9724047b-3a5e-5470-8714-55d9bc07d969")
 		(property "Reference" "C51"
-			(at 168.91 76.0095 0)
+			(at 168.91 84.8995 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8225,7 +8225,7 @@
 			)
 		)
 		(property "Value" "100n"
-			(at 168.91 78.9305 0)
+			(at 168.91 87.8205 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8236,7 +8236,7 @@
 			)
 		)
 		(property "Footprint" "PicoCNT:C_0402_1005Metric"
-			(at 166.37 77.47 0)
+			(at 166.37 86.36 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8247,7 +8247,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 166.37 77.47 0)
+			(at 166.37 86.36 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8258,7 +8258,7 @@
 			)
 		)
 		(property "Description" "C 0402 imperial, specify value and ratings"
-			(at 166.37 77.47 0)
+			(at 166.37 86.36 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8269,7 +8269,7 @@
 			)
 		)
 		(property "Evidence" "PicoCNT / IPS 40P + FT6336U"
-			(at 166.37 77.47 0)
+			(at 166.37 86.36 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8280,7 +8280,7 @@
 			)
 		)
 		(property "Identification" "按屏幕接口设计"
-			(at 166.37 77.47 0)
+			(at 166.37 86.36 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8291,7 +8291,7 @@
 			)
 		)
 		(property "PCB marking" ""
-			(at 166.37 77.47 0)
+			(at 166.37 86.36 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8302,7 +8302,7 @@
 			)
 		)
 		(property "Design" "Display / proposed connectivity"
-			(at 166.37 77.47 0)
+			(at 166.37 86.36 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8540,7 +8540,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 113.03 81.28 0)
+		(at 113.03 90.17 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -8550,7 +8550,7 @@
 		(dnp no)
 		(uuid "e10c792e-bb48-491a-b140-956548417f54")
 		(property "Reference" "#PWR1009"
-			(at 113.03 81.28 0)
+			(at 113.03 90.17 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8561,7 +8561,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 113.03 84.93 0)
+			(at 113.03 93.82 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8571,7 +8571,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 113.03 81.28 0)
+			(at 113.03 90.17 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8581,7 +8581,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 113.03 81.28 0)
+			(at 113.03 90.17 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8591,7 +8591,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 113.03 81.28 0)
+			(at 113.03 90.17 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8885,7 +8885,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 166.37 81.28 0)
+		(at 166.37 90.17 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -8895,7 +8895,7 @@
 		(dnp no)
 		(uuid "e5bb287a-8d38-4479-b0cf-6c57144ed5af")
 		(property "Reference" "#PWR1011"
-			(at 166.37 81.28 0)
+			(at 166.37 90.17 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8906,7 +8906,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 166.37 84.93 0)
+			(at 166.37 93.82 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8916,7 +8916,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 166.37 81.28 0)
+			(at 166.37 90.17 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8926,7 +8926,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 166.37 81.28 0)
+			(at 166.37 90.17 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8936,7 +8936,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 166.37 81.28 0)
+			(at 166.37 90.17 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9084,7 +9084,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 137.16 48.26 270)
+		(at 137.16 57.15 270)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -9094,7 +9094,7 @@
 		(dnp no)
 		(uuid "eeb1afe3-65ca-4c08-84ae-cb8f9461ef86")
 		(property "Reference" "#PWR1008"
-			(at 137.16 48.26 0)
+			(at 137.16 57.15 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9105,7 +9105,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 132.53 48.26 90)
+			(at 132.53 57.15 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9115,7 +9115,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 137.16 48.26 0)
+			(at 137.16 57.15 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9125,7 +9125,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 137.16 48.26 0)
+			(at 137.16 57.15 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9135,7 +9135,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 137.16 48.26 0)
+			(at 137.16 57.15 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9158,7 +9158,7 @@
 	)
 	(symbol
 		(lib_id "PicoCNT:C_0402")
-		(at 139.7 77.47 0)
+		(at 139.7 86.36 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -9168,7 +9168,7 @@
 		(dnp no)
 		(uuid "efbe8d94-6e25-4be2-8a82-f08c76c6fa8f")
 		(property "Reference" "C902"
-			(at 142.24 76.0095 0)
+			(at 142.24 84.8995 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9179,7 +9179,7 @@
 			)
 		)
 		(property "Value" "100n"
-			(at 142.24 78.9305 0)
+			(at 142.24 87.8205 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9190,7 +9190,7 @@
 			)
 		)
 		(property "Footprint" "PicoCNT:C_0402_1005Metric"
-			(at 139.7 77.47 0)
+			(at 139.7 86.36 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9201,7 +9201,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 139.7 77.47 0)
+			(at 139.7 86.36 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9212,7 +9212,7 @@
 			)
 		)
 		(property "Description" "C 0402 imperial, specify value and ratings"
-			(at 139.7 77.47 0)
+			(at 139.7 86.36 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9223,7 +9223,7 @@
 			)
 		)
 		(property "Evidence" "PicoCNT / IPS 40P + FT6336U"
-			(at 139.7 77.47 0)
+			(at 139.7 86.36 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9234,7 +9234,7 @@
 			)
 		)
 		(property "Identification" "按屏幕接口设计"
-			(at 139.7 77.47 0)
+			(at 139.7 86.36 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9245,7 +9245,7 @@
 			)
 		)
 		(property "PCB marking" ""
-			(at 139.7 77.47 0)
+			(at 139.7 86.36 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9256,7 +9256,7 @@
 			)
 		)
 		(property "Design" "Display / proposed connectivity"
-			(at 139.7 77.47 0)
+			(at 139.7 86.36 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)

@@ -3569,7 +3569,7 @@
 		)
 		(uuid "7a822c2e-bcd9-549b-a8a8-ab23837ea402")
 	)
-	(text "输出至 U13.8   /   PC0。仅在端接开启且包络稳定后读取。"
+	(text "输出至 U13.15   /   PC0。仅在端接开启且包络稳定后读取。"
 		(exclude_from_sim no)
 		(at 198.12 214.63 0)
 		(effects
