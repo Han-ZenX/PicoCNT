@@ -603,269 +603,6 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "PicoCNT:Header_1x04_P2.54"
-			(pin_names
-				(offset 1.016)
-				(hide yes)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "J"
-				(at 0 5.08 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Value" "Header_1x04_P2.54"
-				(at 0 -7.62 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Footprint" "PicoCNT:Header_1x04_P2.54"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Datasheet" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" "1x4 header, assign pinout explicitly"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_locked" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_keywords" "Header_1x04_P2.54 Conn_01x04_Pin "
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_fp_filters" "Header_1x04_P2.54"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "Header_1x04_P2.54_1_1"
-				(rectangle
-					(start 0.8636 2.667)
-					(end 0 2.413)
-					(stroke
-						(width 0.1524)
-						(type default)
-					)
-					(fill
-						(type outline)
-					)
-				)
-				(rectangle
-					(start 0.8636 0.127)
-					(end 0 -0.127)
-					(stroke
-						(width 0.1524)
-						(type default)
-					)
-					(fill
-						(type outline)
-					)
-				)
-				(rectangle
-					(start 0.8636 -2.413)
-					(end 0 -2.667)
-					(stroke
-						(width 0.1524)
-						(type default)
-					)
-					(fill
-						(type outline)
-					)
-				)
-				(rectangle
-					(start 0.8636 -4.953)
-					(end 0 -5.207)
-					(stroke
-						(width 0.1524)
-						(type default)
-					)
-					(fill
-						(type outline)
-					)
-				)
-				(polyline
-					(pts
-						(xy 1.27 2.54) (xy 0.8636 2.54)
-					)
-					(stroke
-						(width 0.1524)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 1.27 0) (xy 0.8636 0)
-					)
-					(stroke
-						(width 0.1524)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 1.27 -2.54) (xy 0.8636 -2.54)
-					)
-					(stroke
-						(width 0.1524)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 1.27 -5.08) (xy 0.8636 -5.08)
-					)
-					(stroke
-						(width 0.1524)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(pin passive line
-					(at 5.08 2.54 180)
-					(length 3.81)
-					(name "Pin_1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 5.08 0 180)
-					(length 3.81)
-					(name "Pin_2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 5.08 -2.54 180)
-					(length 3.81)
-					(name "Pin_3"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "3"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 5.08 -5.08 180)
-					(length 3.81)
-					(name "Pin_4"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "4"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
 		(symbol "PicoCNT:K1-1502SA-04"
 			(pin_names
 				(offset 1.016)
@@ -1163,395 +900,6 @@
 						)
 					)
 					(number "e"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
-		(symbol "PicoCNT:MSK12C02-HB"
-			(pin_names
-				(offset 1.016)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "SW"
-				(at 0 12.16 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Value" "MSK12C02-HB"
-				(at 0 -2 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Footprint" "PicoCNT:MSK12C02-HB"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2407161403_SHOU-HAN-MSK12C02-HB_C431541.pdf"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" "-25℃~+70℃ 1.4mm 1.6mm 10,000 cycles 12V 130gf 2.8mm 50mA 8mm Beryllium Bronze Black Rectangular Columnar SMD(SMT) Tab SPDT Silver Surface Mount, Right Angle SMD,8x2.8mm Slide Switches ROHS"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "LCSC" "C431541"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Manufacturer" "SHOU HAN"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Manufacturer Part" "MSK12C02-HB"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_keywords" "C431541 MSK12C02-HB SHOU HAN SW-TH_MSK12C02-HB-1"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "MSK12C02-HB_0_1"
-				(polyline
-					(pts
-						(xy -2.54 5.08) (xy -2.54 3.302)
-					)
-					(stroke
-						(width 0.254)
-						(type solid)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -2.54 3.302) (xy -2.54 2.54)
-					)
-					(stroke
-						(width 0.254)
-						(type solid)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -2.54 2.54) (xy -2.794 3.302)
-					)
-					(stroke
-						(width 0.254)
-						(type solid)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -2.54 2.54) (xy -2.286 3.302)
-					)
-					(stroke
-						(width 0.254)
-						(type solid)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -1.778 2.54) (xy -0.508 2.54) (xy -0.508 1.27) (xy 4.318 1.27) (xy 4.318 2.54) (xy 5.842 2.54)
-						(xy 5.842 0) (xy -2.032 0) (xy -2.032 2.54) (xy -1.778 2.54)
-					)
-					(stroke
-						(width 0.254)
-						(type solid)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -1.27 2.54) (xy -1.524 3.302)
-					)
-					(stroke
-						(width 0.254)
-						(type solid)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 1.778 -1.524) (xy 3.302 -1.524)
-					)
-					(stroke
-						(width 0.254)
-						(type solid)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 2.032 -1.778) (xy 3.048 -1.778)
-					)
-					(stroke
-						(width 0.254)
-						(type solid)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 2.286 -2.032) (xy 2.794 -2.032)
-					)
-					(stroke
-						(width 0.254)
-						(type solid)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 2.54 5.08) (xy 2.54 3.302)
-					)
-					(stroke
-						(width 0.254)
-						(type solid)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 2.54 4.318) (xy -1.27 4.318) (xy -1.27 2.54) (xy -1.016 3.302)
-					)
-					(stroke
-						(width 0.254)
-						(type solid)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 2.54 3.302) (xy 2.54 2.54)
-					)
-					(stroke
-						(width 0.254)
-						(type solid)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 2.54 2.54) (xy 2.286 3.302)
-					)
-					(stroke
-						(width 0.254)
-						(type solid)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 2.54 2.54) (xy 2.794 3.302)
-					)
-					(stroke
-						(width 0.254)
-						(type solid)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 5.08 5.08) (xy 5.08 2.54) (xy 5.334 3.302)
-					)
-					(stroke
-						(width 0.254)
-						(type solid)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 5.08 2.54) (xy 4.826 3.302)
-					)
-					(stroke
-						(width 0.254)
-						(type solid)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 7.62 0) (xy 6.604 0) (xy 6.604 -1.016) (xy 2.54 -1.016) (xy 2.54 -1.524)
-					)
-					(stroke
-						(width 0.254)
-						(type solid)
-					)
-					(fill
-						(type none)
-					)
-				)
-			)
-			(symbol "MSK12C02-HB_1_1"
-				(pin passive line
-					(at -2.54 10.16 270)
-					(length 5.08)
-					(name "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 2.54 10.16 270)
-					(length 5.08)
-					(name "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 5.08 10.16 270)
-					(length 5.08)
-					(name "3"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "3"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 12.7 0 180)
-					(length 5.08)
-					(name "4"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "4"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -2305,6 +1653,219 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "PicoCNT:ZX-XH2_54-2PWT"
+			(pin_names
+				(offset 1.016)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "CN"
+				(at 0 8.35 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "ZX-XH2_54-2PWT"
+				(at 0 -8.35 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" "PicoCNT:ZX-XH2_54-2PWT"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" "https://atta.szlcsc.com/upload/public/pdf/source/20260330/CC342BBB373529EF902CB07B78E8608E.pdf"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "1x2P 间距:2.5mm 卧贴 系列:XH"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "LCSC" "C7429671"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Manufacturer" "Megastar(兆星)"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Manufacturer Part" "ZX-XH2.54-2PWT"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "C7429671 CONN-SMD_2P-P2.54_MEGASTAR_ZX-XH2.54-2PWT Megastar(兆星) ZX-XH2.54-2PWT"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "ZX-XH2_54-2PWT_0_1"
+				(circle
+					(center 0 2.54)
+					(radius 0.381)
+					(stroke
+						(width 0.254)
+						(type solid)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(polyline
+					(pts
+						(xy 3.302 -3.81) (xy 3.4011 -3.8002) (xy 3.4964 -3.7713) (xy 3.5842 -3.7244) (xy 3.6612 -3.6612)
+						(xy 3.7244 -3.5842) (xy 3.7713 -3.4964) (xy 3.8002 -3.4011) (xy 3.81 -3.302) (xy 3.8002 3.4011)
+						(xy 3.7713 3.4964) (xy 3.7244 3.5842) (xy 3.6612 3.6612) (xy 3.5842 3.7244) (xy 3.4964 3.7713)
+						(xy 3.4011 3.8002) (xy 3.302 3.81) (xy -0.8611 3.8002) (xy -0.9564 3.7713) (xy -1.0442 3.7244)
+						(xy -1.1212 3.6612) (xy -1.1844 3.5842) (xy -1.2313 3.4964) (xy -1.2602 3.4011) (xy -1.27 3.302)
+						(xy -1.2602 -3.4011) (xy -1.2313 -3.4964) (xy -1.1844 -3.5842) (xy -1.1212 -3.6612) (xy -1.0442 -3.7244)
+						(xy -0.9564 -3.7713) (xy -0.8611 -3.8002) (xy -0.762 -3.81) (xy 3.302 -3.81)
+					)
+					(stroke
+						(width 0.254)
+						(type solid)
+					)
+					(fill
+						(type background)
+					)
+				)
+			)
+			(symbol "ZX-XH2_54-2PWT_1_1"
+				(pin passive line
+					(at -3.81 1.27 0)
+					(length 2.54)
+					(name "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -3.81 -1.27 0)
+					(length 2.54)
+					(name "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 2.54 -6.35 90)
+					(length 2.54)
+					(name "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 2.54 6.35 270)
+					(length 2.54)
+					(name "4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "Power_Management:TPS22919DCK"
 			(exclude_from_sim no)
 			(in_bom yes)
@@ -2882,9 +2443,9 @@
 			(embedded_fonts no)
 		)
 	)
-	(text "3   NC      /   4   BAT−"
+	(text "3、4   固定焊盘，悬空"
 		(exclude_from_sim no)
-		(at 225 60 0)
+		(at 244 60 0)
 		(effects
 			(font
 				(size 1.22 1.22)
@@ -2896,7 +2457,7 @@
 	)
 	(text "1   BAT+   /   4.2 V 单节带保护"
 		(exclude_from_sim no)
-		(at 225 48 0)
+		(at 244 48 0)
 		(effects
 			(font
 				(size 1.22 1.22)
@@ -2931,9 +2492,9 @@
 		)
 		(uuid "33a62165-23fe-446a-97cb-ca4a6bb4c3c8")
 	)
-	(text "2   NTC    /   10 kΩ 至 BAT−"
+	(text "2   BAT−   /   GND"
 		(exclude_from_sim no)
-		(at 225 54 0)
+		(at 244 54 0)
 		(effects
 			(font
 				(size 1.22 1.22)
@@ -2968,7 +2529,19 @@
 		)
 		(uuid "69ae883e-1162-5e81-a00e-04569be2c43e")
 	)
-	(text "805080   ·   3.7 V / 4000 mAh   ·   带保护板及 10 kΩ NTC，接入前核对线序。"
+	(text "TS 经 10 kΩ 接地，BQ24075 不检测电芯温度。"
+		(exclude_from_sim no)
+		(at 184 64 0)
+		(effects
+			(font
+				(size 1.22 1.22)
+				(color 62 91 107 1)
+			)
+			(justify left)
+		)
+		(uuid "702e93c7-1306-4d8b-abd3-7a4c3a5f2b92")
+	)
+	(text "805080   ·   3.7 V / 4000 mAh   ·   两线，须带充电温度保护，接入前核对极性。"
 		(exclude_from_sim no)
 		(at 184 69 0)
 		(effects
@@ -3110,16 +2683,20 @@
 		(uuid "ff834692-4150-4b01-8630-69fe779e9a73")
 	)
 	(no_connect
+		(at 201.93 58.42)
+		(uuid "875ef978-bf3c-40a3-9f93-9cd1c1c1f85e")
+	)
+	(no_connect
 		(at 135.89 142.24)
 		(uuid "a4cb5eb0-ee7a-4e70-81ed-de6ddeed0291")
 	)
 	(no_connect
-		(at 203.2 55.88)
+		(at 201.93 45.72)
 		(uuid "b4c3bd01-7e94-4dc9-9a73-412379a251fb")
 	)
 	(wire
 		(pts
-			(xy 45.72 133.35) (xy 45.72 123.19)
+			(xy 39.37 140.97) (xy 39.37 146.05)
 		)
 		(stroke
 			(width 0)
@@ -3139,7 +2716,7 @@
 	)
 	(wire
 		(pts
-			(xy 48.26 129.54) (xy 62.23 129.54)
+			(xy 30.48 127) (xy 25.4 127)
 		)
 		(stroke
 			(width 0)
@@ -3259,7 +2836,7 @@
 	)
 	(wire
 		(pts
-			(xy 40.64 125.73) (xy 25.4 125.73)
+			(xy 34.29 138.43) (xy 20.32 138.43)
 		)
 		(stroke
 			(width 0)
@@ -3319,7 +2896,7 @@
 	)
 	(wire
 		(pts
-			(xy 203.2 58.42) (xy 210.82 58.42)
+			(xy 195.58 53.34) (xy 186.69 53.34)
 		)
 		(stroke
 			(width 0)
@@ -3329,7 +2906,7 @@
 	)
 	(wire
 		(pts
-			(xy 203.2 50.8) (xy 219.71 50.8)
+			(xy 195.58 50.8) (xy 182.88 50.8)
 		)
 		(stroke
 			(width 0)
@@ -3419,7 +2996,7 @@
 	)
 	(wire
 		(pts
-			(xy 48.26 133.35) (xy 48.26 129.54)
+			(xy 34.29 135.89) (xy 30.48 135.89)
 		)
 		(stroke
 			(width 0)
@@ -3439,7 +3016,7 @@
 	)
 	(wire
 		(pts
-			(xy 45.72 123.19) (xy 64.77 123.19)
+			(xy 52.07 137.16) (xy 64.77 137.16)
 		)
 		(stroke
 			(width 0)
@@ -3572,7 +3149,7 @@
 	)
 	(wire
 		(pts
-			(xy 40.64 133.35) (xy 40.64 125.73)
+			(xy 30.48 135.89) (xy 30.48 127)
 		)
 		(stroke
 			(width 0)
@@ -3600,6 +3177,16 @@
 			(type default)
 		)
 		(uuid "bf23f618-5382-44f5-ad03-0b626fcf8932")
+	)
+	(wire
+		(pts
+			(xy 46.99 140.97) (xy 46.99 146.05)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ca437a34-2d1c-4ba7-b425-131cdc91332c")
 	)
 	(wire
 		(pts
@@ -3633,7 +3220,7 @@
 	)
 	(wire
 		(pts
-			(xy 203.2 53.34) (xy 219.71 53.34)
+			(xy 226.06 48.26) (xy 238.76 48.26)
 		)
 		(stroke
 			(width 0)
@@ -3663,6 +3250,16 @@
 	)
 	(wire
 		(pts
+			(xy 39.37 146.05) (xy 46.99 146.05)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f9070de2-2b6d-4a53-bbbe-dd4f3dfd851d")
+	)
+	(wire
+		(pts
 			(xy 20.32 90.17) (xy 20.32 85.09)
 		)
 		(stroke
@@ -3672,7 +3269,7 @@
 		(uuid "fd3b545c-5b1c-46b5-b4ef-d026d2a0ee24")
 	)
 	(label "SYS_RAW"
-		(at 25.4 125.73 0)
+		(at 20.32 138.43 0)
 		(effects
 			(font
 				(size 1 1)
@@ -3712,7 +3309,7 @@
 		(uuid "10de883d-8b5a-49c2-b9c7-b6ca6d018601")
 	)
 	(label "BAT_TS"
-		(at 219.71 53.34 180)
+		(at 238.76 48.26 180)
 		(effects
 			(font
 				(size 1 1)
@@ -3742,7 +3339,7 @@
 		(uuid "3d4a93d9-dadd-49da-86e6-ad7007d1c656")
 	)
 	(label "SYS_EN"
-		(at 64.77 123.19 180)
+		(at 64.77 137.16 180)
 		(effects
 			(font
 				(size 1 1)
@@ -3812,12 +3409,12 @@
 		(uuid "9b2ce03a-da01-42f0-8b94-e6b392566135")
 	)
 	(label "BAT_P"
-		(at 219.71 50.8 180)
+		(at 182.88 50.8 0)
 		(effects
 			(font
 				(size 1 1)
 			)
-			(justify right bottom)
+			(justify left bottom)
 		)
 		(uuid "b24309a9-17ea-4f2e-9db6-b433769df75f")
 	)
@@ -3987,7 +3584,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 210.82 58.42 0)
+		(at 186.69 53.34 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -3997,7 +3594,7 @@
 		(dnp no)
 		(uuid "07f2e51d-5eae-43c9-8f09-672c447f37c9")
 		(property "Reference" "#PWR1237"
-			(at 210.82 58.42 0)
+			(at 186.69 53.34 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4008,7 +3605,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 210.82 62.07 0)
+			(at 186.69 56.99 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4018,7 +3615,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 210.82 58.42 0)
+			(at 186.69 53.34 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4028,7 +3625,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 210.82 58.42 0)
+			(at 186.69 53.34 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4038,7 +3635,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 210.82 58.42 0)
+			(at 186.69 53.34 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4833,128 +4430,6 @@
 		)
 	)
 	(symbol
-		(lib_id "PicoCNT:SK-12E12-G5")
-		(at 130.81 171.45 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "54892202-88c2-445a-b2dd-bc1e87059a17")
-		(property "Reference" "SW4"
-			(at 130.81 163.83 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "SK-12E12-G5"
-			(at 130.81 166.37 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "PicoCNT:SK-12E12-G5"
-			(at 130.81 171.45 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://atta.szlcsc.com/upload/public/pdf/source/20210810/880D64C2F8CCE477762EFCC00B7B7681.pdf"
-			(at 130.81 171.45 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "卧插双档 滑动开关"
-			(at 130.81 171.45 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC" "C136720"
-			(at 130.81 171.45 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer" "韩国韩荣"
-			(at 130.81 171.45 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer Part" "SK-12E12-G5"
-			(at 130.81 171.45 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "46499158-6fd5-4cf0-a598-b119358dcd15")
-		)
-		(pin "3"
-			(uuid "ebae0da0-eb53-4f25-a200-d547ec4947ef")
-		)
-		(pin "5"
-			(uuid "813c9598-d8cf-4b39-82b5-136260a9d657")
-		)
-		(pin "4"
-			(uuid "f33e4cf2-35a1-4ca3-aca9-2c1a855b598d")
-		)
-		(pin "1"
-			(uuid "e01f476e-294f-4a88-a6c9-13332af723f8")
-		)
-		(instances
-			(project "PicoCNT_Rev1.0"
-				(path "/9fb9f14b-73f6-49f8-a5ef-606630fce0b8/c1fa4d25-8291-591e-912e-cecdd5e1a383"
-					(reference "SW4")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "PicoCNT:C_0805")
 		(at 139.7 74.93 0)
 		(unit 1)
@@ -5617,7 +5092,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 55.88 143.51 0)
+		(at 46.99 146.05 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -5627,7 +5102,7 @@
 		(dnp no)
 		(uuid "7a5c8d1f-f051-4558-bc58-21ba173444e1")
 		(property "Reference" "#PWR1239"
-			(at 55.88 143.51 0)
+			(at 46.99 146.05 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5638,7 +5113,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 55.88 147.16 0)
+			(at 46.99 149.7 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5648,7 +5123,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 55.88 143.51 0)
+			(at 46.99 146.05 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5658,7 +5133,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 55.88 143.51 0)
+			(at 46.99 146.05 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5668,7 +5143,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 55.88 143.51 0)
+			(at 46.99 146.05 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5691,7 +5166,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 62.23 129.54 0)
+		(at 25.4 127 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -5701,7 +5176,7 @@
 		(dnp no)
 		(uuid "7db0b69f-0938-4a55-a381-1cc3a43a4e87")
 		(property "Reference" "#PWR1238"
-			(at 62.23 129.54 0)
+			(at 25.4 127 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5712,7 +5187,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 62.23 133.19 0)
+			(at 25.4 130.65 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5722,7 +5197,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 62.23 129.54 0)
+			(at 25.4 127 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5732,7 +5207,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 62.23 129.54 0)
+			(at 25.4 127 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5742,7 +5217,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 62.23 129.54 0)
+			(at 25.4 127 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5912,8 +5387,204 @@
 		)
 	)
 	(symbol
-		(lib_id "PicoCNT:MSK12C02-HB")
-		(at 43.18 143.51 0)
+		(lib_id "power:GND")
+		(at 226.06 55.88 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "9904b447-0914-44cb-9634-f3ba1837acf5")
+		(property "Reference" "#PWR1246"
+			(at 226.06 55.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 226.06 59.53 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 226.06 55.88 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 226.06 55.88 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 226.06 55.88 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "718982e7-ff58-49ea-b7c6-4725cb7f68d3")
+		)
+		(instances
+			(project "PicoCNT_Rev1.0"
+				(path "/9fb9f14b-73f6-49f8-a5ef-606630fce0b8/c1fa4d25-8291-591e-912e-cecdd5e1a383"
+					(reference "#PWR1246")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "PicoCNT:ZX-XH2_54-2PWT")
+		(at 199.39 52.07 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "992b4322-c630-4724-b0bf-ff7e8cd0fd85")
+		(property "Reference" "CN2"
+			(at 204.47 50.8 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "ZX-XH2_54-2PWT"
+			(at 204.47 53.34 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "PicoCNT:ZX-XH2_54-2PWT"
+			(at 199.39 52.07 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://atta.szlcsc.com/upload/public/pdf/source/20260330/CC342BBB373529EF902CB07B78E8608E.pdf"
+			(at 199.39 52.07 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "1x2P 间距:2.5mm 卧贴 系列:XH"
+			(at 199.39 52.07 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C7429671"
+			(at 199.39 52.07 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Megastar(兆星)"
+			(at 199.39 52.07 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer Part" "ZX-XH2.54-2PWT"
+			(at 199.39 52.07 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "265bcacf-1cf3-415e-aa0a-8508582e9eaf")
+		)
+		(pin "2"
+			(uuid "e388ad62-f55f-43fe-a1fc-ace22f15c8b9")
+		)
+		(pin "3"
+			(uuid "be00343e-8f9d-42a2-9cd7-f0200d6bec17")
+		)
+		(pin "4"
+			(uuid "2044dfd0-c4f8-4e00-a7cb-b9cec620e582")
+		)
+		(instances
+			(project "PicoCNT_Rev1.0"
+				(path "/9fb9f14b-73f6-49f8-a5ef-606630fce0b8/c1fa4d25-8291-591e-912e-cecdd5e1a383"
+					(reference "CN2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "PicoCNT:SK-12E12-G5")
+		(at 43.18 137.16 0)
+		(mirror y)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -5923,29 +5594,27 @@
 		(dnp no)
 		(uuid "9ff30e52-b671-4cfe-9366-3179ff9cf311")
 		(property "Reference" "SW3"
-			(at 43.688 147.32 0)
+			(at 43.18 129.54 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify right)
 			)
 		)
-		(property "Value" "MSK12C02-HB"
-			(at 43.688 149.86 0)
+		(property "Value" "SK-12E12-G5"
+			(at 43.18 132.08 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify right)
 			)
 		)
-		(property "Footprint" "PicoCNT:MSK12C02-HB"
-			(at 43.18 143.51 0)
+		(property "Footprint" "PicoCNT:SK-12E12-G5"
+			(at 43.18 137.16 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5955,8 +5624,8 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2407161403_SHOU-HAN-MSK12C02-HB_C431541.pdf"
-			(at 43.18 143.51 0)
+		(property "Datasheet" "https://atta.szlcsc.com/upload/public/pdf/source/20210810/880D64C2F8CCE477762EFCC00B7B7681.pdf"
+			(at 43.18 137.16 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5966,8 +5635,8 @@
 				)
 			)
 		)
-		(property "Description" "-25℃~+70℃ 1.4mm 1.6mm 10,000 cycles 12V 130gf 2.8mm 50mA 8mm Beryllium Bronze Black Rectangular Columnar SMD(SMT) Tab SPDT Silver Surface Mount, Right Angle SMD,8x2.8mm Slide Switches ROHS"
-			(at 43.18 143.51 0)
+		(property "Description" "卧插双档 滑动开关"
+			(at 43.18 137.16 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5977,8 +5646,8 @@
 				)
 			)
 		)
-		(property "LCSC" "C431541"
-			(at 43.18 143.51 0)
+		(property "LCSC" "C136720"
+			(at 43.18 137.16 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5988,8 +5657,8 @@
 				)
 			)
 		)
-		(property "Manufacturer" "SHOU HAN"
-			(at 43.18 143.51 0)
+		(property "Manufacturer" "韩国韩荣"
+			(at 43.18 137.16 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5999,8 +5668,8 @@
 				)
 			)
 		)
-		(property "Manufacturer Part" "MSK12C02-HB"
-			(at 43.18 143.51 0)
+		(property "Manufacturer Part" "SK-12E12-G5"
+			(at 43.18 137.16 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6010,14 +5679,17 @@
 				)
 			)
 		)
-		(pin "4"
-			(uuid "e1d30596-6709-4b3b-9b6b-a147be538b13")
+		(pin "2"
+			(uuid "cddfb7fb-8ea1-47f9-9d84-8f857a4cf2b2")
 		)
 		(pin "3"
 			(uuid "d35c4e2c-7560-4421-bcfe-1eebda38e7c0")
 		)
-		(pin "2"
-			(uuid "cddfb7fb-8ea1-47f9-9d84-8f857a4cf2b2")
+		(pin "5"
+			(uuid "813c9598-d8cf-4b39-82b5-136260a9d657")
+		)
+		(pin "4"
+			(uuid "e1d30596-6709-4b3b-9b6b-a147be538b13")
 		)
 		(pin "1"
 			(uuid "132464f5-ff20-4d02-8a62-6622b8d7aee6")
@@ -6129,6 +5801,109 @@
 			(project "PicoCNT_Rev1.0"
 				(path "/9fb9f14b-73f6-49f8-a5ef-606630fce0b8/c1fa4d25-8291-591e-912e-cecdd5e1a383"
 					(reference "R1203")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "PicoCNT:R_0402")
+		(at 226.06 52.07 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "aafb3cee-2462-4235-8997-db7c47701929")
+		(property "Reference" "R1204"
+			(at 228.6 50.8 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.12 1.12)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "10k 1%"
+			(at 228.6 53.34 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.09 1.09)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "PicoCNT:R_0402_1005Metric"
+			(at 226.06 52.07 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.1 1.1)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 226.06 52.07 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.1 1.1)
+				)
+			)
+		)
+		(property "Description" "R 0402 imperial, specify value and ratings"
+			(at 226.06 52.07 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.1 1.1)
+				)
+			)
+		)
+		(property "Evidence" "CL1 / PicoCNT 新增"
+			(at 226.06 52.07 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.1 1.1)
+				)
+			)
+		)
+		(property "Identification" "CL1 拟用，未实测"
+			(at 226.06 52.07 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.1 1.1)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "bd2310f0-d06b-41ce-b35e-e38a090d0735")
+		)
+		(pin "2"
+			(uuid "a4703cdd-9a2a-4df3-8d78-ee8ef63dd631")
+		)
+		(instances
+			(project "PicoCNT_Rev1.0"
+				(path "/9fb9f14b-73f6-49f8-a5ef-606630fce0b8/c1fa4d25-8291-591e-912e-cecdd5e1a383"
+					(reference "R1204")
 					(unit 1)
 				)
 			)
@@ -7046,89 +6821,6 @@
 			(project "PicoCNT_Rev1.0"
 				(path "/9fb9f14b-73f6-49f8-a5ef-606630fce0b8/c1fa4d25-8291-591e-912e-cecdd5e1a383"
 					(reference "#FLG1202")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "PicoCNT:Header_1x04_P2.54")
-		(at 198.12 53.34 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "e109aef3-05f7-4813-b19d-df9ca1232625")
-		(property "Reference" "CN1"
-			(at 198.12 44.45 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.15 1.15)
-				)
-			)
-		)
-		(property "Value" "805080 / 1S"
-			(at 198.12 62.23 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.15 1.15)
-				)
-			)
-		)
-		(property "Footprint" "PicoCNT:Header_1x04_P2.54"
-			(at 198.12 53.34 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.15 1.15)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 198.12 53.34 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 198.12 53.34 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "15f8c768-c9f5-49d6-8052-b82cd3501c94")
-		)
-		(pin "2"
-			(uuid "b3c69d42-1202-487f-ae6e-5e3ec23a095a")
-		)
-		(pin "3"
-			(uuid "ed50e159-c4cc-41fc-a5d0-ac54e1b7580e")
-		)
-		(pin "4"
-			(uuid "e9b5f2fa-96cb-4a1a-9a9d-b9108554a456")
-		)
-		(instances
-			(project "PicoCNT_Rev1.0"
-				(path "/9fb9f14b-73f6-49f8-a5ef-606630fce0b8/c1fa4d25-8291-591e-912e-cecdd5e1a383"
-					(reference "CN1")
 					(unit 1)
 				)
 			)
