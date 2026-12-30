@@ -6,7 +6,7 @@
 	(paper "A3")
 	(title_block
 		(title "通道 A    /    可编程逻辑与精细计时")
-		(date "2026-12-29")
+		(date "2026-12-30")
 		(rev "1.0-VGT7")
 		(company "PicoCNT   /   tinyGTC   v0.2.8")
 		(comment 1 "VGT7   /   Proposed pinout   /   Not for fabrication")
@@ -2921,7 +2921,7 @@
 		)
 		(uuid "19928628-f897-5b02-bdc4-7cb246c93a2a")
 	)
-	(text "PC2    EN          PC4    INT_N          PB0    ARM          PD0    CFG_N"
+	(text "PC2    EN          PC4    INT_N          PB0    ARM          PE5    CFG_N"
 		(exclude_from_sim no)
 		(at 252.73 81.661 0)
 		(effects

@@ -26,7 +26,7 @@ bool spi1_submit_lcd(lcd_write_fn write_block, size_t bytes)
 void spi1_poll(void)
 {
     if (try_read) {
-        /* A、B 分别走 SPI1、SPI3，读完后仍可通过 SPI4 写屏。 */
+        /* A、B 分别走 SPI1、SPI3，读完后仍可通过 16 位 XMC 写屏。 */
         try_read(TDC_A);
         try_read(TDC_B);
     }

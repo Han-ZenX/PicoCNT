@@ -2603,6 +2603,43 @@
 		)
 		(uuid "bf11d9f6-d90f-4d93-b158-8b2a05c0eca3")
 	)
+	(text "A 向、按下、B 向分别接 PD11、PD12、PD13。启用内部上拉，软件消抖。"
+		(exclude_from_sim no)
+		(at 182.88 151 0)
+		(effects
+			(font
+				(size 1.22 1.22)
+				(color 62 91 107 1)
+			)
+			(justify left)
+		)
+		(uuid "c3c25c15-5cbf-4ad0-b9b3-26bb098be7d1")
+	)
+	(text "04    /    三向拨动开关     ·     低电平有效"
+		(exclude_from_sim no)
+		(at 182.88 113 0)
+		(effects
+			(font
+				(size 1.52 1.52)
+				(bold yes)
+				(color 0 111 109 1)
+			)
+			(justify left)
+		)
+		(uuid "cac2184e-922f-41d7-9f13-f86c08af55b0")
+	)
+	(text "a 为公共端，接地。规格书未定义 e 脚，留空。"
+		(exclude_from_sim no)
+		(at 182.88 156 0)
+		(effects
+			(font
+				(size 1.22 1.22)
+				(color 62 91 107 1)
+			)
+			(justify left)
+		)
+		(uuid "d6a2cb30-6502-40c8-83d4-b69d8a0adaf8")
+	)
 	(text "02    /    电池与充电指示"
 		(exclude_from_sim no)
 		(at 182.88 30.48 0)
@@ -2694,6 +2731,10 @@
 		(at 201.93 45.72)
 		(uuid "b4c3bd01-7e94-4dc9-9a73-412379a251fb")
 	)
+	(no_connect
+		(at 220.98 137.16)
+		(uuid "e17aa227-3b6d-459b-bd5c-28b1c80762e4")
+	)
 	(wire
 		(pts
 			(xy 39.37 140.97) (xy 39.37 146.05)
@@ -2703,6 +2744,16 @@
 			(type default)
 		)
 		(uuid "036eb33d-63e2-487a-bf33-982e9344692c")
+	)
+	(wire
+		(pts
+			(xy 214.63 134.62) (xy 220.98 134.62)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "044f036c-ac69-49a9-94e2-3c0d4b91eeb9")
 	)
 	(wire
 		(pts
@@ -2846,6 +2897,16 @@
 	)
 	(wire
 		(pts
+			(xy 236.22 137.16) (xy 242.57 137.16)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3ebb79d1-0b27-461b-9e50-c1831e69542c")
+	)
+	(wire
+		(pts
 			(xy 39.37 71.12) (xy 39.37 66.04)
 		)
 		(stroke
@@ -2853,6 +2914,16 @@
 			(type default)
 		)
 		(uuid "449136c1-700a-4070-bb98-d70f0ffec65c")
+	)
+	(wire
+		(pts
+			(xy 236.22 134.62) (xy 242.57 134.62)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4ca8a346-1ef4-491f-b2a8-2663707393e3")
 	)
 	(wire
 		(pts
@@ -2943,6 +3014,17 @@
 			(type default)
 		)
 		(uuid "626159ad-ab01-4248-9739-b8c3a6e560ff")
+	)
+	(polyline
+		(pts
+			(xy 182.88 116.84) (xy 279.4 116.84)
+		)
+		(stroke
+			(width 0.2)
+			(type solid)
+			(color 155 179 185 1)
+		)
+		(uuid "640cd7d2-1c83-4481-b6ef-70b2ab19f147")
 	)
 	(wire
 		(pts
@@ -3088,6 +3170,16 @@
 	)
 	(wire
 		(pts
+			(xy 236.22 132.08) (xy 242.57 132.08)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9c6164a8-a24c-447c-a422-ae6c78c1d88f")
+	)
+	(wire
+		(pts
 			(xy 135.89 137.16) (xy 153.67 137.16)
 		)
 		(stroke
@@ -3116,6 +3208,16 @@
 			(color 155 179 185 1)
 		)
 		(uuid "aa121ea0-bed9-5fb0-8a27-31f03bb07ec1")
+	)
+	(wire
+		(pts
+			(xy 214.63 134.62) (xy 214.63 139.7)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b3698459-addc-470f-a633-809ac82fd571")
 	)
 	(wire
 		(pts
@@ -3507,6 +3609,39 @@
 			(justify left bottom)
 		)
 		(uuid "f8c343c5-08c0-4119-a04b-8b4dd622490a")
+	)
+	(hierarchical_label "KEY_OK_N"
+		(shape output)
+		(at 242.57 134.62 0)
+		(effects
+			(font
+				(size 1.02 1.02)
+			)
+			(justify left)
+		)
+		(uuid "1294ce1e-da1d-4f3f-bbb3-bf08bb472617")
+	)
+	(hierarchical_label "KEY_B_N"
+		(shape output)
+		(at 242.57 137.16 0)
+		(effects
+			(font
+				(size 1.02 1.02)
+			)
+			(justify left)
+		)
+		(uuid "3114cfde-ba0e-4d85-b7e6-8e95ecc9ceef")
+	)
+	(hierarchical_label "KEY_A_N"
+		(shape output)
+		(at 242.57 132.08 0)
+		(effects
+			(font
+				(size 1.02 1.02)
+			)
+			(justify left)
+		)
+		(uuid "bf9de1d4-ee86-4fb2-b83d-a9d7ee55f61b")
 	)
 	(symbol
 		(lib_id "power:GND")
@@ -4236,7 +4371,7 @@
 	)
 	(symbol
 		(lib_id "PicoCNT:K1-1502SA-04")
-		(at 198.12 143.51 0)
+		(at 228.6 134.62 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -4246,7 +4381,7 @@
 		(dnp no)
 		(uuid "49f928d4-3dbe-4bc9-8f73-7b986eb54d75")
 		(property "Reference" "SW5"
-			(at 198.12 137.922 0)
+			(at 228.6 129.032 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4256,7 +4391,7 @@
 			)
 		)
 		(property "Value" "K1-1502SA-04"
-			(at 198.12 149.86 0)
+			(at 228.6 140.97 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4266,7 +4401,7 @@
 			)
 		)
 		(property "Footprint" "PicoCNT:K1-1502SA-04"
-			(at 198.12 143.51 0)
+			(at 228.6 134.62 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4277,7 +4412,7 @@
 			)
 		)
 		(property "Datasheet" "https://atta.szlcsc.com/upload/public/pdf/source/20210810/297B9FB19F0CE9252F9C037E276840FC.pdf"
-			(at 198.12 143.51 0)
+			(at 228.6 134.62 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4288,7 +4423,7 @@
 			)
 		)
 		(property "Description" "K1-1502SA-04; SW-SMD_K1-1502SA-04; 韩国韩荣"
-			(at 198.12 143.51 0)
+			(at 228.6 134.62 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4299,7 +4434,7 @@
 			)
 		)
 		(property "LCSC" "C145914"
-			(at 198.12 143.51 0)
+			(at 228.6 134.62 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4310,7 +4445,7 @@
 			)
 		)
 		(property "Manufacturer" "韩国韩荣"
-			(at 198.12 143.51 0)
+			(at 228.6 134.62 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4321,7 +4456,7 @@
 			)
 		)
 		(property "Manufacturer Part" "K1-1502SA-04"
-			(at 198.12 143.51 0)
+			(at 228.6 134.62 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6711,6 +6846,80 @@
 			(project "PicoCNT_Rev1.0"
 				(path "/9fb9f14b-73f6-49f8-a5ef-606630fce0b8/c1fa4d25-8291-591e-912e-cecdd5e1a383"
 					(reference "#PWR1235")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 214.63 139.7 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "d1ea981c-e3d7-4a53-b950-6bb05aaca23b")
+		(property "Reference" "#PWR1247"
+			(at 214.63 139.7 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 214.63 143.35 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 214.63 139.7 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 214.63 139.7 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 214.63 139.7 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "f934f04c-867a-46eb-ad6c-eec66cf3e467")
+		)
+		(instances
+			(project "PicoCNT_Rev1.0"
+				(path "/9fb9f14b-73f6-49f8-a5ef-606630fce0b8/c1fa4d25-8291-591e-912e-cecdd5e1a383"
+					(reference "#PWR1247")
 					(unit 1)
 				)
 			)
