@@ -4959,7 +4959,7 @@
 		)
 		(uuid "819aa9e1-9909-521b-a261-91b2f646793b")
 	)
-	(hierarchical_label "B_SO"
+	(hierarchical_label "SPI3_MISO"
 		(shape output)
 		(at 185.42 68.58 0)
 		(effects

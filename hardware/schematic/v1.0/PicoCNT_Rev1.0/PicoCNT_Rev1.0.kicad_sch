@@ -11,148 +11,7 @@
 		(company "PicoCNT   /   tinyGTC   v0.2.8")
 		(comment 1 "VGT7 interface proposal  /  Open pins unresolved  /  Not for fabrication")
 	)
-	(lib_symbols
-		(symbol "PicoCNT:R_0402"
-			(pin_numbers
-				(hide yes)
-			)
-			(pin_names
-				(offset 0)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "R"
-				(at 2.032 0 90)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Value" "R"
-				(at 0 0 90)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Footprint" "PicoCNT:R_0402_1005Metric"
-				(at -1.778 0 90)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Datasheet" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" "R 0402 imperial, specify value and ratings"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_keywords" "R_0402 R "
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_fp_filters" "R_0402_1005Metric"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "R_0402_0_1"
-				(rectangle
-					(start -1.016 -2.54)
-					(end 1.016 2.54)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-			)
-			(symbol "R_0402_1_1"
-				(pin passive line
-					(at 0 3.81 270)
-					(length 1.27)
-					(name ""
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 0 -3.81 90)
-					(length 1.27)
-					(name ""
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
-	)
+	(lib_symbols)
 	(text "AT32F403AVGT7"
 		(exclude_from_sim no)
 		(at 200.66 125.73 0)
@@ -175,17 +34,6 @@
 		)
 		(uuid "081f97d4-5af9-5030-81ab-e76def6cd0b6")
 	)
-	(text "A 路接 SPI1，B 路接 SPI3，显示接 16 位 XMC。各通道内 CS_N 与 CFG_N 互斥。"
-		(exclude_from_sim no)
-		(at 179.07 270.51 0)
-		(effects
-			(font
-				(size 1.36 1.36)
-			)
-			(justify left)
-		)
-		(uuid "2734cef4-83f8-43ef-956f-c82337d6c230")
-	)
 	(text "U15  ·  USB1"
 		(exclude_from_sim no)
 		(at 113.538 264.414 0)
@@ -207,17 +55,6 @@
 			(justify left)
 		)
 		(uuid "7bacdd73-89e6-50a8-87de-f252e72c76fd")
-	)
-	(text "A_SO 经 R1301 接 SPI1_MISO，B_SO 经 R1302 接 SPI3_MISO。两只电阻默认装 0 Ω。"
-		(exclude_from_sim no)
-		(at 179.07 265.43 0)
-		(effects
-			(font
-				(size 1.36 1.36)
-			)
-			(justify left)
-		)
-		(uuid "90dcd2c8-e359-4508-914b-a9e924eddf45")
 	)
 	(text "3.0 V × 2"
 		(exclude_from_sim no)
@@ -262,28 +99,6 @@
 			(justify left)
 		)
 		(uuid "e7655736-4629-594c-a530-184101a24ba9")
-	)
-	(text "SPI1  /  SPI3    ·    双路 TDC 回读"
-		(exclude_from_sim no)
-		(at 179.07 226.06 0)
-		(effects
-			(font
-				(size 2 2)
-			)
-			(justify left)
-		)
-		(uuid "f8a3a458-4ec8-4b4c-9944-56f85cd12106")
-	)
-	(text "触摸共用 I²C1，microSD 使用四位 SDIO1，USB 接 PA11 / PA12。参考时钟见第 4 页 U302。"
-		(exclude_from_sim no)
-		(at 179.07 275.59 0)
-		(effects
-			(font
-				(size 1.36 1.36)
-			)
-			(justify left)
-		)
-		(uuid "fbce1448-e8cb-4600-a593-14b40539dc8c")
 	)
 	(text "U13"
 		(exclude_from_sim no)
@@ -729,16 +544,6 @@
 	)
 	(wire
 		(pts
-			(xy 193.04 246.38) (xy 181.61 246.38)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "3c3bd853-bd81-4573-8548-bb4adadc0622")
-	)
-	(wire
-		(pts
 			(xy 360.68 71.12) (xy 346.71 71.12)
 		)
 		(stroke
@@ -746,16 +551,6 @@
 			(type default)
 		)
 		(uuid "3cf1fe48-5493-5ed3-af66-84090a6a55ad")
-	)
-	(wire
-		(pts
-			(xy 237.49 246.38) (xy 226.06 246.38)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "3d53f4e2-6ac1-4f50-b9d3-bd6acf365509")
 	)
 	(wire
 		(pts
@@ -796,16 +591,6 @@
 			(type default)
 		)
 		(uuid "4386bf09-69b9-4054-8ce7-51b18e344757")
-	)
-	(wire
-		(pts
-			(xy 200.66 246.38) (xy 213.36 246.38)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "45493653-4050-4c7b-b24d-cce92e1a3713")
 	)
 	(wire
 		(pts
@@ -866,16 +651,6 @@
 			(type default)
 		)
 		(uuid "5404a4ed-aa0a-467c-b937-1ae18c5fd81e")
-	)
-	(wire
-		(pts
-			(xy 181.61 66.04) (xy 185.42 66.04)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "5421825c-7cdf-4c44-8357-fc70d7d94a46")
 	)
 	(wire
 		(pts
@@ -1359,7 +1134,7 @@
 	)
 	(wire
 		(pts
-			(xy 149.86 180.34) (xy 153.67 180.34)
+			(xy 149.86 180.34) (xy 185.42 180.34)
 		)
 		(stroke
 			(width 0)
@@ -1479,7 +1254,7 @@
 	)
 	(wire
 		(pts
-			(xy 149.86 66.04) (xy 153.67 66.04)
+			(xy 149.86 66.04) (xy 185.42 66.04)
 		)
 		(stroke
 			(width 0)
@@ -1566,16 +1341,6 @@
 			(type default)
 		)
 		(uuid "d55d68a8-7d58-4987-a9d2-416fc8985f6d")
-	)
-	(wire
-		(pts
-			(xy 181.61 180.34) (xy 185.42 180.34)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "e168e136-a0b5-4d10-8b77-3b7b4893430b")
 	)
 	(wire
 		(pts
@@ -1689,16 +1454,6 @@
 	)
 	(wire
 		(pts
-			(xy 245.11 246.38) (xy 257.81 246.38)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "f758fe75-56d5-46e9-982c-f8e4b73be105")
-	)
-	(wire
-		(pts
 			(xy 123.19 27.94) (xy 123.19 17.78)
 		)
 		(stroke
@@ -1746,16 +1501,6 @@
 			(type default)
 		)
 		(uuid "ffac5789-ec54-4f03-854b-b87f3822f450")
-	)
-	(label "B_SO"
-		(at 226.06 246.38 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "0118ed13-8c5e-4600-8b5a-52a238a7916b")
 	)
 	(label "CLK_SDA"
 		(at 250.19 40.64 0)
@@ -2007,6 +1752,16 @@
 		)
 		(uuid "2e20ada4-d0be-5c78-bf8b-9ede8873d149")
 	)
+	(label "SPI3_MISO"
+		(at 163.83 180.34 0)
+		(effects
+			(font
+				(size 1.524 1.524)
+			)
+			(justify left bottom)
+		)
+		(uuid "305d97e7-06cc-4eea-9b6e-2ef3ec897f58")
+	)
 	(label "REF_REQ"
 		(at 250.19 55.88 0)
 		(effects
@@ -2087,16 +1842,6 @@
 		)
 		(uuid "394cee73-c8b3-5cb8-99a3-fe0192f6204e")
 	)
-	(label "SPI3_MISO"
-		(at 257.81 246.38 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "39da72bd-5c5d-4cbd-9599-2aca1ab7ac00")
-	)
 	(label "J_TDO"
 		(at 346.71 93.98 0)
 		(effects
@@ -2176,6 +1921,16 @@
 			(justify left bottom)
 		)
 		(uuid "48de1654-e7f1-57cd-9c9c-a647f58c53ed")
+	)
+	(label "SPI1_MISO"
+		(at 163.83 66.04 0)
+		(effects
+			(font
+				(size 1.524 1.524)
+			)
+			(justify left bottom)
+		)
+		(uuid "49ac93ec-43be-4d3b-9ab3-9e4c23a04de7")
 	)
 	(label "B_FWD"
 		(at 132.08 127 90)
@@ -2307,16 +2062,6 @@
 		)
 		(uuid "5f5366bc-fd1f-52b4-a436-183388e7dcc5")
 	)
-	(label "B_SO"
-		(at 153.67 180.34 0)
-		(effects
-			(font
-				(size 1.524 1.524)
-			)
-			(justify left bottom)
-		)
-		(uuid "60dd8cc4-b436-5db8-ac67-b7fd1cb1ba46")
-	)
 	(label "SD_D3"
 		(at 251.46 90.17 180)
 		(effects
@@ -2437,16 +2182,6 @@
 		)
 		(uuid "7e34e133-f239-5497-9099-5309ddef3732")
 	)
-	(label "SPI1_MISO"
-		(at 213.36 246.38 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "7f4214e5-bc96-4bf4-80bf-ee52b3864f6a")
-	)
 	(label "B_DAC"
 		(at 71.12 195.58 180)
 		(effects
@@ -2516,16 +2251,6 @@
 			(justify left bottom)
 		)
 		(uuid "8c04aedd-a9e5-5e02-806a-4b22f6e7d2dc")
-	)
-	(label "A_SO"
-		(at 153.67 66.04 0)
-		(effects
-			(font
-				(size 1.524 1.524)
-			)
-			(justify left bottom)
-		)
-		(uuid "8dd65290-0c75-5c1e-9368-bdea136c68a3")
 	)
 	(label "A_EDGE"
 		(at 73.66 35.56 0)
@@ -2677,16 +2402,6 @@
 		)
 		(uuid "ab9f63b4-6797-52a4-a14a-a3e7fb796118")
 	)
-	(label "SPI3_MISO"
-		(at 181.61 180.34 180)
-		(effects
-			(font
-				(size 1.524 1.524)
-			)
-			(justify right bottom)
-		)
-		(uuid "ad508efe-dd5b-4b46-89a9-6b1665805740")
-	)
 	(label "J_LINK"
 		(at 142.24 127 90)
 		(effects
@@ -2777,16 +2492,6 @@
 		)
 		(uuid "bbae09d0-7a62-54c6-9615-f6e92faa62eb")
 	)
-	(label "A_SO"
-		(at 181.61 246.38 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "be0441eb-6945-431f-b3d2-34028a81216c")
-	)
 	(label "USB_DP"
 		(at 251.46 137.16 180)
 		(effects
@@ -2836,16 +2541,6 @@
 			(justify left bottom)
 		)
 		(uuid "c664ac04-c4c5-5841-833d-41b1e041210d")
-	)
-	(label "SPI1_MISO"
-		(at 181.61 66.04 180)
-		(effects
-			(font
-				(size 1.524 1.524)
-			)
-			(justify right bottom)
-		)
-		(uuid "c668a441-9031-47b3-b3ea-e4fad0347aae")
 	)
 	(label "VT_BUF"
 		(at 307.34 127 90)
@@ -3096,162 +2791,6 @@
 			(justify left bottom)
 		)
 		(uuid "fc84540b-e1b5-58f9-8efc-3915e8e9b37e")
-	)
-	(symbol
-		(lib_id "PicoCNT:R_0402")
-		(at 241.3 246.38 90)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "1fe028ad-cc55-4244-a73b-59d533d16cb8")
-		(property "Reference" "R1302"
-			(at 241.3 243.84 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.18 1.18)
-				)
-			)
-		)
-		(property "Value" "0R"
-			(at 241.3 248.92 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.18 1.18)
-				)
-			)
-		)
-		(property "Footprint" "PicoCNT:R_0402_1005Metric"
-			(at 241.3 246.38 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.18 1.18)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 241.3 246.38 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.18 1.18)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 241.3 246.38 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "405adf90-531b-4a92-bef7-86d68a43fcab")
-		)
-		(pin "2"
-			(uuid "c00d9435-041a-442f-870f-57e94798acba")
-		)
-		(instances
-			(project "PicoCNT_Rev1.0"
-				(path "/9fb9f14b-73f6-49f8-a5ef-606630fce0b8"
-					(reference "R1302")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "PicoCNT:R_0402")
-		(at 196.85 246.38 90)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "8a8b3479-72e6-42f2-b624-8276d1250367")
-		(property "Reference" "R1301"
-			(at 196.85 243.84 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.18 1.18)
-				)
-			)
-		)
-		(property "Value" "0R"
-			(at 196.85 248.92 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.18 1.18)
-				)
-			)
-		)
-		(property "Footprint" "PicoCNT:R_0402_1005Metric"
-			(at 196.85 246.38 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.18 1.18)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 196.85 246.38 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.18 1.18)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 196.85 246.38 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "6c491b47-029b-46de-b042-420217ed18c7")
-		)
-		(pin "2"
-			(uuid "c20ea817-d11c-47de-8a4e-438beab91b5c")
-		)
-		(instances
-			(project "PicoCNT_Rev1.0"
-				(path "/9fb9f14b-73f6-49f8-a5ef-606630fce0b8"
-					(reference "R1301")
-					(unit 1)
-				)
-			)
-		)
 	)
 	(sheet
 		(at 274.32 27.94)
@@ -4251,16 +3790,6 @@
 				(justify right)
 			)
 		)
-		(pin "A_SO" output
-			(at 149.86 66.04 0)
-			(uuid "502dae0c-7bc4-5440-8e03-5a8d602d45cd")
-			(effects
-				(font
-					(size 1.6 1.6)
-				)
-				(justify right)
-			)
-		)
 		(pin "A_ARM" input
 			(at 149.86 81.28 0)
 			(uuid "963ef28d-c242-5adf-80c1-2b37c333f9d2")
@@ -4327,6 +3856,16 @@
 			(effects
 				(font
 					(size 1.5 1.5)
+				)
+				(justify right)
+			)
+		)
+		(pin "SPI1_MISO" output
+			(at 149.86 66.04 0)
+			(uuid "8ddb5fa8-1948-479a-918a-4944887e6046")
+			(effects
+				(font
+					(size 1.27 1.27)
 				)
 				(justify right)
 			)
@@ -5491,16 +5030,6 @@
 				(justify right)
 			)
 		)
-		(pin "B_SO" output
-			(at 149.86 180.34 0)
-			(uuid "6f8f6e0f-a5d2-51e0-b66a-c95a012124ec")
-			(effects
-				(font
-					(size 1.6 1.6)
-				)
-				(justify right)
-			)
-		)
 		(pin "B_ARM" input
 			(at 149.86 195.58 0)
 			(uuid "f7537e7b-d29b-5599-950f-4c5bc761a3a8")
@@ -5547,6 +5076,16 @@
 			(effects
 				(font
 					(size 1.5 1.5)
+				)
+				(justify right)
+			)
+		)
+		(pin "SPI3_MISO" output
+			(at 149.86 180.34 0)
+			(uuid "45db4754-0d1a-42a4-81f0-817865bf278c")
+			(effects
+				(font
+					(size 1.27 1.27)
 				)
 				(justify right)
 			)

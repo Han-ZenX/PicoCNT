@@ -5217,7 +5217,7 @@
 		)
 		(uuid "03edf228-9c67-58bb-a475-b22c8801a99d")
 	)
-	(hierarchical_label "A_SO"
+	(hierarchical_label "SPI1_MISO"
 		(shape output)
 		(at 185.42 68.58 0)
 		(effects
