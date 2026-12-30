@@ -3865,7 +3865,7 @@
 			(uuid "8ddb5fa8-1948-479a-918a-4944887e6046")
 			(effects
 				(font
-					(size 1.27 1.27)
+					(size 1.6 1.6)
 				)
 				(justify right)
 			)
@@ -5085,7 +5085,7 @@
 			(uuid "45db4754-0d1a-42a4-81f0-817865bf278c")
 			(effects
 				(font
-					(size 1.27 1.27)
+					(size 1.6 1.6)
 				)
 				(justify right)
 			)
