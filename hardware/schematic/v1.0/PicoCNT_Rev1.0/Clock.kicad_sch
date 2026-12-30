@@ -1857,10 +1857,9 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "PicoCNT:TLV3601DBVR"
+		(symbol "PicoCNT:TPS7A2030PDBVR"
 			(pin_names
 				(offset 1.016)
-				(hide yes)
 			)
 			(exclude_from_sim no)
 			(in_bom yes)
@@ -1868,7 +1867,7 @@
 			(in_pos_files yes)
 			(duplicate_pin_numbers_are_jumpers no)
 			(property "Reference" "U"
-				(at 0 12.7 0)
+				(at 0 7.08 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(effects
@@ -1877,8 +1876,8 @@
 					)
 				)
 			)
-			(property "Value" "TLV3601DBVR"
-				(at 0 -12.7 0)
+			(property "Value" "TPS7A2030PDBVR"
+				(at 0 -7.08 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(effects
@@ -1887,7 +1886,7 @@
 					)
 				)
 			)
-			(property "Footprint" "PicoCNT:TLV3601DBVR"
+			(property "Footprint" "PicoCNT:TPS7A2030PDBVR"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1898,7 +1897,7 @@
 					)
 				)
 			)
-			(property "Datasheet" "https://www.ti.com/lit/ds/symlink/tlv3601.pdf"
+			(property "Datasheet" "https://www.ti.com/lit/ds/symlink/tps7a20.pdf"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1909,7 +1908,7 @@
 					)
 				)
 			)
-			(property "Description" "High-speed push-pull comparator, SOT-23-5, DBV"
+			(property "Description" "3.0 V fixed LDO, SOT-23-5, DBV"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1920,7 +1919,7 @@
 					)
 				)
 			)
-			(property "LCSC" "C5213958"
+			(property "LCSC" "C963429"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1942,7 +1941,7 @@
 					)
 				)
 			)
-			(property "Manufacturer Part" "TLV3601DBVR"
+			(property "Manufacturer Part" "TPS7A2030PDBVR"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1953,7 +1952,7 @@
 					)
 				)
 			)
-			(property "ki_keywords" "C5213958 SOT-23-5_L3.0-W1.5-P0.95-LS2.8-BL TLV3601DBVR Texas Instruments"
+			(property "ki_keywords" "C963429 TPS7A2030PDBVR SOT-23-5_L2.9-W1.6-P0.95-LS2.8-BR Texas Instruments"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1964,83 +1963,42 @@
 					)
 				)
 			)
-			(symbol "TLV3601DBVR_0_1"
+			(symbol "TPS7A2030PDBVR_0_1"
+				(circle
+					(center -5.08 3.81)
+					(radius 0.381)
+					(stroke
+						(width 0.254)
+						(type solid)
+					)
+					(fill
+						(type outline)
+					)
+				)
 				(polyline
 					(pts
-						(xy -5.08 -5.08) (xy 5.08 0) (xy -5.08 5.08) (xy -5.08 -5.08)
+						(xy 5.842 -5.08) (xy 5.9411 -5.0702) (xy 6.0364 -5.0413) (xy 6.1242 -4.9944) (xy 6.2012 -4.9312)
+						(xy 6.2644 -4.8542) (xy 6.3113 -4.7664) (xy 6.3402 -4.6711) (xy 6.35 -4.572) (xy 6.3402 4.6711)
+						(xy 6.3113 4.7664) (xy 6.2644 4.8542) (xy 6.2012 4.9312) (xy 6.1242 4.9944) (xy 6.0364 5.0413)
+						(xy 5.9411 5.0702) (xy 5.842 5.08) (xy -5.9411 5.0702) (xy -6.0364 5.0413) (xy -6.1242 4.9944)
+						(xy -6.2012 4.9312) (xy -6.2644 4.8542) (xy -6.3113 4.7664) (xy -6.3402 4.6711) (xy -6.35 4.572)
+						(xy -6.3402 -4.6711) (xy -6.3113 -4.7664) (xy -6.2644 -4.8542) (xy -6.2012 -4.9312) (xy -6.1242 -4.9944)
+						(xy -6.0364 -5.0413) (xy -5.9411 -5.0702) (xy -5.842 -5.08) (xy 5.842 -5.08)
 					)
 					(stroke
 						(width 0.254)
 						(type solid)
 					)
 					(fill
-						(type none)
+						(type background)
 					)
 				)
-				(polyline
-					(pts
-						(xy -4.064 2.54) (xy -2.54 2.54)
-					)
-					(stroke
-						(width 0.254)
-						(type solid)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -4.064 -2.54) (xy -2.54 -2.54)
-					)
-					(stroke
-						(width 0.254)
-						(type solid)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -3.302 -1.778) (xy -3.302 -3.302)
-					)
-					(stroke
-						(width 0.254)
-						(type solid)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0 5.08) (xy 0 2.54)
-					)
-					(stroke
-						(width 0.254)
-						(type solid)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0 -2.54) (xy 0 -5.08)
-					)
-					(stroke
-						(width 0.254)
-						(type solid)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(pin output line
-					(at 10.16 0 180)
-					(length 5.08)
-					(name "OUT"
+			)
+			(symbol "TPS7A2030PDBVR_1_1"
+				(pin power_in line
+					(at -8.89 2.54 0)
+					(length 2.54)
+					(name "IN"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -2056,9 +2014,9 @@
 					)
 				)
 				(pin power_in line
-					(at 0 -10.16 90)
-					(length 5.08)
-					(name "VEE"
+					(at -8.89 0 0)
+					(length 2.54)
+					(name "GND"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -2074,9 +2032,9 @@
 					)
 				)
 				(pin input line
-					(at -10.16 -2.54 0)
-					(length 5.08)
-					(name "IN+"
+					(at -8.89 -2.54 0)
+					(length 2.54)
+					(name "EN"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -2091,10 +2049,10 @@
 						)
 					)
 				)
-				(pin input line
-					(at -10.16 2.54 0)
-					(length 5.08)
-					(name "IN-"
+				(pin no_connect line
+					(at 8.89 -2.54 180)
+					(length 2.54)
+					(name "N/C"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -2109,10 +2067,10 @@
 						)
 					)
 				)
-				(pin power_in line
-					(at 0 10.16 270)
-					(length 5.08)
-					(name "VCC"
+				(pin power_out line
+					(at 8.89 2.54 180)
+					(length 2.54)
+					(name "OUT"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -2636,9 +2594,9 @@
 		)
 		(uuid "02db0e32-a83b-5fef-b92a-087544dbd675")
 	)
-	(text "U501、U502 各就近放置 100 nF。参考输入经衰减，空载时偏低。"
+	(text "C45 靠近 U22 的 5 脚，反馈电阻紧贴各自的输入与输出。"
 		(exclude_from_sim no)
-		(at 19.05 271.78 0)
+		(at 87.122 193.929 0)
 		(effects
 			(font
 				(size 1.46 1.46)
@@ -2661,15 +2619,30 @@
 		)
 		(uuid "0c5930a3-531b-5289-9ba6-487be098ac7a")
 	)
-	(text "U22  ·  Z23hD  /  两路输入、输出走线待核"
+	(text "IC5J丝印"
 		(exclude_from_sim no)
-		(at 381 109.22 0)
+		(at 323.088 69.596 0)
 		(effects
 			(font
-				(size 1.2 1.2)
+				(size 1.46 1.46)
+				(color 166 71 19 1)
 			)
+			(justify left)
 		)
-		(uuid "316c35bf-544f-4324-94e5-d0f38c421ccb")
+		(uuid "0fedaadf-97fd-4a63-b1b2-86103732b712")
+	)
+	(text "10    /    时基与整形电源     ·     3.0 V 独立供电"
+		(exclude_from_sim no)
+		(at 17.78 248.285 0)
+		(effects
+			(font
+				(size 1.84 1.84)
+				(bold yes)
+				(color 0 111 109 1)
+			)
+			(justify left)
+		)
+		(uuid "34bda6fe-0552-4ec2-8cfe-aa4c6ac4ac40")
 	)
 	(text "EXT_SEL = 1 时 REF_OE 强制为低，U14.6 高阻。"
 		(exclude_from_sim no)
@@ -2707,6 +2680,18 @@
 			(justify left)
 		)
 		(uuid "39818913-2300-5a5e-946e-bba2adccfb08")
+	)
+	(text "在 TP502 分别测两路占空比和抖动，并核验切源后锁定。"
+		(exclude_from_sim no)
+		(at 87.122 202.819 0)
+		(effects
+			(font
+				(size 1.46 1.46)
+				(color 43 77 96 1)
+			)
+			(justify left)
+		)
+		(uuid "3a7c100c-ee1f-412d-8b64-a4b5227a193b")
 	)
 	(text "04    /    调谐分配     ·     内部 Vcont 或外部 Vtune"
 		(exclude_from_sim no)
@@ -2781,6 +2766,18 @@
 		)
 		(uuid "7252b816-b03f-5928-b330-d295f2891003")
 	)
+	(text "Z23hD丝印"
+		(exclude_from_sim no)
+		(at 226.314 94.488 0)
+		(effects
+			(font
+				(size 1.46 1.46)
+				(color 166 71 19 1)
+			)
+			(justify left)
+		)
+		(uuid "8ceea5a7-1b5b-4ea6-ac4c-649453b5200a")
+	)
 	(text "TCXO 驯服屏蔽罩    /    KH-PBJ-6508128 × 4"
 		(exclude_from_sim no)
 		(at 259.08 254 0)
@@ -2817,6 +2814,18 @@
 			(justify left)
 		)
 		(uuid "997ac166-310c-5d5b-9707-bd85b77bafe5")
+	)
+	(text "外参模式下 Q1 拉低 XO_EN，关闭 U19。U25 保持供电。"
+		(exclude_from_sim no)
+		(at 93.98 248.285 0)
+		(effects
+			(font
+				(size 1.22 1.22)
+				(color 62 91 107 1)
+			)
+			(justify left)
+		)
+		(uuid "9aba3231-6e2f-4625-9646-efbc170a9c30")
 	)
 	(text "09    /    REF 驱动硬件互锁"
 		(exclude_from_sim no)
@@ -2869,7 +2878,7 @@
 		)
 		(uuid "a9aeac23-598d-5d01-baf0-1e905004809b")
 	)
-	(text "07    /    比较器电源与阈值     ·     U25 独立供电"
+	(text "07    /    U22 供电与调试     ·     CLK_3V0"
 		(exclude_from_sim no)
 		(at 16.51 203.2 0)
 		(effects
@@ -2931,7 +2940,7 @@
 		)
 		(uuid "c925a685-a559-5d5e-8f8a-b5257f7579eb")
 	)
-	(text "02    /    双路交流耦合与零交越整形"
+	(text "02    /    双路交流耦合与自偏置反相整形"
 		(exclude_from_sim no)
 		(at 152.4 31.75 0)
 		(effects
@@ -2943,6 +2952,30 @@
 			(justify left)
 		)
 		(uuid "d249c09c-7db5-55b6-9070-d0cf32c86716")
+	)
+	(text "自偏置工作超出手册保证范围。断开外参并关闭 REF 输出，检查 EXT_MON 是否自激。"
+		(exclude_from_sim no)
+		(at 20.32 243.205 0)
+		(effects
+			(font
+				(size 1.46 1.46)
+				(color 166 71 19 1)
+			)
+			(justify left)
+		)
+		(uuid "d6f2d2c8-d4fb-424c-a34b-922a25b4650e")
+	)
+	(text "R78、R37 按照片位置推定，走线待核。两路先装 100 kΩ。"
+		(exclude_from_sim no)
+		(at 87.122 198.374 0)
+		(effects
+			(font
+				(size 1.46 1.46)
+				(color 43 77 96 1)
+			)
+			(justify left)
+		)
+		(uuid "d8fdc968-aa77-4844-9d55-d1117654ac93")
 	)
 	(text "S = 0 选 X2，S = 1 选外参。TP502 测衰减前方波。"
 		(exclude_from_sim no)
@@ -2981,6 +3014,12 @@
 		(uuid "fa1fb983-bec7-57b0-a6a5-10a9e65c3f95")
 	)
 	(junction
+		(at 254 102.87)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "066f330c-1bdf-487c-9c86-43c8fc638c74")
+	)
+	(junction
 		(at 267.97 266.7)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -2999,10 +3038,22 @@
 		(uuid "258f9fd2-9fa6-4b44-b9d3-f54b666bf971")
 	)
 	(junction
-		(at 64.77 250.19)
+		(at 254 60.96)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "296dad12-78f8-51e3-9b76-9ab9909dcf15")
+		(uuid "2d544b11-d599-4488-a365-d08877914636")
+	)
+	(junction
+		(at 91.44 260.35)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "3807f643-5b49-43f7-bfb3-03ec37e7917e")
+	)
+	(junction
+		(at 60.96 260.35)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "44b1c7c9-2b0f-4510-98e0-b09a384c4dae")
 	)
 	(junction
 		(at 265.43 266.7)
@@ -3041,6 +3092,12 @@
 		(uuid "876cbfac-7e94-505b-8c41-b239e513f8c1")
 	)
 	(junction
+		(at 135.89 260.35)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "8e1ce35c-303d-44cb-90a8-46bbda516016")
+	)
+	(junction
 		(at 229.87 266.7)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -3063,6 +3120,24 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "cb4db6ef-49f5-554d-87c0-b7b24dd2453d")
+	)
+	(junction
+		(at 21.59 260.35)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "d0d86863-4ac5-4043-815e-0847afe008f0")
+	)
+	(junction
+		(at 69.85 260.35)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "e70e34f1-f519-4782-80ba-0eb7bdafcbb9")
+	)
+	(junction
+		(at 78.74 260.35)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "eabb38a6-3baf-4fa8-adf7-d1130df0731f")
 	)
 	(junction
 		(at 247.65 266.7)
@@ -3123,23 +3198,23 @@
 	)
 	(wire
 		(pts
-			(xy 240.03 110.49) (xy 240.03 114.3)
+			(xy 254 80.01) (xy 242.57 80.01)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "09045845-9866-50ba-9fe3-62fb723e7510")
+		(uuid "07f6ec07-e20d-4331-b9e8-869523fef40f")
 	)
 	(wire
 		(pts
-			(xy 64.77 250.19) (xy 85.09 250.19)
+			(xy 21.59 260.35) (xy 21.59 264.16)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "098d5d16-6c3f-593f-a6c0-e5291812bb74")
+		(uuid "09d23585-c8b1-49dc-bbc2-ed823c5048e6")
 	)
 	(wire
 		(pts
@@ -3173,13 +3248,23 @@
 	)
 	(wire
 		(pts
-			(xy 115.57 257.81) (xy 115.57 260.35)
+			(xy 69.85 260.35) (xy 69.85 264.16)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "0e33be33-9548-572b-ba39-45aa2774b909")
+		(uuid "102377da-f904-4e0e-9d5b-4f89f7a2c587")
+	)
+	(wire
+		(pts
+			(xy 60.96 260.35) (xy 69.85 260.35)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "10832686-545e-4795-a520-6fe5545b0d98")
 	)
 	(wire
 		(pts
@@ -3203,13 +3288,13 @@
 	)
 	(wire
 		(pts
-			(xy 208.28 102.87) (xy 208.28 107.95)
+			(xy 21.59 259.08) (xy 21.59 260.35)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "158f8c9a-15ce-5b89-8c8d-a01d758e6ccf")
+		(uuid "1668b59f-526b-42ab-b832-3ffd405331da")
 	)
 	(wire
 		(pts
@@ -3233,13 +3318,23 @@
 	)
 	(wire
 		(pts
-			(xy 240.03 68.58) (xy 240.03 72.39)
+			(xy 254 102.87) (xy 254 80.01)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "1979971f-c197-597a-a34f-61c9f96eff84")
+		(uuid "19dec6d4-eb2a-4c3e-af41-16be6244a944")
+	)
+	(wire
+		(pts
+			(xy 78.74 271.78) (xy 78.74 273.05)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1c3e333f-9694-456e-9e29-60ea8b4b9f67")
 	)
 	(wire
 		(pts
@@ -3253,6 +3348,16 @@
 	)
 	(wire
 		(pts
+			(xy 69.85 260.35) (xy 78.74 260.35)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1e0d4f11-bbaa-4b91-bf84-35fe325ce0bc")
+	)
+	(wire
+		(pts
 			(xy 248.92 182.88) (xy 248.92 185.42)
 		)
 		(stroke
@@ -3260,16 +3365,6 @@
 			(type default)
 		)
 		(uuid "1e673f2c-1ad8-5a5e-9841-549098551e73")
-	)
-	(wire
-		(pts
-			(xy 369.57 100.33) (xy 365.76 100.33)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "1f203945-f036-4c59-a247-619d3837a9e8")
 	)
 	(wire
 		(pts
@@ -3313,6 +3408,26 @@
 	)
 	(wire
 		(pts
+			(xy 109.22 265.43) (xy 111.76 265.43)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "26355ab8-a9e2-4c14-b6cb-6820066ce00f")
+	)
+	(wire
+		(pts
+			(xy 78.74 260.35) (xy 78.74 264.16)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "269b4d86-5f90-4a0f-9708-082865dda8d6")
+	)
+	(wire
+		(pts
 			(xy 229.87 266.7) (xy 232.41 266.7)
 		)
 		(stroke
@@ -3320,6 +3435,16 @@
 			(type default)
 		)
 		(uuid "26cd8186-cbcb-4b8f-96fa-7d37e3e4216d")
+	)
+	(wire
+		(pts
+			(xy 21.59 260.35) (xy 38.1 260.35)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2926ff7d-b3be-4ee2-a7b2-cf6359a00c9d")
 	)
 	(wire
 		(pts
@@ -3333,6 +3458,16 @@
 	)
 	(wire
 		(pts
+			(xy 242.57 83.82) (xy 246.38 83.82)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2bec04d7-f573-4331-a0e2-03a0e4f7c9fb")
+	)
+	(wire
+		(pts
 			(xy 213.36 177.8) (xy 213.36 180.34)
 		)
 		(stroke
@@ -3340,6 +3475,26 @@
 			(type default)
 		)
 		(uuid "2c3f3567-431d-5ce9-ade2-d72e18160013")
+	)
+	(wire
+		(pts
+			(xy 135.89 260.35) (xy 135.89 264.16)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2c990d73-ec74-425b-a412-c79fa3750c06")
+	)
+	(wire
+		(pts
+			(xy 208.28 60.96) (xy 208.28 76.2)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2c9bd427-dd64-4627-8bfa-c4ecb1414285")
 	)
 	(wire
 		(pts
@@ -3370,16 +3525,6 @@
 			(type default)
 		)
 		(uuid "31b0cbc6-aa81-46e5-8966-b05a5f3d6fe5")
-	)
-	(wire
-		(pts
-			(xy 46.99 250.19) (xy 64.77 250.19)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "340d0fbe-39f3-5e17-b449-e8f4dd82ab19")
 	)
 	(wire
 		(pts
@@ -3454,6 +3599,16 @@
 	)
 	(wire
 		(pts
+			(xy 135.89 271.78) (xy 135.89 273.05)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "405667b6-50cf-4b41-93d9-1dd1f8b31ef4")
+	)
+	(wire
+		(pts
 			(xy 261.62 223.52) (xy 261.62 220.98)
 		)
 		(stroke
@@ -3515,16 +3670,6 @@
 	)
 	(wire
 		(pts
-			(xy 111.76 227.33) (xy 111.76 229.87)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "47497f1c-b4dc-5bf2-b758-aeeb33f2b40b")
-	)
-	(wire
-		(pts
 			(xy 339.09 59.69) (xy 342.9 59.69)
 		)
 		(stroke
@@ -3545,16 +3690,6 @@
 	)
 	(wire
 		(pts
-			(xy 64.77 250.19) (xy 64.77 245.11)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "4973d244-fdda-547e-b920-52a7ce93171b")
-	)
-	(wire
-		(pts
 			(xy 261.62 231.14) (xy 261.62 233.68)
 		)
 		(stroke
@@ -3562,6 +3697,16 @@
 			(type default)
 		)
 		(uuid "4b55fd12-d00f-501a-afa8-a882d69ec70c")
+	)
+	(wire
+		(pts
+			(xy 219.71 83.82) (xy 215.9 83.82)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4f40c3f6-9f85-4de9-bd30-46a96c8d1499")
 	)
 	(wire
 		(pts
@@ -3575,13 +3720,13 @@
 	)
 	(wire
 		(pts
-			(xy 92.71 250.19) (xy 96.52 250.19)
+			(xy 35.56 265.43) (xy 38.1 265.43)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "52b245fb-9cbf-5f38-a557-8cd85277f636")
+		(uuid "52c89f4d-8daa-4bac-a369-470d4382f03e")
 	)
 	(wire
 		(pts
@@ -3715,6 +3860,16 @@
 	)
 	(wire
 		(pts
+			(xy 208.28 114.3) (xy 227.33 114.3)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5c5083e4-765f-4ade-8272-e39db53c6291")
+	)
+	(wire
+		(pts
 			(xy 288.29 266.7) (xy 290.83 266.7)
 		)
 		(stroke
@@ -3755,6 +3910,26 @@
 	)
 	(wire
 		(pts
+			(xy 60.96 271.78) (xy 60.96 273.05)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5e6db746-4158-4319-b87c-7ce3885e7c72")
+	)
+	(wire
+		(pts
+			(xy 129.54 260.35) (xy 135.89 260.35)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5f6acf84-b0bb-4732-9cd3-25a4f1f2abc2")
+	)
+	(wire
+		(pts
 			(xy 71.12 148.59) (xy 74.93 148.59)
 		)
 		(stroke
@@ -3772,16 +3947,6 @@
 			(type default)
 		)
 		(uuid "63754aba-3a32-5747-9bab-7f5fc1db917b")
-	)
-	(wire
-		(pts
-			(xy 115.57 250.19) (xy 115.57 247.65)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "6585ba1a-4b80-57c3-ae40-b40d04e28775")
 	)
 	(wire
 		(pts
@@ -3815,6 +3980,36 @@
 	)
 	(wire
 		(pts
+			(xy 208.28 102.87) (xy 208.28 80.01)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6bc9a00b-94b5-4d55-a3b2-c72139ffb42d")
+	)
+	(wire
+		(pts
+			(xy 254 76.2) (xy 242.57 76.2)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6c7c1f5e-3fbf-48fd-938b-bf9bf36abbeb")
+	)
+	(wire
+		(pts
+			(xy 78.74 260.35) (xy 86.36 260.35)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6f0236f4-4d5d-428e-92ab-fee6f73a59bb")
+	)
+	(wire
+		(pts
 			(xy 187.96 177.8) (xy 191.77 177.8)
 		)
 		(stroke
@@ -3822,26 +4017,6 @@
 			(type default)
 		)
 		(uuid "6f1af4fa-1e0d-5bd2-b847-f9337c7f4886")
-	)
-	(wire
-		(pts
-			(xy 208.28 115.57) (xy 208.28 116.84)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "73ef4308-1c4f-57fb-b17f-4798b755f0e0")
-	)
-	(wire
-		(pts
-			(xy 208.28 55.88) (xy 208.28 60.96)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "75c8fd93-cb0d-515f-a658-3c4e338d0f65")
 	)
 	(wire
 		(pts
@@ -3855,16 +4030,6 @@
 	)
 	(wire
 		(pts
-			(xy 240.03 48.26) (xy 240.03 44.45)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "76cff2af-8a41-5b05-b54f-0b7947770f9c")
-	)
-	(wire
-		(pts
 			(xy 248.92 175.26) (xy 248.92 172.72)
 		)
 		(stroke
@@ -3872,6 +4037,16 @@
 			(type default)
 		)
 		(uuid "770e11b1-edaa-5744-82eb-a9e4decdd72b")
+	)
+	(wire
+		(pts
+			(xy 60.96 260.35) (xy 60.96 264.16)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "772897b5-1580-4334-8b68-56b07d5b194b")
 	)
 	(wire
 		(pts
@@ -3926,6 +4101,16 @@
 	)
 	(wire
 		(pts
+			(xy 91.44 271.78) (xy 91.44 273.05)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7ee04095-49cb-42a2-a4b8-b6f2c2737236")
+	)
+	(wire
+		(pts
 			(xy 337.82 224.79) (xy 341.63 224.79)
 		)
 		(stroke
@@ -3933,6 +4118,16 @@
 			(type default)
 		)
 		(uuid "7fb3312c-1c43-5280-b2cc-7741a0f878a2")
+	)
+	(wire
+		(pts
+			(xy 246.38 83.82) (xy 246.38 88.9)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "812545d3-d8ac-4639-8be8-8d233c606130")
 	)
 	(wire
 		(pts
@@ -4008,16 +4203,6 @@
 	)
 	(wire
 		(pts
-			(xy 240.03 90.17) (xy 240.03 86.36)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "8866e01a-008b-5763-8174-9e1cc87c8011")
-	)
-	(wire
-		(pts
 			(xy 365.76 59.69) (xy 365.76 62.23)
 		)
 		(stroke
@@ -4025,16 +4210,6 @@
 			(type default)
 		)
 		(uuid "88ceee6f-f247-43d7-a7b5-3c999b752dfb")
-	)
-	(wire
-		(pts
-			(xy 229.87 97.79) (xy 226.06 97.79)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "89e4763d-0eca-5511-b116-2f42806ee3a2")
 	)
 	(wire
 		(pts
@@ -4068,16 +4243,6 @@
 	)
 	(wire
 		(pts
-			(xy 208.28 73.66) (xy 208.28 74.93)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "8d4539f1-6296-5787-9532-f6cfc82ee3c2")
-	)
-	(wire
-		(pts
 			(xy 349.25 180.34) (xy 349.25 182.88)
 		)
 		(stroke
@@ -4098,6 +4263,16 @@
 	)
 	(wire
 		(pts
+			(xy 254 60.96) (xy 254 49.53)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "930797c1-139a-406d-9ce9-ced28141ac60")
+	)
+	(wire
+		(pts
 			(xy 316.23 59.69) (xy 312.42 59.69)
 		)
 		(stroke
@@ -4105,16 +4280,6 @@
 			(type default)
 		)
 		(uuid "96c0fcf9-f5eb-5758-bf4c-1249718d6ee8")
-	)
-	(wire
-		(pts
-			(xy 208.28 48.26) (xy 208.28 46.99)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "9741d455-c11d-54ba-a567-d97e55bfbd2d")
 	)
 	(wire
 		(pts
@@ -4168,16 +4333,6 @@
 	)
 	(wire
 		(pts
-			(xy 208.28 90.17) (xy 208.28 88.9)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "9fe773ec-10f6-5131-8964-ae4c4a2ce006")
-	)
-	(wire
-		(pts
 			(xy 48.26 144.78) (xy 44.45 144.78)
 		)
 		(stroke
@@ -4188,13 +4343,13 @@
 	)
 	(wire
 		(pts
-			(xy 208.28 97.79) (xy 208.28 102.87)
+			(xy 215.9 83.82) (xy 215.9 88.9)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "a2c669b1-0627-5cf6-82ff-fbea1d02e29d")
+		(uuid "a26c4e6f-5e9b-406f-9b87-f10a182be569")
 	)
 	(wire
 		(pts
@@ -4215,16 +4370,6 @@
 			(type default)
 		)
 		(uuid "a4f62f59-84fe-5426-87da-55e3ff5b8f78")
-	)
-	(wire
-		(pts
-			(xy 208.28 60.96) (xy 208.28 66.04)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "a50521ee-ec63-5df5-84fb-5456bc6e4dcf")
 	)
 	(wire
 		(pts
@@ -4289,16 +4434,6 @@
 	)
 	(wire
 		(pts
-			(xy 250.19 58.42) (xy 254 58.42)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "ad2c08c5-f215-5c02-a4ef-184793935d7d")
-	)
-	(wire
-		(pts
 			(xy 71.12 152.4) (xy 74.93 152.4)
 		)
 		(stroke
@@ -4306,6 +4441,27 @@
 			(type default)
 		)
 		(uuid "afdaeeb8-467a-5d99-a680-c5bfc50524b1")
+	)
+	(polyline
+		(pts
+			(xy 17.78 252.095) (xy 143.51 252.095)
+		)
+		(stroke
+			(width 0.2)
+			(type solid)
+			(color 155 179 185 1)
+		)
+		(uuid "b1f3ec6f-e98a-4312-86fe-ec21696224d4")
+	)
+	(wire
+		(pts
+			(xy 109.22 262.89) (xy 111.76 262.89)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b388044f-e5a6-434e-9b64-cfdde2ce3ddf")
 	)
 	(wire
 		(pts
@@ -4319,6 +4475,16 @@
 	)
 	(wire
 		(pts
+			(xy 135.89 260.35) (xy 143.51 260.35)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b81a6d0f-9630-4cd4-8497-8c56c7ccecab")
+	)
+	(wire
+		(pts
 			(xy 267.97 266.7) (xy 270.51 266.7)
 		)
 		(stroke
@@ -4329,16 +4495,6 @@
 	)
 	(wire
 		(pts
-			(xy 39.37 250.19) (xy 35.56 250.19)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "b8d0968e-de21-565f-8c17-329b4b3faca6")
-	)
-	(wire
-		(pts
 			(xy 92.71 227.33) (xy 92.71 229.87)
 		)
 		(stroke
@@ -4346,6 +4502,26 @@
 			(type default)
 		)
 		(uuid "bad2998b-ea9b-5625-a3fb-80b4f756fa24")
+	)
+	(wire
+		(pts
+			(xy 208.28 80.01) (xy 219.71 80.01)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "bc11d101-7d97-49ed-93df-84916058164c")
+	)
+	(wire
+		(pts
+			(xy 91.44 260.35) (xy 111.76 260.35)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "bc3a8cc6-da20-4a84-ac18-11f087e7c976")
 	)
 	(wire
 		(pts
@@ -4398,6 +4574,16 @@
 		)
 		(uuid "bfa5e168-db47-5745-a822-0e494f4d9db4")
 	)
+	(wire
+		(pts
+			(xy 254 60.96) (xy 254 76.2)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c157a83f-f2d2-49a1-95e7-df296b81c6b2")
+	)
 	(polyline
 		(pts
 			(xy 290.83 130.81) (xy 402.59 130.81)
@@ -4411,6 +4597,16 @@
 	)
 	(wire
 		(pts
+			(xy 91.44 259.08) (xy 91.44 260.35)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c37af5e5-3e81-4ea8-8803-00cb64166b59")
+	)
+	(wire
+		(pts
 			(xy 381 152.4) (xy 381 154.94)
 		)
 		(stroke
@@ -4418,6 +4614,16 @@
 			(type default)
 		)
 		(uuid "c46dd9bc-a812-53ef-ba2d-efc45092f9f4")
+	)
+	(wire
+		(pts
+			(xy 254 60.96) (xy 261.62 60.96)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c6938fc5-5985-4ce2-a79d-c122d7a6570d")
 	)
 	(wire
 		(pts
@@ -4441,6 +4647,16 @@
 	)
 	(wire
 		(pts
+			(xy 208.28 102.87) (xy 208.28 114.3)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "cb8e4b39-1c5b-4470-aa52-469dc5483066")
+	)
+	(wire
+		(pts
 			(xy 228.6 146.05) (xy 232.41 146.05)
 		)
 		(stroke
@@ -4451,6 +4667,26 @@
 	)
 	(wire
 		(pts
+			(xy 254 114.3) (xy 234.95 114.3)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "cd44313a-bf28-4b01-8131-2c3f167c73fa")
+	)
+	(wire
+		(pts
+			(xy 91.44 260.35) (xy 91.44 264.16)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ce5d7a5a-25ff-4f50-827c-55e1babddb90")
+	)
+	(wire
+		(pts
 			(xy 203.2 148.59) (xy 199.39 148.59)
 		)
 		(stroke
@@ -4458,6 +4694,16 @@
 			(type default)
 		)
 		(uuid "ce6045ae-1f7f-5ca7-bcbb-1999471e9d79")
+	)
+	(wire
+		(pts
+			(xy 254 102.87) (xy 261.62 102.87)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d07dce64-6d7e-44de-93f3-a30bddcc3fd2")
 	)
 	(wire
 		(pts
@@ -4481,16 +4727,6 @@
 	)
 	(wire
 		(pts
-			(xy 111.76 219.71) (xy 111.76 217.17)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "d49f225d-f597-52d3-bdf3-9d0265d062b6")
-	)
-	(wire
-		(pts
 			(xy 55.88 50.8) (xy 59.69 50.8)
 		)
 		(stroke
@@ -4511,6 +4747,16 @@
 	)
 	(wire
 		(pts
+			(xy 208.28 49.53) (xy 227.33 49.53)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "dac639d4-2e29-46e2-a99b-52c8182a9b91")
+	)
+	(wire
+		(pts
 			(xy 321.31 88.9) (xy 317.5 88.9)
 		)
 		(stroke
@@ -4518,6 +4764,36 @@
 			(type default)
 		)
 		(uuid "de78aaa8-e1ab-572f-bd0e-2c15238b8c4f")
+	)
+	(wire
+		(pts
+			(xy 55.88 260.35) (xy 60.96 260.35)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e0e2f69e-b1b7-42ff-9b74-09e9c70d70a3")
+	)
+	(wire
+		(pts
+			(xy 254 102.87) (xy 254 114.3)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e3d9a813-0538-4f88-93ee-16e1ad96b317")
+	)
+	(wire
+		(pts
+			(xy 35.56 262.89) (xy 38.1 262.89)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e4d8fe74-62a4-4c29-99d9-8f16ef841489")
 	)
 	(polyline
 		(pts
@@ -4582,23 +4858,23 @@
 	)
 	(wire
 		(pts
-			(xy 208.28 60.96) (xy 229.87 60.96)
+			(xy 208.28 76.2) (xy 219.71 76.2)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "ec581dd6-b872-5a38-a092-aaaffb914298")
+		(uuid "ec68d192-697c-4520-b6bd-3df3e62ddde3")
 	)
 	(wire
 		(pts
-			(xy 229.87 55.88) (xy 226.06 55.88)
+			(xy 208.28 60.96) (xy 208.28 49.53)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "ed858298-27cf-51f1-a325-d563c2591dde")
+		(uuid "ed159713-9f01-41c0-854f-6c2361475298")
 	)
 	(wire
 		(pts
@@ -4612,6 +4888,16 @@
 	)
 	(wire
 		(pts
+			(xy 69.85 271.78) (xy 69.85 273.05)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ef0baf2a-8310-4ad1-a2c9-e988840186b7")
+	)
+	(wire
+		(pts
 			(xy 123.19 50.8) (xy 123.19 48.26)
 		)
 		(stroke
@@ -4619,26 +4905,6 @@
 			(type default)
 		)
 		(uuid "efa2ff02-47e3-552e-b539-6ec2f4007e36")
-	)
-	(wire
-		(pts
-			(xy 250.19 100.33) (xy 254 100.33)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "f0807019-c632-56a9-ad93-26b5a87b7091")
-	)
-	(wire
-		(pts
-			(xy 208.28 102.87) (xy 229.87 102.87)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "f10afe21-140b-59d4-a954-0b2828599e9d")
 	)
 	(wire
 		(pts
@@ -4682,6 +4948,16 @@
 	)
 	(wire
 		(pts
+			(xy 254 49.53) (xy 234.95 49.53)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f487c0e7-1836-4145-9d33-daeab4bf4b99")
+	)
+	(wire
+		(pts
 			(xy 48.26 50.8) (xy 44.45 50.8)
 		)
 		(stroke
@@ -4692,13 +4968,13 @@
 	)
 	(wire
 		(pts
-			(xy 392.43 100.33) (xy 396.24 100.33)
+			(xy 21.59 271.78) (xy 21.59 273.05)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "f8fe1924-2ef6-4481-a869-a59715029095")
+		(uuid "f83ee0e7-f9a3-40e2-95aa-a7cec0de3a1d")
 	)
 	(wire
 		(pts
@@ -4751,7 +5027,7 @@
 		(uuid "0ef26896-0faf-5bc7-8260-53eaa0ea8f1e")
 	)
 	(label "INT_SQ"
-		(at 254 58.42 0)
+		(at 261.62 60.96 0)
 		(effects
 			(font
 				(size 1.04 1.04)
@@ -4759,16 +5035,6 @@
 			(justify left bottom)
 		)
 		(uuid "166e44ce-b1ad-5a01-b4b3-13770b8dce18")
-	)
-	(label "VMID"
-		(at 226.06 55.88 180)
-		(effects
-			(font
-				(size 1.04 1.04)
-			)
-			(justify right bottom)
-		)
-		(uuid "2d90dd6d-07be-5d2b-8bf6-5a02088f6021")
 	)
 	(label "X_VCC"
 		(at 77.47 53.34 270)
@@ -4870,6 +5136,16 @@
 		)
 		(uuid "94d9a7b0-f131-525b-beb9-50e645b8e753")
 	)
+	(label "ANA_3V0"
+		(at 34.29 220.98 180)
+		(effects
+			(font
+				(size 1.04 1.04)
+			)
+			(justify right bottom)
+		)
+		(uuid "95672e45-1d78-5217-8284-0faa47d0a379")
+	)
 	(label "OUT_SRC"
 		(at 311.15 144.78 180)
 		(effects
@@ -4879,16 +5155,6 @@
 			(justify right bottom)
 		)
 		(uuid "970334b2-6886-55d9-9496-b1c805922aab")
-	)
-	(label "VMID"
-		(at 64.77 245.11 90)
-		(effects
-			(font
-				(size 1.04 1.04)
-			)
-			(justify left bottom)
-		)
-		(uuid "9d07e5ac-5d4f-5bb1-ae6a-f587c290aa4e")
 	)
 	(label "X_VCC"
 		(at 123.19 48.26 90)
@@ -4960,16 +5226,6 @@
 		)
 		(uuid "bb2745bb-b0d1-50ce-88bd-cf2a31f8f9e1")
 	)
-	(label "VMID"
-		(at 115.57 247.65 90)
-		(effects
-			(font
-				(size 1.04 1.04)
-			)
-			(justify left bottom)
-		)
-		(uuid "c2aec8ef-8486-57fd-9b6a-f7bc0a4c8b18")
-	)
 	(label "X_VCC"
 		(at 82.55 80.01 0)
 		(effects
@@ -5010,6 +5266,16 @@
 		)
 		(uuid "c6489d22-807f-535b-bc64-762833975feb")
 	)
+	(label "XO_3V0"
+		(at 86.36 260.35 180)
+		(effects
+			(font
+				(size 1.04 1.04)
+			)
+			(justify right bottom)
+		)
+		(uuid "c7231bb5-6f73-5d22-b5f6-db7906aa872f")
+	)
 	(label "XO_SINE"
 		(at 115.57 77.47 0)
 		(effects
@@ -5019,16 +5285,6 @@
 			(justify left bottom)
 		)
 		(uuid "cd4df8e1-efeb-50f0-8adb-5ea318fbd92e")
-	)
-	(label "VMID"
-		(at 226.06 97.79 180)
-		(effects
-			(font
-				(size 1.04 1.04)
-			)
-			(justify right bottom)
-		)
-		(uuid "cf2f9b68-3440-51cf-9299-d70480924203")
 	)
 	(label "VCTRL"
 		(at 53.34 171.45 0)
@@ -5059,6 +5315,16 @@
 			(justify left bottom)
 		)
 		(uuid "d9908abc-6424-56be-b4c5-c137627defcb")
+	)
+	(label "ANA_3V0"
+		(at 143.51 260.35 180)
+		(effects
+			(font
+				(size 1.04 1.04)
+			)
+			(justify right bottom)
+		)
+		(uuid "da8d9fd6-151c-5e05-9bde-d8bf51ad3fac")
 	)
 	(label "SYN_VDD"
 		(at 232.41 185.42 270)
@@ -5120,6 +5386,16 @@
 		)
 		(uuid "eb85c961-dc84-5067-bb50-9f388ff49d73")
 	)
+	(label "XO_3V0"
+		(at 44.45 50.8 180)
+		(effects
+			(font
+				(size 1.04 1.04)
+			)
+			(justify right bottom)
+		)
+		(uuid "edff8c6d-1308-54bc-bcc9-db931ce86cf9")
+	)
 	(label "SEL_10M"
 		(at 350.52 67.31 0)
 		(effects
@@ -5142,7 +5418,7 @@
 	)
 	(hierarchical_label "EXT_MON"
 		(shape output)
-		(at 254 100.33 0)
+		(at 261.62 102.87 0)
 		(effects
 			(font
 				(size 1.04 1.04)
@@ -5194,6 +5470,17 @@
 			(justify left)
 		)
 		(uuid "204ca622-b661-511e-82f7-4c0d69831991")
+	)
+	(hierarchical_label "XO_EN"
+		(shape input)
+		(at 35.56 265.43 180)
+		(effects
+			(font
+				(size 1.04 1.04)
+			)
+			(justify right)
+		)
+		(uuid "21f85eb5-df2f-5662-84e9-a8a4339773f7")
 	)
 	(hierarchical_label "EXT_SEL"
 		(shape input)
@@ -5272,17 +5559,6 @@
 		)
 		(uuid "8c69cf0a-987a-59e6-a2c5-de5b2861afee")
 	)
-	(hierarchical_label "ANA_3V0"
-		(shape input)
-		(at 34.29 220.98 180)
-		(effects
-			(font
-				(size 1.04 1.04)
-			)
-			(justify right)
-		)
-		(uuid "95672e45-1d78-5217-8284-0faa47d0a379")
-	)
 	(hierarchical_label "REF_IN"
 		(shape input)
 		(at 170.18 102.87 180)
@@ -5305,17 +5581,6 @@
 		)
 		(uuid "dab192c2-d759-5edf-b6ea-e3f3f5941f1f")
 	)
-	(hierarchical_label "XO_3V0"
-		(shape input)
-		(at 44.45 50.8 180)
-		(effects
-			(font
-				(size 1.04 1.04)
-			)
-			(justify right)
-		)
-		(uuid "edff8c6d-1308-54bc-bcc9-db931ce86cf9")
-	)
 	(hierarchical_label "REF_OE"
 		(shape output)
 		(at 341.63 224.79 0)
@@ -5329,7 +5594,7 @@
 	)
 	(symbol
 		(lib_id "PicoCNT:74LVC2G04DW-7")
-		(at 381 96.52 0)
+		(at 231.14 80.01 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -5339,7 +5604,7 @@
 		(dnp no)
 		(uuid "004e35d8-dbef-4290-bd44-518d9b9a500c")
 		(property "Reference" "U22"
-			(at 381 87.63 0)
+			(at 231.14 71.12 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5349,7 +5614,7 @@
 			)
 		)
 		(property "Value" "74LVC2G04DW-7"
-			(at 381 105.41 0)
+			(at 231.14 88.9 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5359,7 +5624,7 @@
 			)
 		)
 		(property "Footprint" "PicoCNT:SOT-363_SC-70-6"
-			(at 381 96.52 0)
+			(at 231.14 80.01 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5370,7 +5635,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.diodes.com/datasheet/download/74LVC2G04.pdf"
-			(at 381 96.52 0)
+			(at 231.14 80.01 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5381,7 +5646,7 @@
 			)
 		)
 		(property "Description" "Dual inverter, Diodes Incorporated, SOT363"
-			(at 381 96.52 0)
+			(at 231.14 80.01 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5392,7 +5657,7 @@
 			)
 		)
 		(property "Evidence" "02:11–02:15"
-			(at 381 96.52 0)
+			(at 231.14 80.01 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5403,7 +5668,7 @@
 			)
 		)
 		(property "PCB marking" "Z23hD"
-			(at 381 96.52 0)
+			(at 231.14 80.01 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5413,8 +5678,8 @@
 				)
 			)
 		)
-		(property "Identification" "按顶标与脚距推定，信号走线待核"
-			(at 381 96.52 0)
+		(property "Identification" "按顶标与脚距推定；1A 接内参，2A 接外参，反馈接法待实测"
+			(at 231.14 80.01 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5446,6 +5711,182 @@
 			(project "PicoCNT_Rev1.0"
 				(path "/9fb9f14b-73f6-49f8-a5ef-606630fce0b8/37de6c3a-089a-5fb7-9553-cf7fbb53fb02"
 					(reference "U22")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "PicoCNT:TPS7A2030PDBVR")
+		(at 120.65 262.89 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "018113f8-668c-5ebe-8989-234aca5872f8")
+		(property "Reference" "U25"
+			(at 120.65 254 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.16 1.16)
+				)
+			)
+		)
+		(property "Value" "TPS7A2030PDBVR"
+			(at 120.65 271.78 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.13 1.13)
+				)
+			)
+		)
+		(property "Footprint" "PicoCNT:TPS7A2030PDBVR"
+			(at 120.65 262.89 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.ti.com/lit/ds/symlink/tps7a20.pdf"
+			(at 120.65 262.89 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "3.0 V fixed LDO, SOT-23-5, DBV"
+			(at 120.65 262.89 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Evidence" "01:42 · 02:12 · 02:33"
+			(at 120.65 262.89 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Identification" "指定替代 / 41ZL / 3.0 V"
+			(at 120.65 262.89 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "PCB marking" "41ZL"
+			(at 120.65 262.89 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Texas Instruments"
+			(at 120.65 262.89 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer Part" "TPS7A2030PDBVR"
+			(at 120.65 262.89 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C963429"
+			(at 120.65 262.89 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Package" "SOT-23-5"
+			(at 120.65 262.89 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Output voltage" "3.0 V"
+			(at 120.65 262.89 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "6a736526-c7d5-5cdb-840f-9c9c4b32804a")
+		)
+		(pin "2"
+			(uuid "b55b8a52-2838-5f98-b46a-6a8f714bdbaa")
+		)
+		(pin "3"
+			(uuid "5f12cbed-1d34-5931-b23e-f2835e14dcc1")
+		)
+		(pin "4"
+			(uuid "1866aceb-d4f4-5cb1-bc31-aafa6680e2d8")
+		)
+		(pin "5"
+			(uuid "71c45e93-f9d7-5ae6-850b-31f95ea42d05")
+		)
+		(instances
+			(project "PicoCNT_Rev1.0"
+				(path "/9fb9f14b-73f6-49f8-a5ef-606630fce0b8/37de6c3a-089a-5fb7-9553-cf7fbb53fb02"
+					(reference "U25")
 					(unit 1)
 				)
 			)
@@ -5955,6 +6396,80 @@
 		)
 	)
 	(symbol
+		(lib_id "power:GND")
+		(at 35.56 262.89 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "1428710f-0f89-5d02-b1fe-a94bdb509c87")
+		(property "Reference" "#PWR1202"
+			(at 35.56 262.89 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 30.93 262.89 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 35.56 262.89 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 35.56 262.89 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 35.56 262.89 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "848ce394-7afe-5866-aa5d-efbb969df173")
+		)
+		(instances
+			(project "PicoCNT_Rev1.0"
+				(path "/9fb9f14b-73f6-49f8-a5ef-606630fce0b8/37de6c3a-089a-5fb7-9553-cf7fbb53fb02"
+					(reference "#PWR1202")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "PicoCNT:TP_1mm")
 		(at 125.73 86.36 0)
 		(unit 1)
@@ -6159,80 +6674,6 @@
 			(project "PicoCNT_Rev1.0"
 				(path "/9fb9f14b-73f6-49f8-a5ef-606630fce0b8/37de6c3a-089a-5fb7-9553-cf7fbb53fb02"
 					(reference "L4")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GND")
-		(at 240.03 114.3 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "1a973a43-da49-572a-8887-d61aab7f2cc0")
-		(property "Reference" "#PWR0826"
-			(at 240.03 114.3 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 240.03 117.95 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1 1)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 240.03 114.3 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 240.03 114.3 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 240.03 114.3 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "81af939b-784b-51d3-a3b5-998af9d1c48f")
-		)
-		(instances
-			(project "PicoCNT_Rev1.0"
-				(path "/9fb9f14b-73f6-49f8-a5ef-606630fce0b8/37de6c3a-089a-5fb7-9553-cf7fbb53fb02"
-					(reference "#PWR0826")
 					(unit 1)
 				)
 			)
@@ -6797,109 +7238,6 @@
 		)
 	)
 	(symbol
-		(lib_id "PicoCNT:R_0402")
-		(at 208.28 69.85 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "2afa5ec7-b872-5bba-a0ff-2663cf381114")
-		(property "Reference" "R502"
-			(at 210.82 68.58 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.12 1.12)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "20k"
-			(at 210.82 71.12 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.09 1.09)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "PicoCNT:R_0402_1005Metric"
-			(at 208.28 69.85 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.1 1.1)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 208.28 69.85 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.1 1.1)
-				)
-			)
-		)
-		(property "Description" "R 0402 imperial, specify value and ratings"
-			(at 208.28 69.85 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.1 1.1)
-				)
-			)
-		)
-		(property "Evidence" "CL1 / PicoCNT 新增"
-			(at 208.28 69.85 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.1 1.1)
-				)
-			)
-		)
-		(property "Identification" "CL1 拟用，未实测"
-			(at 208.28 69.85 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.1 1.1)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "48631036-dbd5-5d6b-a7d4-39fdcb6dd516")
-		)
-		(pin "2"
-			(uuid "b3feef48-edbd-5310-9f0f-ce963e2e85a1")
-		)
-		(instances
-			(project "PicoCNT_Rev1.0"
-				(path "/9fb9f14b-73f6-49f8-a5ef-606630fce0b8/37de6c3a-089a-5fb7-9553-cf7fbb53fb02"
-					(reference "R502")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "power:GND")
 		(at 123.19 60.96 0)
 		(unit 1)
@@ -7048,80 +7386,6 @@
 		)
 	)
 	(symbol
-		(lib_id "power:VCC")
-		(at 240.03 44.45 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "311a0fc9-9422-508a-974f-04f09b02a9b2")
-		(property "Reference" "#PWR0802"
-			(at 240.03 44.45 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "CLK_3V0"
-			(at 240.03 40.7 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1 1)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 240.03 44.45 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 240.03 44.45 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 240.03 44.45 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "714bd08f-9bc1-5dbd-b798-6662462254ce")
-		)
-		(instances
-			(project "PicoCNT_Rev1.0"
-				(path "/9fb9f14b-73f6-49f8-a5ef-606630fce0b8/37de6c3a-089a-5fb7-9553-cf7fbb53fb02"
-					(reference "#PWR0802")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "PicoCNT:SN74LVC1G3157DBVR")
 		(at 326.39 224.79 0)
 		(unit 1)
@@ -7246,80 +7510,6 @@
 		)
 	)
 	(symbol
-		(lib_id "power:VCC")
-		(at 208.28 46.99 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "33523872-f17e-5e3a-88eb-113988678602")
-		(property "Reference" "#PWR0803"
-			(at 208.28 46.99 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "CLK_3V0"
-			(at 208.28 43.24 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1 1)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 208.28 46.99 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 208.28 46.99 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 208.28 46.99 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "02657ff9-d32d-53f0-8dd3-3ad449c1d62a")
-		)
-		(instances
-			(project "PicoCNT_Rev1.0"
-				(path "/9fb9f14b-73f6-49f8-a5ef-606630fce0b8/37de6c3a-089a-5fb7-9553-cf7fbb53fb02"
-					(reference "#PWR0803")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "PicoCNT:R_0402")
 		(at 168.91 227.33 0)
 		(unit 1)
@@ -7434,8 +7624,8 @@
 		)
 	)
 	(symbol
-		(lib_id "PicoCNT:R_0402")
-		(at 208.28 93.98 0)
+		(lib_id "power:GND")
+		(at 135.89 273.05 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -7443,112 +7633,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "394a7a26-67c4-5fef-acc5-ccce5d24992a")
-		(property "Reference" "R503"
-			(at 210.82 92.71 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.12 1.12)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "2k00"
-			(at 210.82 95.25 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.09 1.09)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "PicoCNT:R_0402_1005Metric"
-			(at 208.28 93.98 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.1 1.1)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 208.28 93.98 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.1 1.1)
-				)
-			)
-		)
-		(property "Description" "R 0402 imperial, specify value and ratings"
-			(at 208.28 93.98 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.1 1.1)
-				)
-			)
-		)
-		(property "Evidence" "CL1 / PicoCNT 新增"
-			(at 208.28 93.98 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.1 1.1)
-				)
-			)
-		)
-		(property "Identification" "CL1 拟用，未实测"
-			(at 208.28 93.98 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.1 1.1)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "d6c2f9ed-5fc9-5709-9f1d-2af3ff8b5269")
-		)
-		(pin "2"
-			(uuid "d4f730f3-321f-585c-a39e-701a1d4795a8")
-		)
-		(instances
-			(project "PicoCNT_Rev1.0"
-				(path "/9fb9f14b-73f6-49f8-a5ef-606630fce0b8/37de6c3a-089a-5fb7-9553-cf7fbb53fb02"
-					(reference "R503")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:VCC")
-		(at 208.28 88.9 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "3cba2597-ddf6-5a91-8dcf-58b002030241")
-		(property "Reference" "#PWR0804"
-			(at 208.28 88.9 0)
+		(uuid "3c7f0f4d-f203-5521-bd93-fb77a8baaab1")
+		(property "Reference" "#PWR1203"
+			(at 135.89 273.05 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7558,8 +7645,8 @@
 				)
 			)
 		)
-		(property "Value" "CLK_3V0"
-			(at 208.28 85.15 0)
+		(property "Value" "GND"
+			(at 135.89 276.7 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7569,7 +7656,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 208.28 88.9 0)
+			(at 135.89 273.05 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7579,7 +7666,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 208.28 88.9 0)
+			(at 135.89 273.05 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7589,7 +7676,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 208.28 88.9 0)
+			(at 135.89 273.05 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7599,12 +7686,126 @@
 			)
 		)
 		(pin "1"
-			(uuid "3233b0be-e07c-59e2-a564-94332cd52b15")
+			(uuid "5df725f0-d867-567b-8a7b-a3b0d2b2149b")
 		)
 		(instances
 			(project "PicoCNT_Rev1.0"
 				(path "/9fb9f14b-73f6-49f8-a5ef-606630fce0b8/37de6c3a-089a-5fb7-9553-cf7fbb53fb02"
-					(reference "#PWR0804")
+					(reference "#PWR1203")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "PicoCNT:C_0603")
+		(at 135.89 267.97 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "3c88a93a-05d8-52c2-b961-2df4751411a8")
+		(property "Reference" "C37"
+			(at 138.43 266.7 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.12 1.12)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "2u2"
+			(at 138.43 269.24 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.09 1.09)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "PicoCNT:C_0603_1608Metric"
+			(at 135.89 267.97 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.1 1.1)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 135.89 267.97 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.1 1.1)
+				)
+			)
+		)
+		(property "Description" "C 0603 imperial, specify value and ratings"
+			(at 135.89 267.97 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.1 1.1)
+				)
+			)
+		)
+		(property "Evidence" "01:42 · 02:12 · 02:33"
+			(at 135.89 267.97 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.1 1.1)
+				)
+			)
+		)
+		(property "PCB marking" "C37"
+			(at 135.89 267.97 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.1 1.1)
+				)
+			)
+		)
+		(property "Identification" "CL1 拟用，未实测 | 原记录：数值待测"
+			(at 135.89 267.97 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.1 1.1)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "785486e1-d5cb-5d89-b786-6496f5faab69")
+		)
+		(pin "2"
+			(uuid "c535c298-3cfb-53e7-a8af-5e3136f97cd8")
+		)
+		(instances
+			(project "PicoCNT_Rev1.0"
+				(path "/9fb9f14b-73f6-49f8-a5ef-606630fce0b8/37de6c3a-089a-5fb7-9553-cf7fbb53fb02"
+					(reference "C37")
 					(unit 1)
 				)
 			)
@@ -7929,82 +8130,8 @@
 		)
 	)
 	(symbol
-		(lib_id "power:GND")
-		(at 96.52 250.19 90)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "47eb4427-0590-530c-9024-80eed4bf845a")
-		(property "Reference" "#PWR0833"
-			(at 96.52 250.19 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 101.15 250.19 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1 1)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 96.52 250.19 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 96.52 250.19 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 96.52 250.19 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "8bd755da-7bc2-5c3b-a6ea-daae93becb0a")
-		)
-		(instances
-			(project "PicoCNT_Rev1.0"
-				(path "/9fb9f14b-73f6-49f8-a5ef-606630fce0b8/37de6c3a-089a-5fb7-9553-cf7fbb53fb02"
-					(reference "#PWR0833")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "PicoCNT:R_0402")
-		(at 43.18 250.19 90)
+		(at 78.74 267.97 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -8012,29 +8139,31 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "48aa8489-26d2-5deb-b390-f2c39ab8a501")
-		(property "Reference" "R511"
-			(at 43.18 245.11 90)
+		(uuid "40f1fcf1-c177-5f91-a360-2377c39fa84e")
+		(property "Reference" "R13"
+			(at 81.28 266.7 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1.17 1.17)
+					(size 1.12 1.12)
 				)
+				(justify left)
 			)
 		)
-		(property "Value" "1k"
-			(at 43.18 247.65 90)
+		(property "Value" "10k"
+			(at 81.28 269.24 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1.13 1.13)
+					(size 1.09 1.09)
 				)
+				(justify left)
 			)
 		)
 		(property "Footprint" "PicoCNT:R_0402_1005Metric"
-			(at 43.18 250.19 0)
+			(at 78.74 267.97 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8045,7 +8174,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 43.18 250.19 0)
+			(at 78.74 267.97 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8056,7 +8185,7 @@
 			)
 		)
 		(property "Description" "R 0402 imperial, specify value and ratings"
-			(at 43.18 250.19 0)
+			(at 78.74 267.97 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8066,8 +8195,8 @@
 				)
 			)
 		)
-		(property "Evidence" "CL1 / PicoCNT 新增"
-			(at 43.18 250.19 0)
+		(property "Evidence" "01:42 · 02:12 · 02:33"
+			(at 78.74 267.97 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8077,8 +8206,19 @@
 				)
 			)
 		)
-		(property "Identification" "CL1 拟用，未实测"
-			(at 43.18 250.19 0)
+		(property "PCB marking" "R13"
+			(at 78.74 267.97 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.1 1.1)
+				)
+			)
+		)
+		(property "Identification" "CL1 拟用，未实测 | 原记录：数值待测"
+			(at 78.74 267.97 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8089,15 +8229,232 @@
 			)
 		)
 		(pin "1"
-			(uuid "a8a251fa-8136-5fd5-89df-c882bb7e709e")
+			(uuid "bb05d054-b2de-594f-802d-f21d0d227ae7")
 		)
 		(pin "2"
-			(uuid "e77549d0-7783-536a-80b7-da2c02bd0eea")
+			(uuid "03b0e23a-6630-5bbd-a812-da96916df206")
 		)
 		(instances
 			(project "PicoCNT_Rev1.0"
 				(path "/9fb9f14b-73f6-49f8-a5ef-606630fce0b8/37de6c3a-089a-5fb7-9553-cf7fbb53fb02"
-					(reference "R511")
+					(reference "R13")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "PicoCNT:C_0603")
+		(at 91.44 267.97 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "44788e49-10c2-5f5c-a264-ca0fa8e1f6c2")
+		(property "Reference" "C40"
+			(at 93.98 266.7 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.12 1.12)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "2u2"
+			(at 93.98 269.24 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.09 1.09)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "PicoCNT:C_0603_1608Metric"
+			(at 91.44 267.97 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.1 1.1)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 91.44 267.97 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.1 1.1)
+				)
+			)
+		)
+		(property "Description" "C 0603 imperial, specify value and ratings"
+			(at 91.44 267.97 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.1 1.1)
+				)
+			)
+		)
+		(property "Evidence" "01:42 · 02:12 · 02:33"
+			(at 91.44 267.97 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.1 1.1)
+				)
+			)
+		)
+		(property "PCB marking" "C40"
+			(at 91.44 267.97 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.1 1.1)
+				)
+			)
+		)
+		(property "Identification" "CL1 拟用，未实测 | 原记录：数值待测"
+			(at 91.44 267.97 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.1 1.1)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "79791ccf-3730-57ff-b2a9-094a0f2297a0")
+		)
+		(pin "2"
+			(uuid "03bcf796-37b0-53f7-a78f-df3a35dbac9d")
+		)
+		(instances
+			(project "PicoCNT_Rev1.0"
+				(path "/9fb9f14b-73f6-49f8-a5ef-606630fce0b8/37de6c3a-089a-5fb7-9553-cf7fbb53fb02"
+					(reference "C40")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "PicoCNT:R_0402")
+		(at 36.83 86.36 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "4616a48e-9ca0-4714-af66-270652e4b4ad")
+		(property "Reference" "R514"
+			(at 39.37 85.09 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.12 1.12)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "100k"
+			(at 39.37 87.63 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.09 1.09)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "PicoCNT:R_0402_1005Metric"
+			(at 36.83 86.36 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.1 1.1)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 36.83 86.36 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.1 1.1)
+				)
+			)
+		)
+		(property "Description" "R 0402 imperial, specify value and ratings"
+			(at 36.83 86.36 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.1 1.1)
+				)
+			)
+		)
+		(property "Evidence" "CL1 / PicoCNT 新增"
+			(at 36.83 86.36 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.1 1.1)
+				)
+			)
+		)
+		(property "Identification" "保留 VCTRL 下拉，原暂编号 R37，未实测"
+			(at 36.83 86.36 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.1 1.1)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "aea837a8-daea-4a82-a864-f8944d754005")
+		)
+		(pin "2"
+			(uuid "8524aac0-25d6-4958-a5de-4a08d6c7a090")
+		)
+		(instances
+			(project "PicoCNT_Rev1.0"
+				(path "/9fb9f14b-73f6-49f8-a5ef-606630fce0b8/37de6c3a-089a-5fb7-9553-cf7fbb53fb02"
+					(reference "R514")
 					(unit 1)
 				)
 			)
@@ -8330,116 +8687,6 @@
 		)
 	)
 	(symbol
-		(lib_id "PicoCNT:TLV3601DBVR")
-		(at 240.03 58.42 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "4becd5e8-ff5c-50f9-aef6-5a5ab2cbe266")
-		(property "Reference" "U501"
-			(at 254 50.8 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.17 1.17)
-				)
-			)
-		)
-		(property "Value" "TLV3601DBVR"
-			(at 254 66.04 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.13 1.13)
-				)
-			)
-		)
-		(property "Footprint" "PicoCNT:TLV3601DBVR"
-			(at 240.03 58.42 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.1 1.1)
-				)
-			)
-		)
-		(property "Datasheet" "https://www.ti.com/lit/ds/symlink/tlv3601.pdf"
-			(at 240.03 58.42 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.1 1.1)
-				)
-			)
-		)
-		(property "Description" "High-speed push-pull comparator, SOT-23-5, DBV"
-			(at 240.03 58.42 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.1 1.1)
-				)
-			)
-		)
-		(property "Evidence" "CL1 / PicoCNT 新增"
-			(at 240.03 58.42 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.1 1.1)
-				)
-			)
-		)
-		(property "Identification" "CL1 拟用，未实测"
-			(at 240.03 58.42 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.1 1.1)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "f3c5bf4c-7af2-53f4-84e1-94a58ce35ae5")
-		)
-		(pin "2"
-			(uuid "dd4ef1d8-2466-5555-ac70-65aedf881223")
-		)
-		(pin "3"
-			(uuid "b0a34658-2f78-516f-9a2f-5db8c51f1085")
-		)
-		(pin "4"
-			(uuid "fa8e6a35-3c2f-5ccb-a61f-28511abfd298")
-		)
-		(pin "5"
-			(uuid "42a6968e-6703-5e67-8fd2-aa413cd9a5b0")
-		)
-		(instances
-			(project "PicoCNT_Rev1.0"
-				(path "/9fb9f14b-73f6-49f8-a5ef-606630fce0b8/37de6c3a-089a-5fb7-9553-cf7fbb53fb02"
-					(reference "U501")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "PicoCNT:C_0603")
 		(at 261.62 227.33 0)
 		(unit 1)
@@ -8544,7 +8791,7 @@
 	)
 	(symbol
 		(lib_id "power:VCC")
-		(at 35.56 250.19 90)
+		(at 21.59 259.08 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -8552,9 +8799,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "4d11bbd3-c980-5702-adb2-c6e1504d613a")
-		(property "Reference" "#PWR0805"
-			(at 35.56 250.19 0)
+		(uuid "4dab57eb-85b8-5281-8733-a11f1736248a")
+		(property "Reference" "#PWR1213"
+			(at 21.59 259.08 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8564,8 +8811,8 @@
 				)
 			)
 		)
-		(property "Value" "CLK_3V0"
-			(at 28.87 250.19 90)
+		(property "Value" "VBAT_SW"
+			(at 21.59 255.33 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8575,7 +8822,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 35.56 250.19 0)
+			(at 21.59 259.08 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8585,7 +8832,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 35.56 250.19 0)
+			(at 21.59 259.08 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8595,7 +8842,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 35.56 250.19 0)
+			(at 21.59 259.08 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8605,12 +8852,12 @@
 			)
 		)
 		(pin "1"
-			(uuid "11351ce4-9b72-52f6-8af6-153be102a9d3")
+			(uuid "9ed6d54f-ca76-5c10-82f9-658aabf4c6d0")
 		)
 		(instances
 			(project "PicoCNT_Rev1.0"
 				(path "/9fb9f14b-73f6-49f8-a5ef-606630fce0b8/37de6c3a-089a-5fb7-9553-cf7fbb53fb02"
-					(reference "#PWR0805")
+					(reference "#PWR1213")
 					(unit 1)
 				)
 			)
@@ -8618,7 +8865,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 365.76 100.33 0)
+		(at 215.9 88.9 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -8628,7 +8875,7 @@
 		(dnp no)
 		(uuid "4e16af92-e078-41c1-8b6b-9ae0409c6120")
 		(property "Reference" "#PWR0898"
-			(at 365.76 100.33 0)
+			(at 215.9 88.9 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8639,7 +8886,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 365.76 103.98 0)
+			(at 215.9 92.55 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8649,7 +8896,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 365.76 100.33 0)
+			(at 215.9 88.9 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8659,7 +8906,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 365.76 100.33 0)
+			(at 215.9 88.9 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8669,7 +8916,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 365.76 100.33 0)
+			(at 215.9 88.9 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8759,107 +9006,6 @@
 			(project "PicoCNT_Rev1.0"
 				(path "/9fb9f14b-73f6-49f8-a5ef-606630fce0b8/37de6c3a-089a-5fb7-9553-cf7fbb53fb02"
 					(reference "#PWR0814")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "PicoCNT:R_0402")
-		(at 88.9 250.19 90)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "4f060521-96da-582d-9c7b-174247cd24ef")
-		(property "Reference" "R512"
-			(at 88.9 245.11 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.17 1.17)
-				)
-			)
-		)
-		(property "Value" "1k"
-			(at 88.9 247.65 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.13 1.13)
-				)
-			)
-		)
-		(property "Footprint" "PicoCNT:R_0402_1005Metric"
-			(at 88.9 250.19 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.1 1.1)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 88.9 250.19 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.1 1.1)
-				)
-			)
-		)
-		(property "Description" "R 0402 imperial, specify value and ratings"
-			(at 88.9 250.19 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.1 1.1)
-				)
-			)
-		)
-		(property "Evidence" "CL1 / PicoCNT 新增"
-			(at 88.9 250.19 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.1 1.1)
-				)
-			)
-		)
-		(property "Identification" "CL1 拟用，未实测"
-			(at 88.9 250.19 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.1 1.1)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "3b388a5b-62cc-52e1-8dfc-4ffd4a7279e1")
-		)
-		(pin "2"
-			(uuid "0dd828b9-4379-517d-a547-f313357784db")
-		)
-		(instances
-			(project "PicoCNT_Rev1.0"
-				(path "/9fb9f14b-73f6-49f8-a5ef-606630fce0b8/37de6c3a-089a-5fb7-9553-cf7fbb53fb02"
-					(reference "R512")
 					(unit 1)
 				)
 			)
@@ -9008,6 +9154,80 @@
 			(project "PicoCNT_Rev1.0"
 				(path "/9fb9f14b-73f6-49f8-a5ef-606630fce0b8/37de6c3a-089a-5fb7-9553-cf7fbb53fb02"
 					(reference "#PWR0835")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 109.22 262.89 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "513db9e1-dc69-50be-bd5a-50fd1cee3c99")
+		(property "Reference" "#PWR1201"
+			(at 109.22 262.89 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 104.59 262.89 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 109.22 262.89 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 109.22 262.89 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 109.22 262.89 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "7b218e05-68bb-5c9f-bde6-fe11d6a213ec")
+		)
+		(instances
+			(project "PicoCNT_Rev1.0"
+				(path "/9fb9f14b-73f6-49f8-a5ef-606630fce0b8/37de6c3a-089a-5fb7-9553-cf7fbb53fb02"
+					(reference "#PWR1201")
 					(unit 1)
 				)
 			)
@@ -9386,7 +9606,7 @@
 	)
 	(symbol
 		(lib_id "PicoCNT:R_0402")
-		(at 36.83 86.36 0)
+		(at 231.14 114.3 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -9396,29 +9616,27 @@
 		(dnp no)
 		(uuid "5a19ef57-e916-5856-b9d8-478f44929dec")
 		(property "Reference" "R37"
-			(at 39.37 85.09 0)
+			(at 231.14 109.22 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1.12 1.12)
+					(size 1.17 1.17)
 				)
-				(justify left)
 			)
 		)
 		(property "Value" "100k"
-			(at 39.37 87.63 0)
+			(at 231.14 111.76 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1.09 1.09)
+					(size 1.13 1.13)
 				)
-				(justify left)
 			)
 		)
 		(property "Footprint" "PicoCNT:R_0402_1005Metric"
-			(at 36.83 86.36 0)
+			(at 231.14 114.3 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9429,7 +9647,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 36.83 86.36 0)
+			(at 231.14 114.3 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9440,7 +9658,7 @@
 			)
 		)
 		(property "Description" "R 0402 imperial, specify value and ratings"
-			(at 36.83 86.36 0)
+			(at 231.14 114.3 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9450,8 +9668,8 @@
 				)
 			)
 		)
-		(property "Evidence" "02:11–02:15"
-			(at 36.83 86.36 0)
+		(property "Evidence" "02:11–02:15 / U22 两侧电阻位置推定"
+			(at 231.14 114.3 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9462,7 +9680,7 @@
 			)
 		)
 		(property "PCB marking" "R37"
-			(at 36.83 86.36 0)
+			(at 231.14 114.3 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9472,8 +9690,8 @@
 				)
 			)
 		)
-		(property "Identification" "CL1 拟用，未实测 | 原记录：数值待测"
-			(at 36.83 86.36 0)
+		(property "Identification" "U22 反馈，走线待核，100 kΩ 为试装值"
+			(at 231.14 114.3 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9596,7 +9814,7 @@
 				)
 			)
 		)
-		(property "Value" "2k2"
+		(property "Value" "330R"
 			(at 177.8 100.33 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9650,7 +9868,7 @@
 				)
 			)
 		)
-		(property "Identification" "CL1 拟用，未实测"
+		(property "Identification" "外参串联隔离，330 Ω 为试装值"
 			(at 177.8 102.87 0)
 			(hide yes)
 			(show_name no)
@@ -9867,109 +10085,6 @@
 			(project "PicoCNT_Rev1.0"
 				(path "/9fb9f14b-73f6-49f8-a5ef-606630fce0b8/37de6c3a-089a-5fb7-9553-cf7fbb53fb02"
 					(reference "#PWR0836")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "PicoCNT:C_0402")
-		(at 111.76 223.52 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "63bbb024-e600-532d-9977-75693b3c85c5")
-		(property "Reference" "C506"
-			(at 114.3 222.25 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.12 1.12)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "100n"
-			(at 114.3 224.79 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.09 1.09)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "PicoCNT:C_0402_1005Metric"
-			(at 111.76 223.52 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.1 1.1)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 111.76 223.52 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.1 1.1)
-				)
-			)
-		)
-		(property "Description" "C 0402 imperial, specify value and ratings"
-			(at 111.76 223.52 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.1 1.1)
-				)
-			)
-		)
-		(property "Evidence" "CL1 / PicoCNT 新增"
-			(at 111.76 223.52 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.1 1.1)
-				)
-			)
-		)
-		(property "Identification" "CL1 拟用，未实测"
-			(at 111.76 223.52 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.1 1.1)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "44be4a18-ccaa-55fb-9bbf-a402e896656f")
-		)
-		(pin "2"
-			(uuid "ce6a6431-2962-5f09-a247-dcab207d2db0")
-		)
-		(instances
-			(project "PicoCNT_Rev1.0"
-				(path "/9fb9f14b-73f6-49f8-a5ef-606630fce0b8/37de6c3a-089a-5fb7-9553-cf7fbb53fb02"
-					(reference "C506")
 					(unit 1)
 				)
 			)
@@ -10205,80 +10320,6 @@
 		)
 	)
 	(symbol
-		(lib_id "power:GND")
-		(at 240.03 72.39 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "6c4f9863-8152-539d-a920-8d7178abbd04")
-		(property "Reference" "#PWR0838"
-			(at 240.03 72.39 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 240.03 76.04 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1 1)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 240.03 72.39 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 240.03 72.39 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 240.03 72.39 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "07f9cd82-f9d4-5073-8e66-6c568d3d6e2a")
-		)
-		(instances
-			(project "PicoCNT_Rev1.0"
-				(path "/9fb9f14b-73f6-49f8-a5ef-606630fce0b8/37de6c3a-089a-5fb7-9553-cf7fbb53fb02"
-					(reference "#PWR0838")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "PicoCNT:C_0402")
 		(at 214.63 227.33 0)
 		(unit 1)
@@ -10393,8 +10434,8 @@
 		)
 	)
 	(symbol
-		(lib_id "PicoCNT:R_0402")
-		(at 208.28 111.76 0)
+		(lib_id "power:VCC")
+		(at 109.22 265.43 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -10402,94 +10443,65 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "6e8ff4d8-8749-5bc3-8df8-706278b41df0")
-		(property "Reference" "R504"
-			(at 210.82 110.49 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.12 1.12)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "1k96"
-			(at 210.82 113.03 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.09 1.09)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "PicoCNT:R_0402_1005Metric"
-			(at 208.28 111.76 0)
+		(uuid "733062df-5e6d-52b1-861f-31dbaac9ad06")
+		(property "Reference" "#PWR1211"
+			(at 109.22 265.43 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1.1 1.1)
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "VBAT_SW"
+			(at 102.53 265.43 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 109.22 265.43 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
 				)
 			)
 		)
 		(property "Datasheet" ""
-			(at 208.28 111.76 0)
-			(hide yes)
+			(at 109.22 265.43 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1.1 1.1)
+					(size 1.27 1.27)
 				)
 			)
 		)
-		(property "Description" "R 0402 imperial, specify value and ratings"
-			(at 208.28 111.76 0)
-			(hide yes)
+		(property "Description" ""
+			(at 109.22 265.43 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1.1 1.1)
-				)
-			)
-		)
-		(property "Evidence" "CL1 / PicoCNT 新增"
-			(at 208.28 111.76 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.1 1.1)
-				)
-			)
-		)
-		(property "Identification" "CL1 拟用，未实测"
-			(at 208.28 111.76 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.1 1.1)
+					(size 1.27 1.27)
 				)
 			)
 		)
 		(pin "1"
-			(uuid "997ebacd-8416-52a2-a8fe-9d506ce08012")
-		)
-		(pin "2"
-			(uuid "3588eef7-35fe-5491-8941-bcfade313b21")
+			(uuid "68e96424-95f4-5157-b9b9-2c3d604c9692")
 		)
 		(instances
 			(project "PicoCNT_Rev1.0"
 				(path "/9fb9f14b-73f6-49f8-a5ef-606630fce0b8/37de6c3a-089a-5fb7-9553-cf7fbb53fb02"
-					(reference "R504")
+					(reference "#PWR1211")
 					(unit 1)
 				)
 			)
@@ -10678,6 +10690,118 @@
 			(project "PicoCNT_Rev1.0"
 				(path "/9fb9f14b-73f6-49f8-a5ef-606630fce0b8/37de6c3a-089a-5fb7-9553-cf7fbb53fb02"
 					(reference "R62")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "PicoCNT:R_0402")
+		(at 231.14 49.53 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "790a6418-838d-40bb-87d2-f139895d09a5")
+		(property "Reference" "R78"
+			(at 231.14 44.45 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.17 1.17)
+				)
+			)
+		)
+		(property "Value" "100k"
+			(at 231.14 46.99 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.13 1.13)
+				)
+			)
+		)
+		(property "Footprint" "PicoCNT:R_0402_1005Metric"
+			(at 231.14 49.53 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.1 1.1)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 231.14 49.53 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.1 1.1)
+				)
+			)
+		)
+		(property "Description" "R 0402 imperial, specify value and ratings"
+			(at 231.14 49.53 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.1 1.1)
+				)
+			)
+		)
+		(property "Evidence" "02:11–02:15 / U22 两侧电阻位置推定"
+			(at 231.14 49.53 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.1 1.1)
+				)
+			)
+		)
+		(property "PCB marking" "R78"
+			(at 231.14 49.53 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.1 1.1)
+				)
+			)
+		)
+		(property "Identification" "U22 反馈，走线待核，100 kΩ 为试装值"
+			(at 231.14 49.53 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.1 1.1)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "60a2a59b-2e44-42ba-9179-4641740abb17")
+		)
+		(pin "2"
+			(uuid "52d5f1ce-b992-47fb-a4b0-ca960ebe80ab")
+		)
+		(instances
+			(project "PicoCNT_Rev1.0"
+				(path "/9fb9f14b-73f6-49f8-a5ef-606630fce0b8/37de6c3a-089a-5fb7-9553-cf7fbb53fb02"
+					(reference "R78")
 					(unit 1)
 				)
 			)
@@ -10957,109 +11081,6 @@
 			(project "PicoCNT_Rev1.0"
 				(path "/9fb9f14b-73f6-49f8-a5ef-606630fce0b8/37de6c3a-089a-5fb7-9553-cf7fbb53fb02"
 					(reference "#PWR0839")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "PicoCNT:C_0402")
-		(at 115.57 254 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "808308d7-1098-5e7d-bf29-bdb5470a9d9f")
-		(property "Reference" "C508"
-			(at 118.11 252.73 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.12 1.12)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "100n"
-			(at 118.11 255.27 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.09 1.09)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "PicoCNT:C_0402_1005Metric"
-			(at 115.57 254 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.1 1.1)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 115.57 254 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.1 1.1)
-				)
-			)
-		)
-		(property "Description" "C 0402 imperial, specify value and ratings"
-			(at 115.57 254 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.1 1.1)
-				)
-			)
-		)
-		(property "Evidence" "CL1 / PicoCNT 新增"
-			(at 115.57 254 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.1 1.1)
-				)
-			)
-		)
-		(property "Identification" "CL1 拟用，未实测"
-			(at 115.57 254 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.1 1.1)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "58368d33-2caf-5e8e-9fde-52e8e6c16f25")
-		)
-		(pin "2"
-			(uuid "f8dbc949-e041-5efd-9e46-560bb9fc0897")
-		)
-		(instances
-			(project "PicoCNT_Rev1.0"
-				(path "/9fb9f14b-73f6-49f8-a5ef-606630fce0b8/37de6c3a-089a-5fb7-9553-cf7fbb53fb02"
-					(reference "C508")
 					(unit 1)
 				)
 			)
@@ -11466,80 +11487,6 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 115.57 260.35 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "8b41f7e6-c074-52e2-b237-a417b0674571")
-		(property "Reference" "#PWR0840"
-			(at 115.57 260.35 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 115.57 264 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1 1)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 115.57 260.35 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 115.57 260.35 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 115.57 260.35 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "b6baea44-afc0-5c54-8f59-2c94d69b5050")
-		)
-		(instances
-			(project "PicoCNT_Rev1.0"
-				(path "/9fb9f14b-73f6-49f8-a5ef-606630fce0b8/37de6c3a-089a-5fb7-9553-cf7fbb53fb02"
-					(reference "#PWR0840")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GND")
 		(at 285.75 267.97 0)
 		(unit 1)
 		(body_style 1)
@@ -11716,80 +11663,6 @@
 		)
 	)
 	(symbol
-		(lib_id "power:VCC")
-		(at 111.76 217.17 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "933f6d6e-10c7-513d-a703-177aac8ebe0e")
-		(property "Reference" "#PWR0807"
-			(at 111.76 217.17 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "CLK_3V0"
-			(at 111.76 213.42 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1 1)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 111.76 217.17 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 111.76 217.17 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 111.76 217.17 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "3a87507f-b147-5eda-9dc6-2770fdde3537")
-		)
-		(instances
-			(project "PicoCNT_Rev1.0"
-				(path "/9fb9f14b-73f6-49f8-a5ef-606630fce0b8/37de6c3a-089a-5fb7-9553-cf7fbb53fb02"
-					(reference "#PWR0807")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "PicoCNT:DSA321SDN")
 		(at 66.04 82.55 0)
 		(unit 1)
@@ -11902,6 +11775,182 @@
 			(project "PicoCNT_Rev1.0"
 				(path "/9fb9f14b-73f6-49f8-a5ef-606630fce0b8/37de6c3a-089a-5fb7-9553-cf7fbb53fb02"
 					(reference "X2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "PicoCNT:TPS7A2030PDBVR")
+		(at 46.99 262.89 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "9757801f-9131-5d8b-bcb2-85e054d030da")
+		(property "Reference" "U19"
+			(at 46.99 254 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.16 1.16)
+				)
+			)
+		)
+		(property "Value" "TPS7A2030PDBVR"
+			(at 46.99 271.78 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.13 1.13)
+				)
+			)
+		)
+		(property "Footprint" "PicoCNT:TPS7A2030PDBVR"
+			(at 46.99 262.89 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.ti.com/lit/ds/symlink/tps7a20.pdf"
+			(at 46.99 262.89 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "3.0 V fixed LDO, SOT-23-5, DBV"
+			(at 46.99 262.89 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Evidence" "01:42 · 02:12 · 02:33"
+			(at 46.99 262.89 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Identification" "指定替代 / 41ZL / 3.0 V"
+			(at 46.99 262.89 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "PCB marking" "41ZL"
+			(at 46.99 262.89 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Texas Instruments"
+			(at 46.99 262.89 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer Part" "TPS7A2030PDBVR"
+			(at 46.99 262.89 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C963429"
+			(at 46.99 262.89 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Package" "SOT-23-5"
+			(at 46.99 262.89 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Output voltage" "3.0 V"
+			(at 46.99 262.89 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "65cce3b4-239b-51ec-b2df-2efcf25ee9a5")
+		)
+		(pin "2"
+			(uuid "04ae76c5-d779-5aba-80ba-d31f1b284499")
+		)
+		(pin "3"
+			(uuid "b43e1821-ffc8-560d-b081-09c62a560e27")
+		)
+		(pin "4"
+			(uuid "257d3bc8-e6ca-5578-a384-11d380643063")
+		)
+		(pin "5"
+			(uuid "0f09a9e7-4652-58a2-bd08-bd4d04ceffb6")
+		)
+		(instances
+			(project "PicoCNT_Rev1.0"
+				(path "/9fb9f14b-73f6-49f8-a5ef-606630fce0b8/37de6c3a-089a-5fb7-9553-cf7fbb53fb02"
+					(reference "U19")
 					(unit 1)
 				)
 			)
@@ -12568,6 +12617,80 @@
 		)
 	)
 	(symbol
+		(lib_id "power:GND")
+		(at 60.96 273.05 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "a4472b07-63f3-503e-891c-c714065ee35e")
+		(property "Reference" "#PWR1207"
+			(at 60.96 273.05 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 60.96 276.7 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 60.96 273.05 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 60.96 273.05 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 60.96 273.05 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "732b8168-e25e-5b73-83cd-cf8e0b05304a")
+		)
+		(instances
+			(project "PicoCNT_Rev1.0"
+				(path "/9fb9f14b-73f6-49f8-a5ef-606630fce0b8/37de6c3a-089a-5fb7-9553-cf7fbb53fb02"
+					(reference "#PWR1207")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "PicoCNT:R_0402")
 		(at 349.25 176.53 0)
 		(unit 1)
@@ -12665,109 +12788,6 @@
 			(project "PicoCNT_Rev1.0"
 				(path "/9fb9f14b-73f6-49f8-a5ef-606630fce0b8/37de6c3a-089a-5fb7-9553-cf7fbb53fb02"
 					(reference "R510")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "PicoCNT:R_0402")
-		(at 208.28 52.07 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "ab41ba5d-6b8b-51b1-acbc-19d608ccd0cf")
-		(property "Reference" "R501"
-			(at 210.82 50.8 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.12 1.12)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "20k"
-			(at 210.82 53.34 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.09 1.09)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "PicoCNT:R_0402_1005Metric"
-			(at 208.28 52.07 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.1 1.1)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 208.28 52.07 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.1 1.1)
-				)
-			)
-		)
-		(property "Description" "R 0402 imperial, specify value and ratings"
-			(at 208.28 52.07 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.1 1.1)
-				)
-			)
-		)
-		(property "Evidence" "CL1 / PicoCNT 新增"
-			(at 208.28 52.07 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.1 1.1)
-				)
-			)
-		)
-		(property "Identification" "CL1 拟用，未实测"
-			(at 208.28 52.07 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.1 1.1)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "4c9af818-60a6-5ef8-853e-0bc24b698d33")
-		)
-		(pin "2"
-			(uuid "06322c0b-0ee4-5639-8176-fc464397060e")
-		)
-		(instances
-			(project "PicoCNT_Rev1.0"
-				(path "/9fb9f14b-73f6-49f8-a5ef-606630fce0b8/37de6c3a-089a-5fb7-9553-cf7fbb53fb02"
-					(reference "R501")
 					(unit 1)
 				)
 			)
@@ -12956,6 +12976,80 @@
 			(project "PicoCNT_Rev1.0"
 				(path "/9fb9f14b-73f6-49f8-a5ef-606630fce0b8/37de6c3a-089a-5fb7-9553-cf7fbb53fb02"
 					(reference "C87")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 78.74 273.05 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "aea3c300-63dc-5b0c-a94b-440a39e4d8e5")
+		(property "Reference" "#PWR1205"
+			(at 78.74 273.05 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 78.74 276.7 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 78.74 273.05 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 78.74 273.05 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 78.74 273.05 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "8eaa4fe5-4332-590d-b1bc-21365d667a01")
+		)
+		(instances
+			(project "PicoCNT_Rev1.0"
+				(path "/9fb9f14b-73f6-49f8-a5ef-606630fce0b8/37de6c3a-089a-5fb7-9553-cf7fbb53fb02"
+					(reference "#PWR1205")
 					(unit 1)
 				)
 			)
@@ -13301,8 +13395,8 @@
 		)
 	)
 	(symbol
-		(lib_id "power:VCC")
-		(at 240.03 86.36 0)
+		(lib_id "PicoCNT:C_0603")
+		(at 60.96 267.97 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -13310,103 +13404,42 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "c28d83dc-e31b-59d3-ae51-92d3c9edafd0")
-		(property "Reference" "#PWR0808"
-			(at 240.03 86.36 0)
+		(uuid "be1a7119-04cc-5147-80b4-3285bc12a9bb")
+		(property "Reference" "C33"
+			(at 63.5 266.7 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.12 1.12)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "2u2"
+			(at 63.5 269.24 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.09 1.09)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "PicoCNT:C_0603_1608Metric"
+			(at 60.96 267.97 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "CLK_3V0"
-			(at 240.03 82.61 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1 1)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 240.03 86.36 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
+					(size 1.1 1.1)
 				)
 			)
 		)
 		(property "Datasheet" ""
-			(at 240.03 86.36 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 240.03 86.36 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "7953e6fb-bead-5054-a51d-efa38706991f")
-		)
-		(instances
-			(project "PicoCNT_Rev1.0"
-				(path "/9fb9f14b-73f6-49f8-a5ef-606630fce0b8/37de6c3a-089a-5fb7-9553-cf7fbb53fb02"
-					(reference "#PWR0808")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "PicoCNT:TLV3601DBVR")
-		(at 240.03 100.33 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "c7425d88-a62a-5817-9720-99928c1c792b")
-		(property "Reference" "U502"
-			(at 254 92.71 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.17 1.17)
-				)
-			)
-		)
-		(property "Value" "TLV3601DBVR"
-			(at 254 107.95 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.13 1.13)
-				)
-			)
-		)
-		(property "Footprint" "PicoCNT:TLV3601DBVR"
-			(at 240.03 100.33 0)
+			(at 60.96 267.97 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13416,8 +13449,8 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.ti.com/lit/ds/symlink/tlv3601.pdf"
-			(at 240.03 100.33 0)
+		(property "Description" "C 0603 imperial, specify value and ratings"
+			(at 60.96 267.97 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13427,8 +13460,8 @@
 				)
 			)
 		)
-		(property "Description" "High-speed push-pull comparator, SOT-23-5, DBV"
-			(at 240.03 100.33 0)
+		(property "Evidence" "01:42 · 02:12 · 02:33"
+			(at 60.96 267.97 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13438,8 +13471,8 @@
 				)
 			)
 		)
-		(property "Evidence" "CL1 / PicoCNT 新增"
-			(at 240.03 100.33 0)
+		(property "PCB marking" "C33"
+			(at 60.96 267.97 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13449,8 +13482,8 @@
 				)
 			)
 		)
-		(property "Identification" "CL1 拟用，未实测"
-			(at 240.03 100.33 0)
+		(property "Identification" "CL1 拟用，未实测 | 原记录：数值待测"
+			(at 60.96 267.97 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13461,24 +13494,15 @@
 			)
 		)
 		(pin "1"
-			(uuid "2db85a6e-cffb-5ddb-8946-ad2e7642f67a")
+			(uuid "87cafccd-4f39-5694-968f-2ce9d37b90f0")
 		)
 		(pin "2"
-			(uuid "2276100f-5373-5e20-91f2-0914a91fac2c")
-		)
-		(pin "3"
-			(uuid "2b356fa6-6086-5b9f-a011-c783eb3b8e98")
-		)
-		(pin "4"
-			(uuid "ebb6135d-de35-592a-aef0-35c684a7c37f")
-		)
-		(pin "5"
-			(uuid "e172361b-87ca-5f4b-8da7-468236902c03")
+			(uuid "5838f932-657d-5dd9-8364-b154702f9e9b")
 		)
 		(instances
 			(project "PicoCNT_Rev1.0"
 				(path "/9fb9f14b-73f6-49f8-a5ef-606630fce0b8/37de6c3a-089a-5fb7-9553-cf7fbb53fb02"
-					(reference "U502")
+					(reference "C33")
 					(unit 1)
 				)
 			)
@@ -13897,6 +13921,154 @@
 	)
 	(symbol
 		(lib_id "power:GND")
+		(at 69.85 273.05 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "d0f194c3-8375-59d7-a2c7-e4facd58372a")
+		(property "Reference" "#PWR1206"
+			(at 69.85 273.05 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 69.85 276.7 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 69.85 273.05 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 69.85 273.05 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 69.85 273.05 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "b6a0448b-2afe-54fc-89ea-443ce504a83b")
+		)
+		(instances
+			(project "PicoCNT_Rev1.0"
+				(path "/9fb9f14b-73f6-49f8-a5ef-606630fce0b8/37de6c3a-089a-5fb7-9553-cf7fbb53fb02"
+					(reference "#PWR1206")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 21.59 273.05 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "d50f662d-35fc-5a24-9450-77c62b73f8f5")
+		(property "Reference" "#PWR1208"
+			(at 21.59 273.05 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 21.59 276.7 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 21.59 273.05 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 21.59 273.05 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 21.59 273.05 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "8d6afad9-bfd8-54fd-9663-cecbb58da1ea")
+		)
+		(instances
+			(project "PicoCNT_Rev1.0"
+				(path "/9fb9f14b-73f6-49f8-a5ef-606630fce0b8/37de6c3a-089a-5fb7-9553-cf7fbb53fb02"
+					(reference "#PWR1208")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
 		(at 365.76 62.23 0)
 		(unit 1)
 		(body_style 1)
@@ -14112,6 +14284,120 @@
 			(project "PicoCNT_Rev1.0"
 				(path "/9fb9f14b-73f6-49f8-a5ef-606630fce0b8/37de6c3a-089a-5fb7-9553-cf7fbb53fb02"
 					(reference "#PWR0843")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "PicoCNT:C_0402")
+		(at 69.85 267.97 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "df67f45d-65f1-599a-87ff-6c26e4703864")
+		(property "Reference" "C63"
+			(at 72.39 266.7 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.12 1.12)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "100n"
+			(at 72.39 269.24 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.09 1.09)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "PicoCNT:C_0402_1005Metric"
+			(at 69.85 267.97 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.1 1.1)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 69.85 267.97 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.1 1.1)
+				)
+			)
+		)
+		(property "Description" "C 0402 imperial, specify value and ratings"
+			(at 69.85 267.97 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.1 1.1)
+				)
+			)
+		)
+		(property "Evidence" "01:42 · 02:12 · 02:33"
+			(at 69.85 267.97 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.1 1.1)
+				)
+			)
+		)
+		(property "PCB marking" "C63"
+			(at 69.85 267.97 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.1 1.1)
+				)
+			)
+		)
+		(property "Identification" "CL1 拟用，未实测 | 原记录：数值待测"
+			(at 69.85 267.97 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.1 1.1)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "7afa03d7-e2e8-559d-baca-faee095f1491")
+		)
+		(pin "2"
+			(uuid "e3919170-7fb4-5605-972c-8d01b80e9ddb")
+		)
+		(instances
+			(project "PicoCNT_Rev1.0"
+				(path "/9fb9f14b-73f6-49f8-a5ef-606630fce0b8/37de6c3a-089a-5fb7-9553-cf7fbb53fb02"
+					(reference "C63")
 					(unit 1)
 				)
 			)
@@ -14528,8 +14814,8 @@
 		)
 	)
 	(symbol
-		(lib_id "power:GND")
-		(at 111.76 229.87 0)
+		(lib_id "PicoCNT:C_0603")
+		(at 21.59 267.97 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -14537,65 +14823,105 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "e6882304-1c8a-5c19-af46-096da5641207")
-		(property "Reference" "#PWR0848"
-			(at 111.76 229.87 0)
+		(uuid "e81ae49f-3dd0-5861-8f8f-1841c9abd48a")
+		(property "Reference" "C32"
+			(at 24.13 266.7 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.12 1.12)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "2u2"
+			(at 24.13 269.24 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.09 1.09)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "PicoCNT:C_0603_1608Metric"
+			(at 21.59 267.97 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 111.76 233.52 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1 1)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 111.76 229.87 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
+					(size 1.1 1.1)
 				)
 			)
 		)
 		(property "Datasheet" ""
-			(at 111.76 229.87 0)
+			(at 21.59 267.97 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(size 1.1 1.1)
 				)
 			)
 		)
-		(property "Description" ""
-			(at 111.76 229.87 0)
+		(property "Description" "C 0603 imperial, specify value and ratings"
+			(at 21.59 267.97 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(size 1.1 1.1)
+				)
+			)
+		)
+		(property "Evidence" "01:42 · 02:12 · 02:33"
+			(at 21.59 267.97 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.1 1.1)
+				)
+			)
+		)
+		(property "PCB marking" "C32"
+			(at 21.59 267.97 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.1 1.1)
+				)
+			)
+		)
+		(property "Identification" "CL1 拟用，未实测 | 原记录：数值待测"
+			(at 21.59 267.97 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.1 1.1)
 				)
 			)
 		)
 		(pin "1"
-			(uuid "a92037b0-c90f-5899-8e80-ccb19aa1d1b9")
+			(uuid "8f29c4f3-7d7e-57cb-b6a2-57db731d3963")
+		)
+		(pin "2"
+			(uuid "e129e54a-4964-5fd2-846b-bd332b25af3d")
 		)
 		(instances
 			(project "PicoCNT_Rev1.0"
 				(path "/9fb9f14b-73f6-49f8-a5ef-606630fce0b8/37de6c3a-089a-5fb7-9553-cf7fbb53fb02"
-					(reference "#PWR0848")
+					(reference "C32")
 					(unit 1)
 				)
 			)
@@ -15022,80 +15348,6 @@
 		)
 	)
 	(symbol
-		(lib_id "power:GND")
-		(at 208.28 116.84 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "efc25efd-35bc-53cb-95be-62d3506f35e8")
-		(property "Reference" "#PWR0852"
-			(at 208.28 116.84 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 208.28 120.49 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1 1)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 208.28 116.84 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 208.28 116.84 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 208.28 116.84 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "1eb91f01-a52f-53fe-bead-83b092c4e42e")
-		)
-		(instances
-			(project "PicoCNT_Rev1.0"
-				(path "/9fb9f14b-73f6-49f8-a5ef-606630fce0b8/37de6c3a-089a-5fb7-9553-cf7fbb53fb02"
-					(reference "#PWR0852")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "power:VCC")
 		(at 365.76 49.53 0)
 		(unit 1)
@@ -15164,6 +15416,80 @@
 			(project "PicoCNT_Rev1.0"
 				(path "/9fb9f14b-73f6-49f8-a5ef-606630fce0b8/37de6c3a-089a-5fb7-9553-cf7fbb53fb02"
 					(reference "#PWR0895")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 91.44 273.05 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "f1e49316-c58b-5937-b9bb-0a2c19ca2ab6")
+		(property "Reference" "#PWR1204"
+			(at 91.44 273.05 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 91.44 276.7 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 91.44 273.05 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 91.44 273.05 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 91.44 273.05 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "079427e6-08e5-5f94-81ee-f8db6b9e946a")
+		)
+		(instances
+			(project "PicoCNT_Rev1.0"
+				(path "/9fb9f14b-73f6-49f8-a5ef-606630fce0b8/37de6c3a-089a-5fb7-9553-cf7fbb53fb02"
+					(reference "#PWR1204")
 					(unit 1)
 				)
 			)
@@ -15285,7 +15611,7 @@
 	)
 	(symbol
 		(lib_id "power:VCC")
-		(at 396.24 100.33 0)
+		(at 246.38 88.9 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -15295,7 +15621,7 @@
 		(dnp no)
 		(uuid "f26a7f9a-12e6-45af-bcdc-f7b42bc06cd2")
 		(property "Reference" "#PWR0897"
-			(at 396.24 100.33 0)
+			(at 246.38 88.9 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15306,7 +15632,7 @@
 			)
 		)
 		(property "Value" "CLK_3V0"
-			(at 396.24 96.58 0)
+			(at 246.38 92.65 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -15316,7 +15642,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 396.24 100.33 0)
+			(at 246.38 88.9 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -15326,7 +15652,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 396.24 100.33 0)
+			(at 246.38 88.9 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -15336,7 +15662,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 396.24 100.33 0)
+			(at 246.38 88.9 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -15886,6 +16212,80 @@
 		)
 	)
 	(symbol
+		(lib_id "power:VCC")
+		(at 91.44 259.08 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "f71ec5b0-c7b6-5b5c-bda2-24e9531000b0")
+		(property "Reference" "#PWR1212"
+			(at 91.44 259.08 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "VBAT_SW"
+			(at 91.44 255.33 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 91.44 259.08 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 91.44 259.08 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 91.44 259.08 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "937cff24-ce0c-5435-a73d-1aa85008ffbc")
+		)
+		(instances
+			(project "PicoCNT_Rev1.0"
+				(path "/9fb9f14b-73f6-49f8-a5ef-606630fce0b8/37de6c3a-089a-5fb7-9553-cf7fbb53fb02"
+					(reference "#PWR1212")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:GND")
 		(at 381 154.94 0)
 		(unit 1)
@@ -15954,80 +16354,6 @@
 			(project "PicoCNT_Rev1.0"
 				(path "/9fb9f14b-73f6-49f8-a5ef-606630fce0b8/37de6c3a-089a-5fb7-9553-cf7fbb53fb02"
 					(reference "#PWR0853")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GND")
-		(at 208.28 74.93 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "f87aeb63-d3cf-5f03-bb9b-a28d386fe829")
-		(property "Reference" "#PWR0854"
-			(at 208.28 74.93 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 208.28 78.58 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1 1)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 208.28 74.93 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 208.28 74.93 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 208.28 74.93 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "493d1558-ebc9-5df1-8858-ed00eb165e8a")
-		)
-		(instances
-			(project "PicoCNT_Rev1.0"
-				(path "/9fb9f14b-73f6-49f8-a5ef-606630fce0b8/37de6c3a-089a-5fb7-9553-cf7fbb53fb02"
-					(reference "#PWR0854")
 					(unit 1)
 				)
 			)

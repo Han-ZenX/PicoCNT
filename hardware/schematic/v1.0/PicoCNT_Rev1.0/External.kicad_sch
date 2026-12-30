@@ -2007,7 +2007,7 @@
 		)
 		(uuid "870f7707-324e-59a3-91ee-d1c1bd44b6f6")
 	)
-	(text "输入经 R505、C502 送 U502，整形后再判频。"
+	(text "输入经 R505、C502 送 U22 的 3 脚，反相整形后判频。"
 		(exclude_from_sim no)
 		(at 297.18 95.25 0)
 		(effects

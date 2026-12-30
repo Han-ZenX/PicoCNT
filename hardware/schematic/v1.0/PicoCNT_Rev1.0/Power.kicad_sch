@@ -2593,7 +2593,7 @@
 	)
 	(text "输入与输出电容选 10 V X7R，核对直流偏压下有效容量。"
 		(exclude_from_sim no)
-		(at 16.51 173 0)
+		(at 100.33 159.5 0)
 		(effects
 			(font
 				(size 1.22 1.22)
@@ -2655,7 +2655,7 @@
 	)
 	(text "VBAT_SW 供各路稳压器及背光。核对启动浪涌、系统峰值电流及低电量压差。"
 		(exclude_from_sim no)
-		(at 16.51 167 0)
+		(at 16.51 159.5 0)
 		(effects
 			(font
 				(size 1.22 1.22)
@@ -2667,7 +2667,7 @@
 	)
 	(text "SW3 的 1–2 接通时开机，2–3 接通时关机。主电流经 U1201。"
 		(exclude_from_sim no)
-		(at 16.51 161 0)
+		(at 16.51 155.5 0)
 		(effects
 			(font
 				(size 1.22 1.22)

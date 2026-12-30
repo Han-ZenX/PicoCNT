@@ -4446,7 +4446,7 @@
 		)
 		(uuid "88559f4e-a11b-57ef-834b-f6485798476a")
 	)
-	(text "H1 启动串口用 PD6 / RX、PD5 / TX。运行时 PD5 为 LCD_WR_N，断开串口线。"
+	(text "H1.1 为 3.0 V 参考，勿反向供电。启动串口用 PD6 / RX、PD5 / TX。PD5 复用 LCD_WR_N，运行前断开串口线。"
 		(exclude_from_sim no)
 		(at 152.4 78.74 0)
 		(effects
@@ -5218,6 +5218,16 @@
 			(type default)
 		)
 		(uuid "3fa1b346-326c-4da1-8088-3175ab3ba289")
+	)
+	(wire
+		(pts
+			(xy 162.56 52.07) (xy 166.37 52.07)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4063ce83-e16d-4c22-aa3b-fed5fea937ae")
 	)
 	(polyline
 		(pts
@@ -9462,6 +9472,80 @@
 			(project "PicoCNT_Rev1.0"
 				(path "/9fb9f14b-73f6-49f8-a5ef-606630fce0b8/cba6d16b-f3f7-5552-8a0b-2cacbbb064c5"
 					(reference "#PWR0623")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:VCC")
+		(at 162.56 52.07 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "4b5ffa28-5b09-4836-8e06-5b5116736e9e")
+		(property "Reference" "#PWR0642"
+			(at 162.56 52.07 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "MCU_3V0"
+			(at 155.87 52.07 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 162.56 52.07 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 162.56 52.07 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 162.56 52.07 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "2f58bbdc-d86c-4633-b4ec-539a9b450ff7")
+		)
+		(instances
+			(project "PicoCNT_Rev1.0"
+				(path "/9fb9f14b-73f6-49f8-a5ef-606630fce0b8/cba6d16b-f3f7-5552-8a0b-2cacbbb064c5"
+					(reference "#PWR0642")
 					(unit 1)
 				)
 			)

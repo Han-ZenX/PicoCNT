@@ -2973,7 +2973,7 @@
 		)
 		(uuid "8f400544-5e64-5548-8344-ebc49023a40d")
 	)
-	(text "B_SO 经 U1301 接 PB4。保留 SWD，关闭 JTAG 与 SWO。"
+	(text "B_SO 经 R1302 接 PB4。保留 SWD，关闭 JTAG 与 SWO。"
 		(exclude_from_sim no)
 		(at 252.73 102.8065 0)
 		(effects
