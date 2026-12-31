@@ -12,7 +12,7 @@
 		(comment 1 "VGT7  /  Open pins unresolved  /  Not for fabrication")
 	)
 	(lib_symbols
-		(symbol "PicoCNT:C_0805"
+		(symbol "PicoCNT:C_0402"
 			(pin_numbers
 				(hide yes)
 			)
@@ -46,7 +46,7 @@
 					(justify left)
 				)
 			)
-			(property "Footprint" "PicoCNT:C_0805_2012Metric"
+			(property "Footprint" "PicoCNT:C_0402_1005Metric"
 				(at 0.9652 -3.81 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -68,7 +68,7 @@
 					)
 				)
 			)
-			(property "Description" "C 0805 imperial, specify value and ratings"
+			(property "Description" "C 0402 imperial, specify value and ratings"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -79,7 +79,7 @@
 					)
 				)
 			)
-			(property "ki_keywords" "C_0805 C "
+			(property "ki_keywords" "C_0402 C "
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -90,7 +90,7 @@
 					)
 				)
 			)
-			(property "ki_fp_filters" "C_0805_2012Metric"
+			(property "ki_fp_filters" "C_0402_1005Metric"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -101,7 +101,7 @@
 					)
 				)
 			)
-			(symbol "C_0805_0_1"
+			(symbol "C_0402_0_1"
 				(polyline
 					(pts
 						(xy -2.032 0.762) (xy 2.032 0.762)
@@ -127,7 +127,7 @@
 					)
 				)
 			)
-			(symbol "C_0805_1_1"
+			(symbol "C_0402_1_1"
 				(pin passive line
 					(at 0 3.81 270)
 					(length 2.794)
@@ -3793,7 +3793,7 @@
 		)
 	)
 	(symbol
-		(lib_id "PicoCNT:C_0805")
+		(lib_id "PicoCNT:C_0402")
 		(at 106.68 148.59 0)
 		(unit 1)
 		(body_style 1)
@@ -3825,7 +3825,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "PicoCNT:C_0805_2012Metric"
+		(property "Footprint" "PicoCNT:C_0402_1005Metric"
 			(at 106.68 148.59 0)
 			(hide yes)
 			(show_name no)
@@ -3847,7 +3847,7 @@
 				)
 			)
 		)
-		(property "Description" "C 0805 imperial, specify value and ratings"
+		(property "Description" "C 0402 imperial, specify value and ratings"
 			(at 106.68 148.59 0)
 			(hide yes)
 			(show_name no)
@@ -3913,7 +3913,7 @@
 				)
 			)
 		)
-		(property "Manufacturer Part" "CL21B475KPFNNNE"
+		(property "Manufacturer Part" "CL05A475MP5NRNC"
 			(at 106.68 148.59 0)
 			(hide yes)
 			(show_name no)
@@ -3924,7 +3924,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C87998"
+		(property "LCSC" "C23733"
 			(at 106.68 148.59 0)
 			(hide yes)
 			(show_name no)
@@ -4602,7 +4602,7 @@
 		)
 	)
 	(symbol
-		(lib_id "PicoCNT:C_0805")
+		(lib_id "PicoCNT:C_0402")
 		(at 71.12 149.86 0)
 		(unit 1)
 		(body_style 1)
@@ -4634,7 +4634,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "PicoCNT:C_0805_2012Metric"
+		(property "Footprint" "PicoCNT:C_0402_1005Metric"
 			(at 71.12 149.86 0)
 			(hide yes)
 			(show_name no)
@@ -4656,7 +4656,7 @@
 				)
 			)
 		)
-		(property "Description" "C 0805 imperial, specify value and ratings"
+		(property "Description" "C 0402 imperial, specify value and ratings"
 			(at 71.12 149.86 0)
 			(hide yes)
 			(show_name no)
@@ -4722,7 +4722,7 @@
 				)
 			)
 		)
-		(property "Manufacturer Part" "CL21B475KPFNNNE"
+		(property "Manufacturer Part" "CL05A475MP5NRNC"
 			(at 71.12 149.86 0)
 			(hide yes)
 			(show_name no)
@@ -4733,7 +4733,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C87998"
+		(property "LCSC" "C23733"
 			(at 71.12 149.86 0)
 			(hide yes)
 			(show_name no)

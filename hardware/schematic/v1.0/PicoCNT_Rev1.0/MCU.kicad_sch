@@ -2099,317 +2099,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "PicoCNT:C_0603"
-			(pin_numbers
-				(hide yes)
-			)
-			(pin_names
-				(offset 0.254)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "C"
-				(at 0.635 2.54 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left)
-				)
-			)
-			(property "Value" "C"
-				(at 0.635 -2.54 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left)
-				)
-			)
-			(property "Footprint" "PicoCNT:C_0603_1608Metric"
-				(at 0.9652 -3.81 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Datasheet" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" "C 0603 imperial, specify value and ratings"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_keywords" "C_0603 C "
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_fp_filters" "C_0603_1608Metric"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "C_0603_0_1"
-				(polyline
-					(pts
-						(xy -2.032 0.762) (xy 2.032 0.762)
-					)
-					(stroke
-						(width 0.508)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -2.032 -0.762) (xy 2.032 -0.762)
-					)
-					(stroke
-						(width 0.508)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-			)
-			(symbol "C_0603_1_1"
-				(pin passive line
-					(at 0 3.81 270)
-					(length 2.794)
-					(name ""
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 0 -3.81 90)
-					(length 2.794)
-					(name ""
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
-		(symbol "PicoCNT:C_0805"
-			(pin_numbers
-				(hide yes)
-			)
-			(pin_names
-				(offset 0.254)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "C"
-				(at 0.635 2.54 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left)
-				)
-			)
-			(property "Value" "C"
-				(at 0.635 -2.54 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left)
-				)
-			)
-			(property "Footprint" "PicoCNT:C_0805_2012Metric"
-				(at 0.9652 -3.81 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Datasheet" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" "C 0805 imperial, specify value and ratings"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_keywords" "C_0805 C "
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_fp_filters" "C_0805_2012Metric"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "C_0805_0_1"
-				(polyline
-					(pts
-						(xy -2.032 0.762) (xy 2.032 0.762)
-					)
-					(stroke
-						(width 0.508)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -2.032 -0.762) (xy 2.032 -0.762)
-					)
-					(stroke
-						(width 0.508)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-			)
-			(symbol "C_0805_1_1"
-				(pin passive line
-					(at 0 3.81 270)
-					(length 2.794)
-					(name ""
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 0 -3.81 90)
-					(length 2.794)
-					(name ""
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
-		(symbol "PicoCNT:FB_0603"
+		(symbol "PicoCNT:FB_0402"
 			(pin_numbers
 				(hide yes)
 			)
@@ -2441,7 +2131,7 @@
 					)
 				)
 			)
-			(property "Footprint" "PicoCNT:L_0603_1608Metric"
+			(property "Footprint" "PicoCNT:L_0402_1005Metric"
 				(at -1.778 0 90)
 				(show_name no)
 				(do_not_autoplace no)
@@ -2463,7 +2153,7 @@
 					)
 				)
 			)
-			(property "Description" "FerriteBead 0603 imperial, specify value and ratings"
+			(property "Description" "FerriteBead 0402 imperial, specify value and ratings"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -2474,7 +2164,7 @@
 					)
 				)
 			)
-			(property "ki_keywords" "FB_0603 FerriteBead "
+			(property "ki_keywords" "FB_0402 FerriteBead "
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -2485,7 +2175,7 @@
 					)
 				)
 			)
-			(property "ki_fp_filters" "L_0603_1608Metric"
+			(property "ki_fp_filters" "L_0402_1005Metric"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -2496,7 +2186,7 @@
 					)
 				)
 			)
-			(symbol "FB_0603_0_1"
+			(symbol "FB_0402_0_1"
 				(polyline
 					(pts
 						(xy -2.7686 0.4064) (xy -1.7018 2.2606) (xy 2.7686 -0.3048) (xy 1.6764 -2.159) (xy -2.7686 0.4064)
@@ -2534,7 +2224,7 @@
 					)
 				)
 			)
-			(symbol "FB_0603_1_1"
+			(symbol "FB_0402_1_1"
 				(pin passive line
 					(at 0 3.81 270)
 					(length 2.54)
@@ -4583,10 +4273,6 @@
 		(uuid "b21373be-bc73-4335-a525-b91e534f0ab4")
 	)
 	(no_connect
-		(at 46.99 63.5)
-		(uuid "24ef656f-bbb0-4eea-b684-627d2a8642ca")
-	)
-	(no_connect
 		(at 46.99 88.9)
 		(uuid "7a83e85f-5a4f-4a5d-b10c-2a66d0bdffda")
 	)
@@ -6244,6 +5930,16 @@
 	)
 	(wire
 		(pts
+			(xy 46.99 63.5) (xy 44.45 63.5)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e5f49cfa-5446-41eb-b1ec-a2a3bc5f3265")
+	)
+	(wire
+		(pts
 			(xy 227.33 58.42) (xy 212.09 58.42)
 		)
 		(stroke
@@ -6891,6 +6587,17 @@
 		)
 		(uuid "1da8ed21-d61e-4d12-8595-4ce4f620ffcf")
 	)
+	(hierarchical_label "BAT_ADC"
+		(shape input)
+		(at 44.45 99.06 180)
+		(effects
+			(font
+				(size 1.02 1.02)
+			)
+			(justify right)
+		)
+		(uuid "1e6a5947-d46c-4625-a2ab-76ea04bca95a")
+	)
 	(hierarchical_label "SD_D2"
 		(shape bidirectional)
 		(at 114.3 45.72 90)
@@ -7201,7 +6908,7 @@
 	)
 	(hierarchical_label "A_EN"
 		(shape output)
-		(at 44.45 99.06 180)
+		(at 44.45 63.5 180)
 		(effects
 			(font
 				(size 1.02 1.02)
@@ -10167,7 +9874,7 @@
 		)
 	)
 	(symbol
-		(lib_id "PicoCNT:C_0805")
+		(lib_id "PicoCNT:C_0402")
 		(at 104.14 175.26 0)
 		(unit 1)
 		(body_style 1)
@@ -10199,7 +9906,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "PicoCNT:C_0805_2012Metric"
+		(property "Footprint" "PicoCNT:C_0402_1005Metric"
 			(at 104.14 175.26 0)
 			(hide yes)
 			(show_name no)
@@ -10221,7 +9928,7 @@
 				)
 			)
 		)
-		(property "Description" "C 0805 imperial, specify value and ratings"
+		(property "Description" "C 0402 imperial, specify value and ratings"
 			(at 104.14 175.26 0)
 			(hide yes)
 			(show_name no)
@@ -10287,7 +9994,7 @@
 				)
 			)
 		)
-		(property "Manufacturer Part" "CL21B475KPFNNNE"
+		(property "Manufacturer Part" "CL05A475MP5NRNC"
 			(at 104.14 175.26 0)
 			(hide yes)
 			(show_name no)
@@ -10298,7 +10005,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C87998"
+		(property "LCSC" "C23733"
 			(at 104.14 175.26 0)
 			(hide yes)
 			(show_name no)
@@ -10325,7 +10032,7 @@
 		)
 	)
 	(symbol
-		(lib_id "PicoCNT:C_0805")
+		(lib_id "PicoCNT:C_0402")
 		(at 139.7 170.18 0)
 		(unit 1)
 		(body_style 1)
@@ -10357,7 +10064,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "PicoCNT:C_0805_2012Metric"
+		(property "Footprint" "PicoCNT:C_0402_1005Metric"
 			(at 139.7 170.18 0)
 			(hide yes)
 			(show_name no)
@@ -10379,7 +10086,7 @@
 				)
 			)
 		)
-		(property "Description" "C 0805 imperial, specify value and ratings"
+		(property "Description" "C 0402 imperial, specify value and ratings"
 			(at 139.7 170.18 0)
 			(hide yes)
 			(show_name no)
@@ -10445,7 +10152,7 @@
 				)
 			)
 		)
-		(property "Manufacturer Part" "CL21B475KPFNNNE"
+		(property "Manufacturer Part" "CL05A475MP5NRNC"
 			(at 139.7 170.18 0)
 			(hide yes)
 			(show_name no)
@@ -10456,7 +10163,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C87998"
+		(property "LCSC" "C23733"
 			(at 139.7 170.18 0)
 			(hide yes)
 			(show_name no)
@@ -12351,7 +12058,7 @@
 		)
 	)
 	(symbol
-		(lib_id "PicoCNT:FB_0603")
+		(lib_id "PicoCNT:FB_0402")
 		(at 167.64 119.38 90)
 		(unit 1)
 		(body_style 1)
@@ -12381,7 +12088,7 @@
 				)
 			)
 		)
-		(property "Footprint" "PicoCNT:L_0603_1608Metric"
+		(property "Footprint" "PicoCNT:L_0402_1005Metric"
 			(at 167.64 119.38 0)
 			(hide yes)
 			(show_name no)
@@ -12403,7 +12110,7 @@
 				)
 			)
 		)
-		(property "Description" "FerriteBead 0603 imperial, specify value and ratings"
+		(property "Description" "FerriteBead 0402 imperial, specify value and ratings"
 			(at 167.64 119.38 0)
 			(hide yes)
 			(show_name no)
@@ -12458,7 +12165,7 @@
 				)
 			)
 		)
-		(property "Manufacturer Part" "BLM18PG121SN1D"
+		(property "Manufacturer Part" "BLM15PX121SN1D"
 			(at 167.64 119.38 0)
 			(hide yes)
 			(show_name no)
@@ -12469,7 +12176,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C14709"
+		(property "LCSC" "C88970"
 			(at 167.64 119.38 0)
 			(hide yes)
 			(show_name no)
@@ -12496,7 +12203,7 @@
 		)
 	)
 	(symbol
-		(lib_id "PicoCNT:C_0805")
+		(lib_id "PicoCNT:C_0402")
 		(at 262.89 121.92 0)
 		(unit 1)
 		(body_style 1)
@@ -12528,7 +12235,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "PicoCNT:C_0805_2012Metric"
+		(property "Footprint" "PicoCNT:C_0402_1005Metric"
 			(at 262.89 121.92 0)
 			(hide yes)
 			(show_name no)
@@ -12550,7 +12257,7 @@
 				)
 			)
 		)
-		(property "Description" "C 0805 imperial, specify value and ratings"
+		(property "Description" "C 0402 imperial, specify value and ratings"
 			(at 262.89 121.92 0)
 			(hide yes)
 			(show_name no)
@@ -12605,7 +12312,7 @@
 				)
 			)
 		)
-		(property "Manufacturer Part" "CL21B475KPFNNNE"
+		(property "Manufacturer Part" "CL05A475MP5NRNC"
 			(at 262.89 121.92 0)
 			(hide yes)
 			(show_name no)
@@ -12616,7 +12323,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C87998"
+		(property "LCSC" "C23733"
 			(at 262.89 121.92 0)
 			(hide yes)
 			(show_name no)
@@ -13924,7 +13631,7 @@
 		)
 	)
 	(symbol
-		(lib_id "PicoCNT:C_0603")
+		(lib_id "PicoCNT:C_0402")
 		(at 173.99 148.59 0)
 		(unit 1)
 		(body_style 1)
@@ -13956,7 +13663,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "PicoCNT:C_0603_1608Metric"
+		(property "Footprint" "PicoCNT:C_0402_1005Metric"
 			(at 173.99 148.59 0)
 			(hide yes)
 			(show_name no)
@@ -13978,7 +13685,7 @@
 				)
 			)
 		)
-		(property "Description" "C 0603 imperial, specify value and ratings"
+		(property "Description" "C 0402 imperial, specify value and ratings"
 			(at 173.99 148.59 0)
 			(hide yes)
 			(show_name no)
@@ -14033,7 +13740,7 @@
 				)
 			)
 		)
-		(property "Manufacturer Part" "CL10A105KB8NNNC"
+		(property "Manufacturer Part" "CL05A105KA5NQNC"
 			(at 173.99 148.59 0)
 			(hide yes)
 			(show_name no)
@@ -14044,7 +13751,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C15849"
+		(property "LCSC" "C52923"
 			(at 173.99 148.59 0)
 			(hide yes)
 			(show_name no)
