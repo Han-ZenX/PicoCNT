@@ -2199,13 +2199,13 @@
 	(footprint "PicoCNT:TPS7A2030PDBVR"
 		(layer "F.Cu")
 		(uuid "05755558-ab0b-4e2d-b189-f7423b84f3cb")
-		(at 129.64 87.3365 180)
+		(at 130.15 89.589 180)
 		(descr "-40℃~+125℃@(Tj) 1 10uVrms 140mV@(300mA) 300mA 3V 6V 8.5uA 92dB@(1kHz) Fixed Over Current Protection、Short Circuit Protection、Thermal shutdown、Enable control、Input under-voltage protection、Output discharge、Built-in soft-start Positive SOT-23-5 Voltage Regulators - Linear, Low Drop Out (LDO) Regulators ROHS")
 		(tags "C963429 TPS7A2030PDBVR TSOT-23-5_L2.9-W1.6-P0.95-LS2.8-BR Texas Instruments")
 		(property "Reference" "U9"
 			(at 0 2.859 0)
 			(layer "F.SilkS")
-			(uuid "9adf0f8d-c980-46be-9a38-33180f679333")
+			(uuid "0c14f5cb-4c73-4089-840c-787ea3fbeb8e")
 			(effects
 				(font
 					(size 1 1)
@@ -2217,7 +2217,7 @@
 			(at 0 2.609001 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "ac9d9d0a-691a-483c-93a9-95ab84c48c27")
+			(uuid "1b34144f-2ecb-4519-8f1e-e7091388603c")
 			(effects
 				(font
 					(size 1 1)
@@ -2229,7 +2229,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "b022db06-d155-462d-8b71-63a8e962da5f")
+			(uuid "3cdf8326-f6bd-439b-a725-e97181238d67")
 			(effects
 				(font
 					(size 1 1)
@@ -2241,7 +2241,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "430309c8-36af-4a11-8457-9425cff92492")
+			(uuid "7f744ff7-e3c0-4ae7-b003-1f2a7acee8bd")
 			(effects
 				(font
 					(size 1 1)
@@ -4042,7 +4042,7 @@
 	(footprint "PicoCNT:R_0402_1005Metric"
 		(layer "F.Cu")
 		(uuid "0d6fdce1-f1ca-403b-a6e7-025f6588c919")
-		(at 123.47 75.460001)
+		(at 120.7 74.58004)
 		(descr "Resistor SMD 0402 (1005 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "resistor")
 		(property "Reference" "R26"
@@ -5329,7 +5329,7 @@
 	(footprint "PicoCNT:R_0603_1608Metric"
 		(layer "F.Cu")
 		(uuid "1622ed14-865e-4d0e-8c58-4ba8dae629a6")
-		(at 136.935 83.14)
+		(at 135.37 83.25)
 		(descr "Resistor SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "resistor")
 		(property "Reference" "R44"
@@ -6124,7 +6124,7 @@
 	(footprint "PicoCNT:R_0402_1005Metric"
 		(layer "F.Cu")
 		(uuid "19702668-45f2-49f6-a4ba-cff9262353dd")
-		(at 143.59 81.999999 -90)
+		(at 139.75 77.599999 -90)
 		(descr "Resistor SMD 0402 (1005 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "resistor")
 		(property "Reference" "R103"
@@ -8875,11 +8875,11 @@
 	(footprint "PicoCNT:KH-PBJ-6508128"
 		(layer "F.Cu")
 		(uuid "23798745-f756-4dcb-9ff9-acaf5e152a38")
-		(at 143.907 27.960857)
+		(at 151.16 77.57 -90)
 		(descr "301 stainless steel L6.5*W0.8*H1.28 Mist tin after base coating - Shielding clip ROHS")
 		(tags "C19631112 KH-PBJ-6508128 SMD_L6.5-W0.8_PTC0703B Shenzhen Kinghelm Elec")
 		(property "Reference" "SH202"
-			(at 0 -1.75 0)
+			(at 0 -1.75 90)
 			(layer "F.SilkS")
 			(uuid "bb5a2aab-80ff-465c-9915-91650921a34a")
 			(effects
@@ -8890,7 +8890,7 @@
 			)
 		)
 		(property "Value" "KH-PBJ-6508128"
-			(at 0 1.75 0)
+			(at 0 1.75 90)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "4c071ffe-db77-4ed9-ae90-2dbbbb44f44b")
@@ -8902,7 +8902,7 @@
 			)
 		)
 		(property "Datasheet" "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2312071717_Shenzhen-Kinghelm-Elec-KH-PBJ-6508128_C19631112.pdf"
-			(at 0 0 0)
+			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "e3de9435-7e52-460a-b004-bf040d8a8485")
@@ -8914,7 +8914,7 @@
 			)
 		)
 		(property "Description" "301 stainless steel L6.5*W0.8*H1.28 Mist tin after base coating - Shielding clip ROHS"
-			(at 0 0 0)
+			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "991ca0ef-40d9-41c6-9070-bf7a79f60544")
@@ -8926,7 +8926,7 @@
 			)
 		)
 		(property "LCSC" "C19631112"
-			(at 0 0 0)
+			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "8e3effd6-2cbe-4ef8-9487-a57d693d5738")
@@ -8949,7 +8949,7 @@
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
-			(start -3.605 0.705129)
+			(start -3.604999 0.705129)
 			(end -3.605 -0.68486)
 			(stroke
 				(width 0.254)
@@ -8957,6 +8957,16 @@
 			)
 			(layer "F.SilkS")
 			(uuid "51eab9aa-f0e6-4f0e-8ee7-0ac705b367e1")
+		)
+		(fp_line
+			(start 3.585 0.705129)
+			(end -3.604999 0.705129)
+			(stroke
+				(width 0.254)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "1e14df60-6106-46c5-b051-822e7d0d798a")
 		)
 		(fp_line
 			(start -3.6 -0.68486)
@@ -8978,18 +8988,8 @@
 			(layer "F.SilkS")
 			(uuid "5aef0940-5740-44f1-8dd1-edda191d54e0")
 		)
-		(fp_line
-			(start 3.585 0.705129)
-			(end -3.605 0.705129)
-			(stroke
-				(width 0.254)
-				(type solid)
-			)
-			(layer "F.SilkS")
-			(uuid "1e14df60-6106-46c5-b051-822e7d0d798a")
-		)
 		(pad "1" smd rect
-			(at -3.05 0 90)
+			(at -3.05 0)
 			(size 0.9 0.6)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net "GND")
@@ -8998,7 +8998,7 @@
 			(uuid "1010111d-58b2-45a5-b7b2-d257e488e14a")
 		)
 		(pad "2" smd rect
-			(at -1.65 0 90)
+			(at -1.65 0)
 			(size 0.9 1.5)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net "GND")
@@ -9007,7 +9007,7 @@
 			(uuid "62061eaa-16a6-4ec3-903c-b168315b53f2")
 		)
 		(pad "3" smd rect
-			(at -0.000127 0 90)
+			(at -0.000127 0)
 			(size 0.9 1.2)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net "GND")
@@ -9016,7 +9016,7 @@
 			(uuid "bece17ee-cec4-4a61-a5e4-6b42bb46f038")
 		)
 		(pad "4" smd rect
-			(at 1.649857 0 90)
+			(at 1.649857 0)
 			(size 0.9 1.5)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net "GND")
@@ -9025,7 +9025,7 @@
 			(uuid "cd1af0de-0f2a-4b79-9702-b63b1442e6d8")
 		)
 		(pad "5" smd rect
-			(at 3.05 0 90)
+			(at 3.05 0)
 			(size 0.9 0.6)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net "GND")
@@ -9908,7 +9908,7 @@
 	(footprint "PicoCNT:K1-1502SA-04"
 		(layer "F.Cu")
 		(uuid "290063cc-8770-40b9-a621-9c976c8a6eef")
-		(at 102.54463 82.600131 -90)
+		(at 102.52537 83.87996 -90)
 		(descr "K1-1502SA-04; SW-SMD_K1-1502SA-04; 韩国韩荣")
 		(tags "C145914 K1-1502SA-04 SW-SMD_K1-1502SA-04 韩国韩荣")
 		(property "Reference" "SW5"
@@ -11605,7 +11605,7 @@
 	(footprint "PicoCNT:ARW3235"
 		(layer "F.Cu")
 		(uuid "2ae00573-e25a-4b67-97e6-b7e2598f97fe")
-		(at 117.95 84.770001)
+		(at 112.78 82.25)
 		(descr "Archiwave ARW3235 DFN8 2x2, EP pad 9. Derived lands per Pre_v0.2 fig.12, verify stencil before manufacture.")
 		(tags "ARW3235 EP 0.5mm")
 		(property "Reference" "U23"
@@ -13510,13 +13510,13 @@
 	(footprint "PicoCNT:C_0402_1005Metric"
 		(layer "F.Cu")
 		(uuid "2f82e62a-1670-46eb-acab-4ba0b153b016")
-		(at 125.45 77.410001 180)
+		(at 120.95 76.99 180)
 		(descr "Capacitor SMD 0402 (1005 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "capacitor")
 		(property "Reference" "C252"
 			(at 0 -1.16 0)
 			(layer "F.SilkS")
-			(uuid "cf183abb-af41-44b7-b6d2-83229104ccdf")
+			(uuid "89cea257-c4f8-438e-9c9b-09a472b42bdc")
 			(effects
 				(font
 					(size 1 1)
@@ -13528,7 +13528,7 @@
 			(at 0 1.16 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "dbeb7661-18b8-4430-baa5-6f96a425599e")
+			(uuid "a26e4b4b-1565-4c70-b5ab-b2a997665c6b")
 			(effects
 				(font
 					(size 1 1)
@@ -13540,7 +13540,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "4d1c303e-52cc-473d-9d87-0e9b922a38a7")
+			(uuid "780d52cd-c97e-4053-a367-abde7946c4c1")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -13551,7 +13551,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "714520e7-9c6e-4b18-aa73-20ba3bafe871")
+			(uuid "71d64ee8-b991-4d09-8153-22b38eb26bfb")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -15104,7 +15104,7 @@
 	(footprint "PicoCNT:C_0805_2012Metric"
 		(layer "F.Cu")
 		(uuid "35272e36-0b6c-42b4-9a77-7b78156b3102")
-		(at 172.322597 86.276471)
+		(at 170.6 89.61)
 		(descr "Capacitor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf, https://docs.google.com/spreadsheets/d/1BsfQQcO9C6DZCsRaXUlFlo91Tg2WpOkGARC1WS5S8t0/edit?usp=sharing)")
 		(tags "capacitor")
 		(property "Reference" "C47"
@@ -15263,13 +15263,13 @@
 	(footprint "PicoCNT:R_0402_1005Metric"
 		(layer "F.Cu")
 		(uuid "36318aee-c3e2-43fb-a244-9abfc47fa5e6")
-		(at 125.96 85.04 -90)
+		(at 121.46 84.619999 -90)
 		(descr "Resistor SMD 0402 (1005 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "resistor")
 		(property "Reference" "R52"
 			(at 0 -1.17 90)
 			(layer "F.SilkS")
-			(uuid "99e8385a-2e30-4eeb-88eb-652f89c1cec5")
+			(uuid "c8b43df4-fcdb-4f5d-9e10-82a7f886ab78")
 			(effects
 				(font
 					(size 1 1)
@@ -15281,7 +15281,7 @@
 			(at 0 1.17 90)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "0d5521f3-d587-4601-9d60-d9eee65f977c")
+			(uuid "ad88cc8c-3598-4cb3-a2b8-21bfc1cca773")
 			(effects
 				(font
 					(size 1 1)
@@ -15293,7 +15293,7 @@
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "62bccb78-1a83-4591-b564-0cae39754ab0")
+			(uuid "3133f8fd-9fad-477b-ba95-4edb037dc1b1")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -15304,7 +15304,7 @@
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "c2f3249a-bd82-43c0-9316-07aff91105ab")
+			(uuid "e43ad125-cd3f-436f-a358-b73a12ade4a7")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -16378,7 +16378,7 @@
 	(footprint "PicoCNT:R_0402_1005Metric"
 		(layer "F.Cu")
 		(uuid "3f85d341-2571-4c13-b6f9-8ec03ac28717")
-		(at 147.38 75.8)
+		(at 145.22 74.55)
 		(descr "Resistor SMD 0402 (1005 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "resistor")
 		(property "Reference" "R47"
@@ -17975,7 +17975,7 @@
 	(footprint "PicoCNT:R_0402_1005Metric"
 		(layer "F.Cu")
 		(uuid "4262c356-13b2-483a-96d5-e3838a7257fd")
-		(at 144.42 75.78 180)
+		(at 142.26 74.53 180)
 		(descr "Resistor SMD 0402 (1005 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "resistor")
 		(property "Reference" "R19"
@@ -23380,7 +23380,7 @@
 	(footprint "PicoCNT:R_0402_1005Metric"
 		(layer "F.Cu")
 		(uuid "56824ab1-1322-49a3-a19b-34ca4ac1e083")
-		(at 118.340001 87.090001 180)
+		(at 115.520001 84.380001 180)
 		(descr "Resistor SMD 0402 (1005 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "resistor")
 		(property "Reference" "R31"
@@ -26712,7 +26712,7 @@
 	(footprint "PicoCNT:R_0402_1005Metric"
 		(layer "F.Cu")
 		(uuid "5cc5de65-b318-4749-86f8-d6cd4b753077")
-		(at 120.52 75.490001 180)
+		(at 117.75 74.61004 180)
 		(descr "Resistor SMD 0402 (1005 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "resistor")
 		(property "Reference" "R27"
@@ -27509,7 +27509,7 @@
 	(footprint "PicoCNT:TLV3601DBVR"
 		(layer "F.Cu")
 		(uuid "5fc16d5a-97d5-4c61-a5dc-d7b4ce238d82")
-		(at 149.57004 81.39 90)
+		(at 146.77 80.68004 90)
 		(descr "-40℃~+125℃ 1 1.5mV 1uA 2.4V~5.5V 2.5ns 30nA 3uV/℃ 4.9mA 5mV 6V 80dB CMOS ESD protection、Fail-safe function、Built-in hysteresis Push-pull Rail-to-rail input SOT-23-5 Comparators ROHS")
 		(tags "C5213958 SOT-23-5_L3.0-W1.5-P0.95-LS2.8-BL TLV3601DBVR Texas Instruments")
 		(property "Reference" "U10"
@@ -30666,7 +30666,7 @@
 	(footprint "PicoCNT:R_0402_1005Metric"
 		(layer "F.Cu")
 		(uuid "694106b0-c320-4a1b-95be-a3d1c2367c47")
-		(at 118.85 90.18 90)
+		(at 116.03 87.47 90)
 		(descr "Resistor SMD 0402 (1005 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "resistor")
 		(property "Reference" "R25"
@@ -31847,7 +31847,7 @@
 	(footprint "PicoCNT:TMIS7701"
 		(layer "F.Cu")
 		(uuid "6e2250cf-f4e5-48f0-b060-9e10fa6f5ff0")
-		(at 116.1375 108.280001 180)
+		(at 115.77 100.23 180)
 		(descr "TOLL TMIS7701, SPI time-to-digital converter, 2.2-3.6 V, TSSOP-14, 4.4x5 mm, P0.65 mm. Body and leads per TMIS7701 V0.4 p.25. Pad dimensions per KiCad TSSOP-14_4.4x5mm_P0.65mm.")
 		(tags "TMIS7701 TMI TSSOP-14 TDC SPI")
 		(property "Reference" "TMP6"
@@ -33555,7 +33555,7 @@
 	(footprint "PicoCNT:C_0402_1005Metric"
 		(layer "F.Cu")
 		(uuid "736acf2e-04f3-4656-889b-ac1ce4fcc3db")
-		(at 150.9 77.56 180)
+		(at 148.74 76.31 180)
 		(descr "Capacitor SMD 0402 (1005 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "capacitor")
 		(property "Reference" "C152"
@@ -35125,13 +35125,13 @@
 	(footprint "PicoCNT:C_0402_1005Metric"
 		(layer "F.Cu")
 		(uuid "7f4bace0-94a5-4c92-ad07-db2219e3eace")
-		(at 121.96 77.910001)
+		(at 117.46 77.49)
 		(descr "Capacitor SMD 0402 (1005 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "capacitor")
 		(property "Reference" "C36"
 			(at 0 -1.16 0)
 			(layer "F.SilkS")
-			(uuid "2872914c-4fbc-433f-950f-e0c967f43e63")
+			(uuid "62cc8e92-3720-40bd-87e7-8c908d79b797")
 			(effects
 				(font
 					(size 1 1)
@@ -35143,7 +35143,7 @@
 			(at 0 1.16 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "b9c3dd8c-7055-4ef8-b3f9-bb36cbc9b22a")
+			(uuid "3e2b84d1-0931-4b08-801b-b74d78d53016")
 			(effects
 				(font
 					(size 1 1)
@@ -35155,7 +35155,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "1a769ea5-5512-4b69-a79b-972351a5c675")
+			(uuid "c28dceae-ec37-43c8-bb01-21dcc7c99caa")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -35166,7 +35166,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "80fa8614-a2e9-4ca7-b8f3-8e86f7f9340f")
+			(uuid "68faa50b-fe6b-4a21-90a7-6f10c31653a9")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -41078,11 +41078,11 @@
 	(footprint "PicoCNT:KH-PBJ-6508128"
 		(layer "F.Cu")
 		(uuid "8fb413ce-d066-42bc-99d6-32a2430f91ab")
-		(at 143.907 25.311864)
+		(at 132.71 77.19 -90)
 		(descr "301 stainless steel L6.5*W0.8*H1.28 Mist tin after base coating - Shielding clip ROHS")
 		(tags "C19631112 KH-PBJ-6508128 SMD_L6.5-W0.8_PTC0703B Shenzhen Kinghelm Elec")
 		(property "Reference" "SH201"
-			(at 0 -1.75 0)
+			(at 0 -1.75 90)
 			(layer "F.SilkS")
 			(uuid "3f13123f-3042-4a77-8915-469d9ae6aab1")
 			(effects
@@ -41093,7 +41093,7 @@
 			)
 		)
 		(property "Value" "KH-PBJ-6508128"
-			(at 0 1.75 0)
+			(at 0 1.75 90)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "6c7a4aab-b0d4-454e-8fee-1eed07598c45")
@@ -41105,7 +41105,7 @@
 			)
 		)
 		(property "Datasheet" "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2312071717_Shenzhen-Kinghelm-Elec-KH-PBJ-6508128_C19631112.pdf"
-			(at 0 0 0)
+			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "9e2ef614-84a0-46f4-b9dd-51d1b87505c5")
@@ -41117,7 +41117,7 @@
 			)
 		)
 		(property "Description" "301 stainless steel L6.5*W0.8*H1.28 Mist tin after base coating - Shielding clip ROHS"
-			(at 0 0 0)
+			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "8f942f5d-8502-4e58-8953-de068bae4b72")
@@ -41129,7 +41129,7 @@
 			)
 		)
 		(property "LCSC" "C19631112"
-			(at 0 0 0)
+			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "ddbcadb6-1887-4200-b194-acbea280170b")
@@ -41152,7 +41152,7 @@
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
-			(start -3.605 0.705129)
+			(start -3.604999 0.705129)
 			(end -3.605 -0.68486)
 			(stroke
 				(width 0.254)
@@ -41160,6 +41160,16 @@
 			)
 			(layer "F.SilkS")
 			(uuid "2d3d1a12-9771-4036-b04d-191397c68c4b")
+		)
+		(fp_line
+			(start 3.585 0.705129)
+			(end -3.604999 0.705129)
+			(stroke
+				(width 0.254)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "b1b0fc56-00de-4756-a8c6-01f4892779a2")
 		)
 		(fp_line
 			(start -3.6 -0.68486)
@@ -41181,18 +41191,8 @@
 			(layer "F.SilkS")
 			(uuid "00cde114-4edb-4615-b8a7-7040eb5e90ec")
 		)
-		(fp_line
-			(start 3.585 0.705129)
-			(end -3.605 0.705129)
-			(stroke
-				(width 0.254)
-				(type solid)
-			)
-			(layer "F.SilkS")
-			(uuid "b1b0fc56-00de-4756-a8c6-01f4892779a2")
-		)
 		(pad "1" smd rect
-			(at -3.05 0 90)
+			(at -3.05 0)
 			(size 0.9 0.6)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net "GND")
@@ -41201,7 +41201,7 @@
 			(uuid "0cf63a43-e4bc-45fe-8725-32fa9ada3cdf")
 		)
 		(pad "2" smd rect
-			(at -1.65 0 90)
+			(at -1.65 0)
 			(size 0.9 1.5)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net "GND")
@@ -41210,7 +41210,7 @@
 			(uuid "c64363d6-6716-41b2-bb69-e577e7343091")
 		)
 		(pad "3" smd rect
-			(at -0.000127 0 90)
+			(at -0.000127 0)
 			(size 0.9 1.2)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net "GND")
@@ -41219,7 +41219,7 @@
 			(uuid "c84d0d89-6136-48c3-ad33-42dde07a3f39")
 		)
 		(pad "4" smd rect
-			(at 1.649857 0 90)
+			(at 1.649857 0)
 			(size 0.9 1.5)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net "GND")
@@ -41228,7 +41228,7 @@
 			(uuid "4f3e0fe5-7fb4-4b1f-8f15-bb0fabfd7c09")
 		)
 		(pad "5" smd rect
-			(at 3.05 0 90)
+			(at 3.05 0)
 			(size 0.9 0.6)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net "GND")
@@ -42750,7 +42750,7 @@
 	(footprint "PicoCNT:XC2C32A-6QFG32C"
 		(layer "F.Cu")
 		(uuid "9a2dbfec-599d-415f-b4d0-79ca462bb0b2")
-		(at 116.45 98.71 -90)
+		(at 115.74 92.98 -90)
 		(descr "QFN-32(5x5) Programmable Logic Device (CPLDs/FPGAs) ROHS")
 		(tags "AMD/XILINX C3272515 QFN-32_L5.0-W5.0-P0.50-TL-EP3.5 XC2C32A-6QFG32C")
 		(property "Reference" "U24"
@@ -45211,13 +45211,13 @@
 	(footprint "PicoCNT:TLV3601DBVR"
 		(layer "F.Cu")
 		(uuid "a24c81fc-c83d-4433-899a-e3a49a511b14")
-		(at 124.71 80.890001 90)
+		(at 119.13 80.71996 90)
 		(descr "-40℃~+125℃ 1 1.5mV 1uA 2.4V~5.5V 2.5ns 30nA 3uV/℃ 4.9mA 5mV 6V 80dB CMOS ESD protection、Fail-safe function、Built-in hysteresis Push-pull Rail-to-rail input SOT-23-5 Comparators ROHS")
 		(tags "C5213958 SOT-23-5_L3.0-W1.5-P0.95-LS2.8-BL TLV3601DBVR Texas Instruments")
 		(property "Reference" "TMP4"
 			(at 0 -2.772488 90)
 			(layer "F.SilkS")
-			(uuid "9bfb200c-a868-4796-8d41-5951f1c49fe3")
+			(uuid "a59f9932-7408-4b4d-b438-1a1d00acbe92")
 			(effects
 				(font
 					(size 1 1)
@@ -45229,7 +45229,7 @@
 			(at 0 2.772513 90)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "4e1d217d-badd-414e-af51-0f4737e85cb7")
+			(uuid "cd8791f5-21bd-4ecb-80e0-cbf2de169f3d")
 			(effects
 				(font
 					(size 1 1)
@@ -45241,7 +45241,7 @@
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "56ddbde5-72c3-4fc6-a9e0-8f2f42b985b9")
+			(uuid "f8dcef67-bd66-4cad-adc3-a9417e9b82d8")
 			(effects
 				(font
 					(size 1 1)
@@ -45253,7 +45253,7 @@
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "62efb4a5-a4bd-427e-8537-67ba06b15a84")
+			(uuid "880fd992-3aef-46a3-8602-975ff54fb441")
 			(effects
 				(font
 					(size 1 1)
@@ -46701,13 +46701,13 @@
 	(footprint "PicoCNT:KH-PBJ-6508128"
 		(layer "F.Cu")
 		(uuid "aacece8d-e98a-4a55-9265-7268737fdf7e")
-		(at 129 80.840144 -90)
+		(at 124.02 80.06 -90)
 		(descr "301 stainless steel L6.5*W0.8*H1.28 Mist tin after base coating - Shielding clip ROHS")
 		(tags "C19631112 KH-PBJ-6508128 SMD_L6.5-W0.8_PTC0703B Shenzhen Kinghelm Elec")
 		(property "Reference" "SH302"
 			(at 0 -1.75 90)
 			(layer "F.SilkS")
-			(uuid "74ddbe5a-db0d-4d07-81e8-aaedd87727b7")
+			(uuid "cdac31a6-ac75-4bd3-a43d-b8718846a610")
 			(effects
 				(font
 					(size 1 1)
@@ -46719,7 +46719,7 @@
 			(at 0 1.75 90)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "4311e9d8-83af-4ec7-a14f-fe521677e947")
+			(uuid "6ac4f0fc-2729-407f-84f3-1c8d44348c99")
 			(effects
 				(font
 					(size 1 1)
@@ -46731,7 +46731,7 @@
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "248cd368-a3d1-4eed-8b2d-2b49917bc05a")
+			(uuid "13460073-8aa9-4a57-9b04-0b5625c143f7")
 			(effects
 				(font
 					(size 1 1)
@@ -46743,7 +46743,7 @@
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "4a6c0b63-5abe-45d2-9095-6925282c5f5b")
+			(uuid "7a213065-9f95-4765-8ae8-a6343a447d11")
 			(effects
 				(font
 					(size 1 1)
@@ -48852,7 +48852,7 @@
 	(footprint "PicoCNT:R_0402_1005Metric"
 		(layer "F.Cu")
 		(uuid "b17bc265-9660-4231-bb2b-27d73416b3b4")
-		(at 149.78 75.67)
+		(at 147.62 74.42)
 		(descr "Resistor SMD 0402 (1005 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "resistor")
 		(property "Reference" "R101"
@@ -49329,7 +49329,7 @@
 	(footprint "PicoCNT:TPS7A2030PDBVR"
 		(layer "F.Cu")
 		(uuid "b8bfdab8-1464-40fe-8ac1-1bdc028b62f3")
-		(at 134.83 79.851)
+		(at 128.62 77.18)
 		(descr "-40℃~+125℃@(Tj) 1 10uVrms 140mV@(300mA) 300mA 3V 6V 8.5uA 92dB@(1kHz) Fixed Over Current Protection、Short Circuit Protection、Thermal shutdown、Enable control、Input under-voltage protection、Output discharge、Built-in soft-start Positive SOT-23-5 Voltage Regulators - Linear, Low Drop Out (LDO) Regulators ROHS")
 		(tags "C963429 TPS7A2030PDBVR TSOT-23-5_L2.9-W1.6-P0.95-LS2.8-BR Texas Instruments")
 		(property "Reference" "U11"
@@ -49685,7 +49685,7 @@
 	(footprint "PicoCNT:C_0402_1005Metric"
 		(layer "F.Cu")
 		(uuid "b941b687-123f-4f6f-aa41-c22ddd5dffcf")
-		(at 145.83 78.26)
+		(at 142.27 76.21)
 		(descr "Capacitor SMD 0402 (1005 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "capacitor")
 		(property "Reference" "C29"
@@ -55402,7 +55402,7 @@
 	(footprint "PicoCNT:KH-PBJ-6508128"
 		(layer "F.Cu")
 		(uuid "d3c08998-ec60-40cb-9184-dfdb97095aa1")
-		(at 108.73 108.180001 -90)
+		(at 108.6 101.26 -90)
 		(descr "301 stainless steel L6.5*W0.8*H1.28 Mist tin after base coating - Shielding clip ROHS")
 		(tags "C19631112 KH-PBJ-6508128 SMD_L6.5-W0.8_PTC0703B Shenzhen Kinghelm Elec")
 		(property "Reference" "SH303"
@@ -55735,7 +55735,7 @@
 	(footprint "PicoCNT:PESD5V0C1BLS-Q"
 		(layer "F.Cu")
 		(uuid "d489ae17-8157-4b22-896d-712909292cb6")
-		(at 141.495001 75.78 180)
+		(at 139.335001 74.53 180)
 		(descr "SOD-882BD, DFN1006BD-2, body 1.0 x 0.6 x 0.47mm, pitch 0.65mm, https://assets.nexperia.com/documents/data-sheet/PESD5V0C1BLS-Q.pdf#page=8")
 		(tags "Diode SOD882BD DFN1006BD-2")
 		(property "Reference" "D3"
@@ -59016,7 +59016,7 @@
 	(footprint "PicoCNT:KH-PBJ-6508128"
 		(layer "F.Cu")
 		(uuid "e646f933-890f-4ade-9245-4f2f3dba5489")
-		(at 129.48 108.300001 -90)
+		(at 124.11 94.36 -90)
 		(descr "301 stainless steel L6.5*W0.8*H1.28 Mist tin after base coating - Shielding clip ROHS")
 		(tags "C19631112 KH-PBJ-6508128 SMD_L6.5-W0.8_PTC0703B Shenzhen Kinghelm Elec")
 		(property "Reference" "SH304"
@@ -59840,7 +59840,7 @@
 	(footprint "PicoCNT:PESD5V0C1BLS-Q"
 		(layer "F.Cu")
 		(uuid "ecbcdca7-0726-4546-92f8-321d3ab63667")
-		(at 117.355 75.530001 180)
+		(at 114.585 74.65004 180)
 		(descr "SOD-882BD, DFN1006BD-2, body 1.0 x 0.6 x 0.47mm, pitch 0.65mm, https://assets.nexperia.com/documents/data-sheet/PESD5V0C1BLS-Q.pdf#page=8")
 		(tags "Diode SOD882BD DFN1006BD-2")
 		(property "Reference" "D2"
