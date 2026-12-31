@@ -1437,7 +1437,7 @@
 	(footprint "PicoCNT:R_0402_1005Metric"
 		(layer "F.Cu")
 		(uuid "0435c5a2-a745-471f-a6db-7be96f1157a9")
-		(at 193.29 137.35)
+		(at 192.55 138.31)
 		(descr "Resistor SMD 0402 (1005 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "resistor")
 		(property "Reference" "R54"
@@ -19882,7 +19882,7 @@
 	(footprint "PicoCNT:R_0402_1005Metric"
 		(layer "F.Cu")
 		(uuid "480ed44f-a82a-435c-a375-43bb5741633f")
-		(at 193.29 138.47)
+		(at 192.55 139.43)
 		(descr "Resistor SMD 0402 (1005 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "resistor")
 		(property "Reference" "R3"
@@ -44247,7 +44247,7 @@
 	(footprint "PicoCNT:ZX-XH2_54-2PWT"
 		(layer "F.Cu")
 		(uuid "9bb38373-25e4-4f78-8d22-99fe74ef5841")
-		(at 161.34 135.21 -90)
+		(at 161.75 134.75 -90)
 		(descr "1x2P 间距:2.5mm 卧贴 系列:XH")
 		(tags "C7429671 CONN-SMD_2P-P2.54_MEGASTAR_ZX-XH2.54-2PWT Megastar(兆星) ZX-XH2.54-2PWT")
 		(property "Reference" "CN2"
@@ -64627,7 +64627,7 @@
 	(footprint "PicoCNT:XL-1615SURUGC"
 		(layer "F.Cu")
 		(uuid "f9b3631e-43fd-4d3b-a6e8-f28d872600c9")
-		(at 195.995 137.915 180)
+		(at 195.255 138.875 180)
 		(descr "-40℃~+85℃ 1.6mm x 1.5mm square LED 120° 180mcd、1.2cd 2.4V、3.4V 20mA 50mW、70mW 520nm~530nm、620nm~630nm 525nm、625nm Discrete Diode Red, Emerald Green Top-mount Water Clear SMD-4P,1.6x1.5mm LED Indication - Discrete ROHS")
 		(tags "C965839 LED-SMD_4P-L1.6-W1.5-TL-B XINGLIGHT XL-1615SURUGC")
 		(property "Reference" "LED2"
