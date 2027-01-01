@@ -13223,7 +13223,7 @@
 				)
 			)
 		)
-		(property "Value" "MCU_3V0"
+		(property "Value" "BKP_3V0"
 			(at 30.48 43.24 0)
 			(show_name no)
 			(do_not_autoplace no)

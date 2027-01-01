@@ -5614,7 +5614,7 @@
 			(size 0.56 0.62)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
-			(net "MCU_3V0")
+			(net "BKP_3V0")
 			(pintype "passive")
 			(uuid "08bea7ba-1529-4db5-9259-4c7b49ddff82")
 		)
@@ -16035,7 +16035,7 @@
 			(size 0.59 0.64)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
-			(net "/07  GNSS + DAC/GPS_V")
+			(net "BKP_3V0")
 			(pintype "passive")
 			(uuid "223c7e4c-7f8b-4e39-a4d4-6138f7cc0b64")
 		)
@@ -36655,7 +36655,7 @@
 			(size 1.6 0.3)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
-			(net "MCU_3V0")
+			(net "BKP_3V0")
 			(pinfunction "VBAT_6")
 			(pintype "power_in")
 			(uuid "49e44e71-10df-43aa-8684-785f3a379e9b")
@@ -64952,6 +64952,524 @@
 		)
 		(embedded_fonts no)
 		(model "${KICAD10_3DMODEL_DIR}/Connector_PinHeader_2.54mm.3dshapes/PinHeader_1x05_P2.54mm_Vertical.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
+	)
+	(footprint "PicoCNT:TPS7A2030PDBVR"
+		(layer "F.Cu")
+		(uuid "bfc79a24-3d00-4ef3-8c28-3a683d1d3ab4")
+		(at 174.2 129.4)
+		(descr "-40℃~+125℃@(Tj) 1 10uVrms 140mV@(300mA) 300mA 3V 6V 8.5uA 92dB@(1kHz) Fixed Over Current Protection、Short Circuit Protection、Thermal shutdown、Enable control、Input under-voltage protection、Output discharge、Built-in soft-start Positive SOT-23-5 Voltage Regulators - Linear, Low Drop Out (LDO) Regulators ROHS")
+		(tags "C963429 TPS7A2030PDBVR TSOT-23-5_L2.9-W1.6-P0.95-LS2.8-BR Texas Instruments")
+		(property "Reference" "U1203"
+			(at 0 -2.609 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "4662e785-cfe2-45eb-b9a5-b849a0113b72")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Value" "TPS7A2030PDBVR"
+			(at 0 2.609 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "9bb3ec04-801b-401f-89ec-c4e186849ee2")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2302221730_Texas-Instruments-TPS7A2030PDBVR_C963429.pdf"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "81e10ec6-a272-4f45-9a03-3f616a6a820b")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Description" "-40℃~+125℃@(Tj) 1 10uVrms 140mV@(300mA) 300mA 3V 6V 8.5uA 92dB@(1kHz) Fixed Over Current Protection、Short Circuit Protection、Thermal shutdown、Enable control、Input under-voltage protection、Output discharge、Built-in soft-start Positive SOT-23-5 Voltage Regulators - Linear, Low Drop Out (LDO) Regulators ROHS"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "5ccf6dff-e352-41e9-b280-61decccec3c6")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "LCSC" "C963429"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "71573d4e-8e12-4473-a628-c15436552265")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(path "/c1fa4d25-8291-591e-912e-cecdd5e1a383/1f8148d3-fa2a-4ff1-85c9-ab77e126b28d")
+		(sheetname "/12  Power/")
+		(sheetfile "Power.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2" "3" "5" "4")
+			)
+		)
+		(attr smd)
+		(duplicate_pad_numbers_are_jumpers no)
+		(fp_line
+			(start -0.966 0.433)
+			(end -0.966 -0.451)
+			(stroke
+				(width 0.254)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "1055ba65-a7e6-4fa2-afe8-ff71d826f29b")
+		)
+		(fp_line
+			(start -0.806 -1.609)
+			(end 0.794 -1.609)
+			(stroke
+				(width 0.254)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "e86867e0-95fa-4c0c-8e47-932c6490c304")
+		)
+		(fp_line
+			(start -0.766 1.609)
+			(end 0.774 1.609)
+			(stroke
+				(width 0.254)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "63edbf2d-7315-4c4a-b496-fd1d5745fa8c")
+		)
+		(fp_circle
+			(center 1.456 1.589)
+			(end 1.52 1.589)
+			(stroke
+				(width 0.254)
+				(type solid)
+			)
+			(fill yes)
+			(layer "F.SilkS")
+			(uuid "275ad141-3d53-48d9-8330-b8ff207f77f5")
+		)
+		(fp_rect
+			(start -2 -1.95)
+			(end 2 1.95)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(fill no)
+			(layer "F.CrtYd")
+			(uuid "09f1b43f-b949-44ba-b190-c67718274cff")
+		)
+		(fp_circle
+			(center 1.38 1.57988)
+			(end 1.505 1.57988)
+			(stroke
+				(width 0.25)
+				(type solid)
+			)
+			(fill yes)
+			(layer "F.Fab")
+			(uuid "47770530-6a9c-4bcd-93d5-1fe857e19ed6")
+		)
+		(pad "1" smd rect
+			(at 1.2 0.951)
+			(size 1 0.6)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(net "/12  Power/SYS_RAW")
+			(pinfunction "IN_1")
+			(pintype "power_in")
+			(uuid "3751f6b0-2ca3-4eaa-b4d7-2a2de0399295")
+		)
+		(pad "2" smd rect
+			(at 1.2 0.001)
+			(size 1 0.6)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(net "GND")
+			(pinfunction "GND_2")
+			(pintype "power_in")
+			(uuid "7ed15d2c-34b3-4eac-b555-dc34199a46ce")
+		)
+		(pad "3" smd rect
+			(at 1.2 -0.951)
+			(size 1 0.6)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(net "/12  Power/SYS_RAW")
+			(pinfunction "EN_3")
+			(pintype "input")
+			(uuid "ed96c6d7-9b41-4930-bfe1-439ddc8737e4")
+		)
+		(pad "4" smd rect
+			(at -1.2 -0.951 180)
+			(size 1 0.6)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(net "unconnected-(U1203-N{slash}C-Pad4)")
+			(pinfunction "N/C_4")
+			(pintype "no_connect")
+			(uuid "74c8c62a-9ca3-4798-b50a-28089d2449df")
+		)
+		(pad "5" smd rect
+			(at -1.2 0.949 180)
+			(size 1 0.6)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(net "BKP_3V0")
+			(pinfunction "OUT_5")
+			(pintype "power_out")
+			(uuid "5d884028-9512-4c5a-bfce-39e7b5812c77")
+		)
+		(embedded_fonts no)
+		(model "${KIPRJMOD}/PicoCNT.3dshapes/TPS7A2030PDBVR.step"
+			(offset
+				(xyz 0 0 -0.0508)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 -180)
+			)
+		)
+	)
+	(footprint "PicoCNT:C_0402_1005Metric"
+		(layer "F.Cu")
+		(uuid "9d674681-95d8-4091-a5db-3cbd6c3eab4e")
+		(at 176.85 129.85 90)
+		(descr "Capacitor SMD 0402 (1005 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
+		(tags "capacitor")
+		(property "Reference" "C1206"
+			(at 0 -1.679999 90)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "c6b801c0-b75d-4a63-b586-de5ee24d2c2d")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Value" "4u7"
+			(at 0 1.679999 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "81889200-1c88-4ccf-b6ae-7c0abf922018")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "50a9c9e3-98f3-47cb-b175-ccb4caeef6e5")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "306dd2bd-c17d-42e7-90bd-78c06a6187e5")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
+			(at 0 0 90)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "c7ba4369-d99d-4958-824b-08ffdd550223")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property ki_fp_filters "C_0402_1005Metric")
+		(path "/c1fa4d25-8291-591e-912e-cecdd5e1a383/25dcc245-1df0-4d86-b4e3-6cf85beb481b")
+		(sheetname "/12  Power/")
+		(sheetfile "Power.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
+		(attr smd)
+		(duplicate_pad_numbers_are_jumpers no)
+		(fp_line
+			(start -0.107836 -0.36)
+			(end 0.107836 -0.36)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "0ba593d8-9e05-4004-9a0f-1ce66f1d1562")
+		)
+		(fp_line
+			(start -0.107836 0.36)
+			(end 0.107836 0.36)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "0d29fba3-9bd2-4682-a640-3b7291a7b0b2")
+		)
+		(fp_rect
+			(start -0.91 -0.46)
+			(end 0.91 0.46)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(fill no)
+			(layer "F.CrtYd")
+			(uuid "5452e7ce-66ff-425d-a81b-d61db66a8407")
+		)
+		(fp_rect
+			(start -0.5 -0.25)
+			(end 0.5 0.25)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(fill no)
+			(layer "F.Fab")
+			(uuid "7c5f7530-6224-42e9-8a75-1e9f0a291dd5")
+		)
+		(fp_text user "${REFERENCE}"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(uuid "bf839171-c8b5-4538-9f5c-8cb630e6e75f")
+			(effects
+				(font
+					(size 0.25 0.25)
+					(thickness 0.04)
+				)
+			)
+		)
+		(pad "1" smd roundrect
+			(at -0.48 0 90)
+			(size 0.56 0.62)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(roundrect_rratio 0.25)
+			(net "/12  Power/SYS_RAW")
+			(pintype "passive")
+			(uuid "a106c64f-da9e-4b02-8fa1-a1d4c77797ea")
+		)
+		(pad "2" smd roundrect
+			(at 0.48 0 90)
+			(size 0.56 0.62)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(roundrect_rratio 0.25)
+			(net "GND")
+			(pintype "passive")
+			(uuid "ba14b4f3-484e-459d-9fa9-e718dc048bc0")
+		)
+		(embedded_fonts no)
+		(model "${KIPRJMOD}/PicoCNT.3dshapes/C_0402_1005Metric.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
+	)
+	(footprint "PicoCNT:C_0402_1005Metric"
+		(layer "F.Cu")
+		(uuid "8c96d78e-0ece-4b7a-aea8-2eea3a48d1c6")
+		(at 171.55 129.85 90)
+		(descr "Capacitor SMD 0402 (1005 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
+		(tags "capacitor")
+		(property "Reference" "C1207"
+			(at 0 -1.679999 90)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "f5c2ad95-a6fb-4086-b8f6-de88b64f8251")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Value" "4u7"
+			(at 0 1.679999 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "d1c89c57-eec8-4e9e-88a5-017847b6d3c8")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "7a572bdb-487e-4011-ad33-6a3f74c02222")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "41b27626-1e10-49fd-a776-c99a85857b69")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
+			(at 0 0 90)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "f8bf6708-ff92-4591-88b5-c5e9aea8392a")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property ki_fp_filters "C_0402_1005Metric")
+		(path "/c1fa4d25-8291-591e-912e-cecdd5e1a383/d40776f3-df8a-4e0c-b7b4-0ea7079ef548")
+		(sheetname "/12  Power/")
+		(sheetfile "Power.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
+		(attr smd)
+		(duplicate_pad_numbers_are_jumpers no)
+		(fp_line
+			(start -0.107836 -0.36)
+			(end 0.107836 -0.36)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "9bf8b686-2658-48c5-a8c0-1f586c1ee879")
+		)
+		(fp_line
+			(start -0.107836 0.36)
+			(end 0.107836 0.36)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "4b15db9f-9ef8-4d42-bcd8-d1b8b4825c68")
+		)
+		(fp_rect
+			(start -0.91 -0.46)
+			(end 0.91 0.46)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(fill no)
+			(layer "F.CrtYd")
+			(uuid "6d19c134-1cb1-4d47-913c-e0e0476f4db7")
+		)
+		(fp_rect
+			(start -0.5 -0.25)
+			(end 0.5 0.25)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(fill no)
+			(layer "F.Fab")
+			(uuid "f987b319-c3f0-40f7-8d9f-58b29e2eb45d")
+		)
+		(fp_text user "${REFERENCE}"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(uuid "e5e9ca6b-1b40-4eea-b74d-7d942d98db41")
+			(effects
+				(font
+					(size 0.25 0.25)
+					(thickness 0.04)
+				)
+			)
+		)
+		(pad "1" smd roundrect
+			(at -0.48 0 90)
+			(size 0.56 0.62)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(roundrect_rratio 0.25)
+			(net "BKP_3V0")
+			(pintype "passive")
+			(uuid "f76943cf-d35c-4bee-8bd6-0838cb6788c8")
+		)
+		(pad "2" smd roundrect
+			(at 0.48 0 90)
+			(size 0.56 0.62)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(roundrect_rratio 0.25)
+			(net "GND")
+			(pintype "passive")
+			(uuid "0b75577e-5213-4935-a466-241f83191779")
+		)
+		(embedded_fonts no)
+		(model "${KIPRJMOD}/PicoCNT.3dshapes/C_0402_1005Metric.step"
 			(offset
 				(xyz 0 0 0)
 			)

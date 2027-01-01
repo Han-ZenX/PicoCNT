@@ -2457,7 +2457,7 @@
 		)
 		(uuid "4e4f21cc-6ebe-51f7-a8d2-c580a559ac5d")
 	)
-	(text "L10 和 C604 滤波后供 U16.6，后备端不得直连锂电池。"
+	(text "BKP_3V0 经 L10、C604 滤波后供 U16.6，关机保持 RTC 与 SRAM。"
 		(exclude_from_sim no)
 		(at 19.05 260.35 0)
 		(effects
@@ -2592,7 +2592,7 @@
 		)
 		(uuid "9f7fbb75-6f04-52b7-aabc-3beabda00e4a")
 	)
-	(text "VBAT 与 VCC 同源，断电不保持。9 脚不用时悬空。"
+	(text "VBAT 由 U1203 常供电，VCC 随整机关断。9 脚悬空。"
 		(exclude_from_sim no)
 		(at 19.05 121.412 0)
 		(effects
@@ -3772,16 +3772,6 @@
 			(justify left bottom)
 		)
 		(uuid "69fefdbf-da18-58b1-8cef-d7252dc3a0b2")
-	)
-	(label "GPS_V"
-		(at 50.8 240.03 180)
-		(effects
-			(font
-				(size 1.04 1.04)
-			)
-			(justify right bottom)
-		)
-		(uuid "6e634b2c-3a28-58eb-ae8d-9e3cf2a36494")
 	)
 	(label "RFIN"
 		(at 205.74 76.2 0)
@@ -8986,6 +8976,80 @@
 			(project "PicoCNT_Rev1.0"
 				(path "/9fb9f14b-73f6-49f8-a5ef-606630fce0b8/b2eb30af-bb1b-5925-acc5-17f22177dc3f"
 					(reference "R601")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:VCC")
+		(at 50.8 240.03 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "e3775e60-c055-4b8c-9539-1737967b3f48")
+		(property "Reference" "#PWR0726"
+			(at 50.8 240.03 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "BKP_3V0"
+			(at 44.11 240.03 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 50.8 240.03 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 50.8 240.03 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 50.8 240.03 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "350dc87b-cd46-4ebe-833c-38c01843bc69")
+		)
+		(instances
+			(project "PicoCNT_Rev1.0"
+				(path "/9fb9f14b-73f6-49f8-a5ef-606630fce0b8/b2eb30af-bb1b-5925-acc5-17f22177dc3f"
+					(reference "#PWR0726")
 					(unit 1)
 				)
 			)
