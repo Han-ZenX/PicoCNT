@@ -234,6 +234,16 @@
 	)
 	(wire
 		(pts
+			(xy 149.86 45.72) (xy 185.42 45.72)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "150ef2a5-00f7-421e-9e18-5b5e8e427d3d")
+	)
+	(wire
+		(pts
 			(xy 298.45 17.78) (xy 298.45 27.94)
 		)
 		(stroke
@@ -771,6 +781,16 @@
 			(type default)
 		)
 		(uuid "6dc8217a-a3ea-524c-b44a-dc3e7e253d7b")
+	)
+	(wire
+		(pts
+			(xy 149.86 157.48) (xy 185.42 157.48)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6e6b34d9-496f-48d2-b280-d369dfd58ab2")
 	)
 	(wire
 		(pts
@@ -1972,6 +1992,16 @@
 		)
 		(uuid "49db39e3-a969-58e0-8b4f-4059ef6fe731")
 	)
+	(label "B_START"
+		(at 162.56 157.48 0)
+		(effects
+			(font
+				(size 1.524 1.524)
+			)
+			(justify left bottom)
+		)
+		(uuid "4db85119-dd19-45cf-ac75-d442f4c49018")
+	)
 	(label "SD_D0"
 		(at 156.21 264.16 0)
 		(effects
@@ -2242,7 +2272,7 @@
 		)
 		(uuid "8310d4f9-6c75-595b-90ac-92bad6f62882")
 	)
-	(label "B_SDO"
+	(label "B_COUNT"
 		(at 162.56 147.32 0)
 		(effects
 			(font
@@ -2652,7 +2682,7 @@
 		)
 		(uuid "d65cbf57-d540-53f9-a891-7f62a66540ac")
 	)
-	(label "A_SDO"
+	(label "A_COUNT"
 		(at 162.56 35.56 0)
 		(effects
 			(font
@@ -2771,6 +2801,16 @@
 			(justify left bottom)
 		)
 		(uuid "ef418ad2-a5ca-5dc0-9717-40ba91f4a3bb")
+	)
+	(label "A_START"
+		(at 162.56 45.72 0)
+		(effects
+			(font
+				(size 1.524 1.524)
+			)
+			(justify left bottom)
+		)
+		(uuid "f02cfb05-8bdc-41c3-b07f-08fd47e6c7e9")
 	)
 	(label "B_REF"
 		(at 137.16 127 90)
@@ -3780,7 +3820,7 @@
 				(justify right)
 			)
 		)
-		(pin "A_SDO" output
+		(pin "A_COUNT" output
 			(at 149.86 35.56 0)
 			(uuid "bf2adedb-c7ac-5001-8ae4-cebc6088c835")
 			(effects
@@ -3793,6 +3833,16 @@
 		(pin "A_CAP" output
 			(at 149.86 40.64 0)
 			(uuid "f88ce2ae-ff11-5ac9-8707-a6ddb1e793f6")
+			(effects
+				(font
+					(size 1.6 1.6)
+				)
+				(justify right)
+			)
+		)
+		(pin "A_START" output
+			(at 149.86 45.72 0)
+			(uuid "7662a73e-7457-45a0-892c-01390da78ec2")
 			(effects
 				(font
 					(size 1.6 1.6)
@@ -4294,7 +4344,7 @@
 				(justify left top)
 			)
 		)
-		(pin "A_SDO" input
+		(pin "A_COUNT" input
 			(at 185.42 35.56 180)
 			(uuid "e5d1a870-2238-507d-bc5b-73e6844728f5")
 			(effects
@@ -4307,6 +4357,16 @@
 		(pin "A_CAP" input
 			(at 185.42 40.64 180)
 			(uuid "74d3b583-52a0-5633-ae94-d461fadad107")
+			(effects
+				(font
+					(size 1.6 1.6)
+				)
+				(justify left)
+			)
+		)
+		(pin "A_START" input
+			(at 185.42 45.72 180)
+			(uuid "867f82b7-8ef5-4349-a9ce-c3f3dc46c0ff")
 			(effects
 				(font
 					(size 1.6 1.6)
@@ -4384,7 +4444,7 @@
 				(justify left)
 			)
 		)
-		(pin "B_SDO" input
+		(pin "B_COUNT" input
 			(at 185.42 147.32 180)
 			(uuid "03b09aa7-fc8e-54a1-9ce5-40392cd36dc4")
 			(effects
@@ -4397,6 +4457,16 @@
 		(pin "B_CAP" input
 			(at 185.42 152.4 180)
 			(uuid "5cfec716-f406-571e-8817-daf96d0b5c45")
+			(effects
+				(font
+					(size 1.6 1.6)
+				)
+				(justify left)
+			)
+		)
+		(pin "B_START" input
+			(at 185.42 157.48 180)
+			(uuid "a7941083-29b5-47e6-b805-65b85ef8161d")
 			(effects
 				(font
 					(size 1.6 1.6)
@@ -5040,7 +5110,7 @@
 				(justify right)
 			)
 		)
-		(pin "B_SDO" output
+		(pin "B_COUNT" output
 			(at 149.86 147.32 0)
 			(uuid "cb66388e-bf1e-5db8-a002-b2819c02790c")
 			(effects
@@ -5053,6 +5123,16 @@
 		(pin "B_CAP" output
 			(at 149.86 152.4 0)
 			(uuid "d5e57242-ab30-53ea-8222-abd7a87a087e")
+			(effects
+				(font
+					(size 1.6 1.6)
+				)
+				(justify right)
+			)
+		)
+		(pin "B_START" output
+			(at 149.86 157.48 0)
+			(uuid "5b4f36a9-e4f0-41e0-b165-8f371e369a04")
 			(effects
 				(font
 					(size 1.6 1.6)

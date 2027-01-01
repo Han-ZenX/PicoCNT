@@ -1868,7 +1868,7 @@
 		)
 		(uuid "e933579e-4054-5047-be62-9b7cfeb5e2a8")
 	)
-	(text "CLK1     经 TMP9 送 OUT1，脉冲模式改用 PA2。"
+	(text "CLK1     经 TMP9 送 OUT1，脉冲模式改用 PB14。"
 		(exclude_from_sim no)
 		(at 165.1 219.71 0)
 		(effects

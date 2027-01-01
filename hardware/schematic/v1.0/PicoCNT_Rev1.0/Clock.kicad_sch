@@ -2846,7 +2846,7 @@
 		)
 		(uuid "ef1c700d-785c-5207-9f1b-0c12d62e9120")
 	)
-	(text "默认 CLK1。脉冲和对齐秒脉冲由 PA2 输出。"
+	(text "默认 CLK1。脉冲和对齐秒脉冲由 PB14 输出。"
 		(exclude_from_sim no)
 		(at 294.64 191.77 0)
 		(effects

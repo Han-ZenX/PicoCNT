@@ -4084,7 +4084,7 @@
 		)
 		(uuid "4eabd2ca-c4d8-4678-a843-99debaf08e6e")
 	)
-	(text "TMR4 按 4.1379 MHz 粗计数，CH3 / CH4 捕获 A / B，软件扩展溢出。"
+	(text "TMR4 标称 240 MHz，CH3 / CH4 捕获 A / B 的 CAP，软件扩展溢出。"
 		(exclude_from_sim no)
 		(at 17.78 171.45 0)
 		(effects
@@ -4109,7 +4109,7 @@
 		)
 		(uuid "605f6cb4-e1a5-5c26-8192-1ad5982c0009")
 	)
-	(text "PA1 采 GPS_PPS，PA2 输出脉冲，PA3 选外参。PC13 控制 OUT_EN。"
+	(text "PA8 采 GPS_PPS，PB14 输出脉冲，PA10 选外参。PC13 控制 OUT_EN。"
 		(exclude_from_sim no)
 		(at 17.78 148.59 0)
 		(effects
@@ -4221,7 +4221,7 @@
 		)
 		(uuid "f1e7e301-4d28-565d-9902-5197489da17b")
 	)
-	(text "PA9 / PA10 接 U16，PB10 / PB11 接 5351A。PE2 请求 REF 输出。"
+	(text "PE0 / PE1 接 U16，PB10 / PB11 接 5351A。PE2 请求 REF 输出。"
 		(exclude_from_sim no)
 		(at 17.78 160.528 0)
 		(effects
@@ -4274,16 +4274,8 @@
 		(uuid "7a83e85f-5a4f-4a5d-b10c-2a66d0bdffda")
 	)
 	(no_connect
-		(at 66.04 48.26)
-		(uuid "9430831d-cfc4-40f8-a3b8-249431bd4427")
-	)
-	(no_connect
-		(at 130.81 114.3)
+		(at 130.81 76.2)
 		(uuid "bcc68087-4bea-407c-8caa-48dbc795f75a")
-	)
-	(no_connect
-		(at 63.5 48.26)
-		(uuid "ccddde1b-15ff-4d9f-819c-317e01de6262")
 	)
 	(bus_entry
 		(at 142.24 91.44)
@@ -5536,6 +5528,16 @@
 	)
 	(wire
 		(pts
+			(xy 66.04 48.26) (xy 66.04 45.72)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a6cdb97d-9474-4003-be90-accf5730018f")
+	)
+	(wire
+		(pts
 			(xy 46.99 60.96) (xy 44.45 60.96)
 		)
 		(stroke
@@ -5704,6 +5706,26 @@
 			(type default)
 		)
 		(uuid "c4f24cf1-4955-495f-a71d-3a51cfbf8274")
+	)
+	(wire
+		(pts
+			(xy 63.5 48.26) (xy 63.5 45.72)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c58dd05e-9ae7-4aee-bb8e-51045b57d641")
+	)
+	(wire
+		(pts
+			(xy 130.81 114.3) (xy 133.35 114.3)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c7b27cf4-0b93-4fec-b9e4-f2a62204dc94")
 	)
 	(wire
 		(pts
@@ -5944,16 +5966,6 @@
 			(type default)
 		)
 		(uuid "e7d67658-2545-4ed2-a86d-64596bbf4460")
-	)
-	(wire
-		(pts
-			(xy 130.81 76.2) (xy 133.35 76.2)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "e9cc80b3-ac29-4c52-afe1-f0dfba0f739e")
 	)
 	(wire
 		(pts
@@ -6718,6 +6730,17 @@
 		)
 		(uuid "57c79dbb-94fb-4045-9508-ef8dd6fa519c")
 	)
+	(hierarchical_label "PULSE"
+		(shape output)
+		(at 133.35 114.3 0)
+		(effects
+			(font
+				(size 1.02 1.02)
+			)
+			(justify left)
+		)
+		(uuid "5a0743e0-7414-4e71-b81c-d5969923cf12")
+	)
 	(hierarchical_label "CLK_SCL"
 		(shape output)
 		(at 111.76 132.08 270)
@@ -6751,7 +6774,7 @@
 		)
 		(uuid "619fed61-291f-4282-ad8c-97aec6ef4270")
 	)
-	(hierarchical_label "GPS_PPS"
+	(hierarchical_label "A_COUNT"
 		(shape input)
 		(at 44.45 116.84 180)
 		(effects
@@ -6795,8 +6818,8 @@
 		)
 		(uuid "7286c00e-c082-4b14-8ac9-ff62f9d81acf")
 	)
-	(hierarchical_label "PULSE"
-		(shape output)
+	(hierarchical_label "A_START"
+		(shape input)
 		(at 44.45 119.38 180)
 		(effects
 			(font
@@ -6817,7 +6840,7 @@
 		)
 		(uuid "74b3eb48-ca1d-4de5-a7ec-a6ae375c69df")
 	)
-	(hierarchical_label "A_SDO"
+	(hierarchical_label "GPS_PPS"
 		(shape input)
 		(at 133.35 78.74 0)
 		(effects
@@ -6849,17 +6872,6 @@
 			(justify left)
 		)
 		(uuid "7af085a3-db75-4b69-b1e3-1fc1db76e41d")
-	)
-	(hierarchical_label "GPS_RX"
-		(shape output)
-		(at 133.35 76.2 0)
-		(effects
-			(font
-				(size 1.02 1.02)
-			)
-			(justify left)
-		)
-		(uuid "7d7fe3c1-78eb-475b-8ddf-aecf0f12eb67")
 	)
 	(hierarchical_label "A_CS_N"
 		(shape output)
@@ -6993,8 +7005,8 @@
 		)
 		(uuid "c0f5b0dd-3abf-434e-8d81-c7c90f6650a3")
 	)
-	(hierarchical_label "EXT_SEL"
-		(shape output)
+	(hierarchical_label "B_START"
+		(shape input)
 		(at 58.42 132.08 270)
 		(effects
 			(font
@@ -7026,7 +7038,7 @@
 		)
 		(uuid "d279f26f-7de5-4ea2-8b32-649b367cdb1b")
 	)
-	(hierarchical_label "B_SDO"
+	(hierarchical_label "B_COUNT"
 		(shape input)
 		(at 44.45 114.3 180)
 		(effects
@@ -7127,6 +7139,28 @@
 	)
 	(hierarchical_label "GPS_TX"
 		(shape input)
+		(at 66.04 45.72 90)
+		(effects
+			(font
+				(size 1.02 1.02)
+			)
+			(justify left)
+		)
+		(uuid "f6eb2d7c-12f3-4bab-adc6-1501c61abfee")
+	)
+	(hierarchical_label "GPS_RX"
+		(shape output)
+		(at 63.5 45.72 90)
+		(effects
+			(font
+				(size 1.02 1.02)
+			)
+			(justify left)
+		)
+		(uuid "f9eeb9a4-0d2d-4540-bd80-c1e81589796f")
+	)
+	(hierarchical_label "EXT_SEL"
+		(shape output)
 		(at 133.35 73.66 0)
 		(effects
 			(font

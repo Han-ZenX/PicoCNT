@@ -2421,7 +2421,7 @@
 		)
 		(uuid "3675997e-b577-54a4-a9c1-5d2abc284f72")
 	)
-	(text "PA1 用 TMR5_CH2 捕获 PPS，供时基校准。"
+	(text "PA8 用 TMR1_CH1 捕获 PPS，供时基校准。"
 		(exclude_from_sim no)
 		(at 165.1 233.68 0)
 		(effects
@@ -2617,7 +2617,7 @@
 		)
 		(uuid "b890b33e-8bb5-54ad-b03c-684118d751ee")
 	)
-	(text "GPS_TX → PA10，GPS_RX ← PA9。GPS_PPS 送 PA1 与两路 CPLD。"
+	(text "GPS_TX → PE0，GPS_RX ← PE1。GPS_PPS 送 PA8 与两路 CPLD。"
 		(exclude_from_sim no)
 		(at 19.05 115.57 0)
 		(effects
