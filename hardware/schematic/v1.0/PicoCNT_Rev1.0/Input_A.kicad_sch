@@ -3277,7 +3277,7 @@
 		)
 		(uuid "ad3cca22-3096-5052-ba98-5d810ac97f88")
 	)
-	(text "→ U21.1   /   反相边沿"
+	(text "→ U21.6   /   反相边沿"
 		(exclude_from_sim no)
 		(at 309.88 83.82 0)
 		(effects

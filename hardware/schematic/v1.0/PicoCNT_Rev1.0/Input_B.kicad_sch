@@ -2835,7 +2835,7 @@
 		)
 		(uuid "b57e19cd-9b67-5cc7-a322-1a47fc60eea6")
 	)
-	(text "→ U24.1   /   反相边沿"
+	(text "→ U24.6   /   反相边沿"
 		(exclude_from_sim no)
 		(at 309.88 83.82 0)
 		(effects
@@ -2859,7 +2859,7 @@
 		)
 		(uuid "ba40b1e8-0641-5519-9cfa-f5d26107a3a5")
 	)
-	(text "A_EDGE  →  U21.1     B_EDGE  →  U24.1     A_RF_DIV  →  U21.7"
+	(text "A_EDGE  →  U21.6     B_EDGE  →  U24.6     A_RF_DIV  →  U21.7"
 		(exclude_from_sim no)
 		(at 210.82 337.82 0)
 		(effects

@@ -2862,7 +2862,7 @@
 		)
 		(uuid "e4a7e7ad-eca7-54e6-b242-f218b6b35f7b")
 	)
-	(text "CLK2 → 6 脚，CLK1 → 2 脚。10 脚接 PPS，13 脚监视外参，见第 7–9 页。"
+	(text "CLK2 → 1 脚，CLK1 → 2 脚。10 脚接 PPS，13 脚监视外参，见第 7–9 页。"
 		(exclude_from_sim no)
 		(at 252.73 67.564 0)
 		(effects
@@ -4530,7 +4530,7 @@
 	)
 	(hierarchical_label "RF_REF"
 		(shape input)
-		(at 38.1 62.23 180)
+		(at 38.1 49.53 180)
 		(effects
 			(font
 				(size 1.04 1.04)
@@ -4750,7 +4750,7 @@
 	)
 	(hierarchical_label "B_EDGE"
 		(shape input)
-		(at 38.1 49.53 180)
+		(at 38.1 62.23 180)
 		(effects
 			(font
 				(size 1.04 1.04)
