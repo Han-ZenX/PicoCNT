@@ -4517,7 +4517,7 @@
 	(footprint "PicoCNT:L_0402_1005Metric"
 		(layer "F.Cu")
 		(uuid "0fc4bdf0-a5f6-4ba4-a1e4-b93de294be8d")
-		(at 168.092597 83.016471)
+		(at 168.492597 77.599515)
 		(descr "Inductor SMD 0402 (1005 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: http://www.tortai-tech.com/upload/download/2011102023233369053.pdf)")
 		(tags "inductor")
 		(property "Reference" "L3"
@@ -14822,7 +14822,7 @@
 	(footprint "PicoCNT:R_0402_1005Metric"
 		(layer "F.Cu")
 		(uuid "33568ddf-fce8-40b7-9041-4901c6c4f55f")
-		(at 177.4 108.2)
+		(at 177.15 108.21)
 		(descr "Resistor SMD 0402 (1005 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "resistor")
 		(property "Reference" "R801"
@@ -15302,7 +15302,7 @@
 	(footprint "PicoCNT:C_0402_1005Metric"
 		(layer "F.Cu")
 		(uuid "35272e36-0b6c-42b4-9a77-7b78156b3102")
-		(at 164.46 94.55)
+		(at 164.86 89.133044)
 		(descr "Capacitor SMD 0402 (1005 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "capacitor")
 		(property "Reference" "C47"
@@ -23708,7 +23708,7 @@
 	(footprint "PicoCNT:TP_1mm"
 		(layer "F.Cu")
 		(uuid "575ae1ff-d10c-4530-9dd3-bf063f1bf821")
-		(at 170 90.8)
+		(at 171.25 87.16)
 		(descr "SMD pad as test Point, diameter 1.0mm")
 		(tags "test point SMD pad")
 		(property "Reference" "TP901"
@@ -29712,7 +29712,7 @@
 	(footprint "PicoCNT:R_0402_1005Metric"
 		(layer "F.Cu")
 		(uuid "66e5c751-2a01-4134-ae33-c312fa8f847e")
-		(at 161.04 94.82)
+		(at 161.44 89.403044)
 		(descr "Resistor SMD 0402 (1005 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "resistor")
 		(property "Reference" "R602"
@@ -29872,7 +29872,7 @@
 	(footprint "PicoCNT:C_0402_1005Metric"
 		(layer "F.Cu")
 		(uuid "68229e96-f86c-45b4-b318-ab81f81c657f")
-		(at 134.17 106.61 -90)
+		(at 132.07 106.02 -90)
 		(descr "Capacitor SMD 0402 (1005 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "capacitor")
 		(property "Reference" "C302"
@@ -30032,7 +30032,7 @@
 	(footprint "PicoCNT:C_0402_1005Metric"
 		(layer "F.Cu")
 		(uuid "6873006c-1ac9-47dc-9ff2-45a16c3aac0a")
-		(at 166.51 95.91)
+		(at 166.91 90.493044)
 		(descr "Capacitor SMD 0402 (1005 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "capacitor")
 		(property "Reference" "C52"
@@ -40713,7 +40713,7 @@
 	(footprint "PicoCNT:L_0402_1005Metric"
 		(layer "F.Cu")
 		(uuid "8e13aece-5d4a-4bf8-91ae-7dc3b1141f01")
-		(at 161.5 81)
+		(at 161.9 75.583044)
 		(descr "Inductor SMD 0402 (1005 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: http://www.tortai-tech.com/upload/download/2011102023233369053.pdf)")
 		(tags "inductor")
 		(property "Reference" "L17"
@@ -42697,7 +42697,7 @@
 	(footprint "PicoCNT:C_0402_1005Metric"
 		(layer "F.Cu")
 		(uuid "98259067-7af5-47b7-a6cf-327c29a30466")
-		(at 166.6 94.54)
+		(at 167 89.123044)
 		(descr "Capacitor SMD 0402 (1005 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "capacitor")
 		(property "Reference" "C64"
@@ -44014,7 +44014,7 @@
 	(footprint "PicoCNT:C_0402_1005Metric"
 		(layer "F.Cu")
 		(uuid "9e0e5b89-74d0-4d3c-8eb0-705bdaf5abba")
-		(at 164 81 90)
+		(at 164.4 75.583044 90)
 		(descr "Capacitor SMD 0402 (1005 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "capacitor")
 		(property "Reference" "TMP8"
@@ -46334,7 +46334,7 @@
 	(footprint "PicoCNT:C_0402_1005Metric"
 		(layer "F.Cu")
 		(uuid "a894072a-3d3b-4028-aa0f-4c5d29c16e73")
-		(at 126.82 108.63 -90)
+		(at 126.48 106.21 -90)
 		(descr "Capacitor SMD 0402 (1005 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "capacitor")
 		(property "Reference" "C301"
@@ -51160,7 +51160,7 @@
 	(footprint "PicoCNT:R_0402_1005Metric"
 		(layer "F.Cu")
 		(uuid "c2c84a01-fa8b-4c0e-9d64-9e2f95dcd706")
-		(at 159.54 95 -90)
+		(at 159.94 89.583044 -90)
 		(descr "Resistor SMD 0402 (1005 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "resistor")
 		(property "Reference" "R601"
@@ -58663,7 +58663,7 @@
 	(footprint "PicoCNT:TPS7A2030PDBVR"
 		(layer "F.Cu")
 		(uuid "e8dd7d61-edbf-434a-bf84-cdbc10fe8339")
-		(at 130.939999 108.589 180)
+		(at 129.5 106.3 180)
 		(descr "-40℃~+125℃@(Tj) 1 10uVrms 140mV@(300mA) 300mA 3V 6V 8.5uA 92dB@(1kHz) Fixed Over Current Protection、Short Circuit Protection、Thermal shutdown、Enable control、Input under-voltage protection、Output discharge、Built-in soft-start Positive SOT-23-5 Voltage Regulators - Linear, Low Drop Out (LDO) Regulators ROHS")
 		(tags "C963429 TPS7A2030PDBVR TSOT-23-5_L2.9-W1.6-P0.95-LS2.8-BR Texas Instruments")
 		(property "Reference" "U301"
@@ -63842,7 +63842,7 @@
 	(footprint "PicoCNT:ATGM336H-5N31"
 		(layer "F.Cu")
 		(uuid "fb989842-72db-4f4c-8755-dfaa89a06096")
-		(at 160.660157 87.958529 180)
+		(at 161.060157 82.541573 180)
 		(descr "-148dBm -40℃~+85℃ 2.5m 2.7V~3.6V 25mA@3.3V 35s GPS、BDS UART、I2C SMD,10.1x9.7mm GNSS Modules ROHS")
 		(tags "ATGM336H-5N31 C90770 GPSM-SMD_ATGM336H-TR ZHONGKEWEI")
 		(property "Reference" "U16"
