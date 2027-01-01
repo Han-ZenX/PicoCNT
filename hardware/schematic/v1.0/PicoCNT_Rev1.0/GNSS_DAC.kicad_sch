@@ -3793,16 +3793,6 @@
 		)
 		(uuid "76311079-b48a-513a-af18-b204ec2f4498")
 	)
-	(label "XO_EN"
-		(at 354.33 80.01 90)
-		(effects
-			(font
-				(size 1.04 1.04)
-			)
-			(justify left bottom)
-		)
-		(uuid "7b01941c-2375-5506-a030-75d9bb96cb05")
-	)
 	(label "RF_BIAS"
 		(at 82.55 63.5 0)
 		(effects
@@ -4059,6 +4049,17 @@
 			(justify left)
 		)
 		(uuid "62b88fe8-efec-5721-8390-7f146a7d0b67")
+	)
+	(hierarchical_label "XO_EN"
+		(shape output)
+		(at 354.33 80.01 90)
+		(effects
+			(font
+				(size 1.04 1.04)
+			)
+			(justify left)
+		)
+		(uuid "7b01941c-2375-5506-a030-75d9bb96cb05")
 	)
 	(hierarchical_label "A_DAC"
 		(shape output)

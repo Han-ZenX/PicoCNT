@@ -4220,16 +4220,6 @@
 		)
 		(uuid "7f0bf73d-5fc6-44e2-9bee-44e49bdd1278")
 	)
-	(label "LCD_CS_N"
-		(at 26.67 88.9 0)
-		(effects
-			(font
-				(size 1.06 1.06)
-			)
-			(justify left bottom)
-		)
-		(uuid "92b90204-81aa-4279-af57-1067d1b2f5fb")
-	)
 	(label "XMC_D8"
 		(at 57.15 109.22 0)
 		(effects
@@ -4309,16 +4299,6 @@
 			(justify left bottom)
 		)
 		(uuid "d25084b2-d6d1-4330-af36-1197c7cfb71d")
-	)
-	(label "TP_INT"
-		(at 259.08 55.88 180)
-		(effects
-			(font
-				(size 1.06 1.06)
-			)
-			(justify right bottom)
-		)
-		(uuid "d329a3f4-9a8f-487c-b074-eedd5aa029af")
 	)
 	(label "LCD_3V0"
 		(at 60.96 78.74 180)
@@ -4432,6 +4412,17 @@
 		)
 		(uuid "7f189daa-1f81-4676-83fb-f38b60e9fc6b")
 	)
+	(hierarchical_label "LCD_CS_N"
+		(shape input)
+		(at 26.67 88.9 0)
+		(effects
+			(font
+				(size 1.06 1.06)
+			)
+			(justify left)
+		)
+		(uuid "92b90204-81aa-4279-af57-1067d1b2f5fb")
+	)
 	(hierarchical_label "TP_INT"
 		(shape output)
 		(at 220.98 50.8 180)
@@ -4486,6 +4477,17 @@
 			(justify right)
 		)
 		(uuid "c5601748-13c3-442d-baeb-4626338c8770")
+	)
+	(hierarchical_label "TP_INT"
+		(shape output)
+		(at 259.08 55.88 180)
+		(effects
+			(font
+				(size 1.06 1.06)
+			)
+			(justify right)
+		)
+		(uuid "d329a3f4-9a8f-487c-b074-eedd5aa029af")
 	)
 	(hierarchical_label "LCD_RD_N"
 		(shape input)

@@ -2911,26 +2911,6 @@
 		)
 		(uuid "ff42cb7d-006e-4dd2-b6e8-ce3b3f5351b2")
 	)
-	(label "USB_DM"
-		(at 231.14 64.77 0)
-		(effects
-			(font
-				(size 1 1)
-			)
-			(justify left bottom)
-		)
-		(uuid "225ff3a0-684a-4d77-84af-eaa788a952fd")
-	)
-	(label "USB_DP"
-		(at 231.14 62.23 0)
-		(effects
-			(font
-				(size 1 1)
-			)
-			(justify left bottom)
-		)
-		(uuid "4b0488ee-c154-4e74-9a2b-521418a2edca")
-	)
 	(label "VBUS"
 		(at 231.14 57.15 0)
 		(effects
@@ -2961,16 +2941,6 @@
 		)
 		(uuid "a5388a30-fc62-4c3d-97be-e039adfefe1b")
 	)
-	(label "USB_DM"
-		(at 231.14 74.93 0)
-		(effects
-			(font
-				(size 1 1)
-			)
-			(justify left bottom)
-		)
-		(uuid "c5950eaf-1a5f-47e0-9b9f-06060c469238")
-	)
 	(label "CC1"
 		(at 231.14 59.69 0)
 		(effects
@@ -2991,16 +2961,6 @@
 		)
 		(uuid "ccf86ace-3812-4a09-9425-6a946037fdf0")
 	)
-	(label "USB_DM"
-		(at 200.66 83.82 0)
-		(effects
-			(font
-				(size 1 1)
-			)
-			(justify left bottom)
-		)
-		(uuid "e6b6de47-af75-4c62-bb0b-8d591b4d262c")
-	)
 	(label "CC2"
 		(at 200.66 127 0)
 		(effects
@@ -3010,26 +2970,6 @@
 			(justify left bottom)
 		)
 		(uuid "f0bd2e0c-9be8-4d0c-9f8b-5923365a1c7f")
-	)
-	(label "USB_DP"
-		(at 167.64 83.82 180)
-		(effects
-			(font
-				(size 1 1)
-			)
-			(justify right bottom)
-		)
-		(uuid "f486d3de-d69c-46de-80ac-d848a66b7fcb")
-	)
-	(label "USB_DP"
-		(at 231.14 72.39 0)
-		(effects
-			(font
-				(size 1 1)
-			)
-			(justify left bottom)
-		)
-		(uuid "fb518301-b02d-40f0-a3bd-5e5daf7415b2")
 	)
 	(hierarchical_label "SD_D3"
 		(shape bidirectional)
@@ -3053,6 +2993,28 @@
 		)
 		(uuid "1ebb5ec3-a7d1-4c57-ab81-181d359ee251")
 	)
+	(hierarchical_label "USB_DM"
+		(shape bidirectional)
+		(at 231.14 64.77 0)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify left)
+		)
+		(uuid "225ff3a0-684a-4d77-84af-eaa788a952fd")
+	)
+	(hierarchical_label "USB_DP"
+		(shape bidirectional)
+		(at 231.14 62.23 0)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify left)
+		)
+		(uuid "4b0488ee-c154-4e74-9a2b-521418a2edca")
+	)
 	(hierarchical_label "SD_D2"
 		(shape bidirectional)
 		(at 33.02 64.77 180)
@@ -3074,6 +3036,17 @@
 			(justify right)
 		)
 		(uuid "ad9c86c8-9d7e-47e1-9089-4b44913c1235")
+	)
+	(hierarchical_label "USB_DM"
+		(shape bidirectional)
+		(at 231.14 74.93 0)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify left)
+		)
+		(uuid "c5950eaf-1a5f-47e0-9b9f-06060c469238")
 	)
 	(hierarchical_label "SD_D0"
 		(shape bidirectional)
@@ -3099,6 +3072,17 @@
 	)
 	(hierarchical_label "USB_DM"
 		(shape bidirectional)
+		(at 200.66 83.82 0)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify left)
+		)
+		(uuid "e6b6de47-af75-4c62-bb0b-8d591b4d262c")
+	)
+	(hierarchical_label "USB_DM"
+		(shape bidirectional)
 		(at 214.63 83.82 0)
 		(effects
 			(font
@@ -3107,6 +3091,17 @@
 			(justify left)
 		)
 		(uuid "e9bd53b2-4083-438d-b1f4-9c603a0a9ed6")
+	)
+	(hierarchical_label "USB_DP"
+		(shape bidirectional)
+		(at 167.64 83.82 180)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify right)
+		)
+		(uuid "f486d3de-d69c-46de-80ac-d848a66b7fcb")
 	)
 	(hierarchical_label "SD_CMD"
 		(shape bidirectional)
@@ -3118,6 +3113,17 @@
 			(justify right)
 		)
 		(uuid "fa897ea5-42d5-4f34-95dd-e0573bd56698")
+	)
+	(hierarchical_label "USB_DP"
+		(shape bidirectional)
+		(at 231.14 72.39 0)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify left)
+		)
+		(uuid "fb518301-b02d-40f0-a3bd-5e5daf7415b2")
 	)
 	(symbol
 		(lib_id "power:GND")

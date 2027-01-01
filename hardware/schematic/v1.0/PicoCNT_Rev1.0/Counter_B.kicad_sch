@@ -4316,26 +4316,6 @@
 		)
 		(uuid "35a5e6a5-a71c-597d-b8d0-61c4d534caad")
 	)
-	(label "B_CFG_N"
-		(at 111.76 227.33 270)
-		(effects
-			(font
-				(size 1.04 1.04)
-			)
-			(justify right bottom)
-		)
-		(uuid "3a7b95ac-9d52-57bf-a67a-dbdd2ba21ef0")
-	)
-	(label "J_TMS"
-		(at 236.22 227.33 270)
-		(effects
-			(font
-				(size 1.04 1.04)
-			)
-			(justify right bottom)
-		)
-		(uuid "43039275-432f-50a2-8941-c1b4781595ec")
-	)
 	(label "B_CORE"
 		(at 99.06 83.82 0)
 		(effects
@@ -4346,36 +4326,6 @@
 		)
 		(uuid "463aea1e-86dd-5f31-8922-f6680a519845")
 	)
-	(label "B_CS_N"
-		(at 85.09 227.33 270)
-		(effects
-			(font
-				(size 1.04 1.04)
-			)
-			(justify right bottom)
-		)
-		(uuid "52641a46-be38-57a1-af98-ea87fd867b75")
-	)
-	(label "B_INT_N"
-		(at 138.43 227.33 270)
-		(effects
-			(font
-				(size 1.04 1.04)
-			)
-			(justify right bottom)
-		)
-		(uuid "6e94fc79-143f-5fc8-9c5e-f431101c8049")
-	)
-	(label "B_EN"
-		(at 31.75 214.63 90)
-		(effects
-			(font
-				(size 1.04 1.04)
-			)
-			(justify left bottom)
-		)
-		(uuid "7542ccd7-c413-5a2b-bb17-7cff01fa36c8")
-	)
 	(label "B_CORE"
 		(at 250.19 137.16 0)
 		(effects
@@ -4385,16 +4335,6 @@
 			(justify left bottom)
 		)
 		(uuid "7b0a8661-3462-556d-b64d-8e04f3e4334d")
-	)
-	(label "SPI3_SCK"
-		(at 185.42 60.96 0)
-		(effects
-			(font
-				(size 1.04 1.04)
-			)
-			(justify left bottom)
-		)
-		(uuid "9974b3a3-97b4-5471-9cdd-982d812da32a")
 	)
 	(label "B_START"
 		(at 132.08 60.96 0)
@@ -4426,36 +4366,6 @@
 		)
 		(uuid "b1b30db1-4af3-55bd-9fc6-ed046c508df5")
 	)
-	(label "B_EN"
-		(at 86.36 86.36 0)
-		(effects
-			(font
-				(size 1.04 1.04)
-			)
-			(justify left bottom)
-		)
-		(uuid "baa6353a-2c5a-4131-a64a-a222bc0b1e71")
-	)
-	(label "B_ARM"
-		(at 58.42 214.63 90)
-		(effects
-			(font
-				(size 1.04 1.04)
-			)
-			(justify left bottom)
-		)
-		(uuid "c7436502-8572-5f8d-be83-37b9b92164e2")
-	)
-	(label "J_TCK"
-		(at 292.1 214.63 90)
-		(effects
-			(font
-				(size 1.04 1.04)
-			)
-			(justify left bottom)
-		)
-		(uuid "ccf20209-3aee-5129-8097-c85cb62b048f")
-	)
 	(label "B_TRIGG"
 		(at 139.7 58.42 180)
 		(effects
@@ -4466,16 +4376,6 @@
 		)
 		(uuid "d603d53a-f0ad-5ba2-b7c3-84576132ded9")
 	)
-	(label "SPI3_MOSI"
-		(at 185.42 66.04 0)
-		(effects
-			(font
-				(size 1.04 1.04)
-			)
-			(justify left bottom)
-		)
-		(uuid "d7a4cf7a-4edd-540b-905f-377a8ebd58f9")
-	)
 	(label "B_STOP"
 		(at 132.08 63.5 0)
 		(effects
@@ -4485,16 +4385,6 @@
 			(justify left bottom)
 		)
 		(uuid "ea618d72-ebe3-5f5f-8fa2-3ae7f8a988f4")
-	)
-	(label "B_REF"
-		(at 152.4 66.04 180)
-		(effects
-			(font
-				(size 1.04 1.04)
-			)
-			(justify right bottom)
-		)
-		(uuid "f15c1528-80b2-5431-aff5-91d72a19ca09")
 	)
 	(label "B_VDD"
 		(at 250.19 166.37 0)
@@ -4561,6 +4451,17 @@
 		)
 		(uuid "3642d84b-e9ce-4d58-8006-f369d7e6400b")
 	)
+	(hierarchical_label "B_CFG_N"
+		(shape input)
+		(at 111.76 227.33 270)
+		(effects
+			(font
+				(size 1.04 1.04)
+			)
+			(justify right)
+		)
+		(uuid "3a7b95ac-9d52-57bf-a67a-dbdd2ba21ef0")
+	)
 	(hierarchical_label "J_TDI"
 		(shape passive)
 		(at 264.16 227.33 270)
@@ -4571,6 +4472,17 @@
 			(justify right)
 		)
 		(uuid "3b319b50-ffd7-590e-84ab-634b92f914e3")
+	)
+	(hierarchical_label "J_TMS"
+		(shape input)
+		(at 236.22 227.33 270)
+		(effects
+			(font
+				(size 1.04 1.04)
+			)
+			(justify right)
+		)
+		(uuid "43039275-432f-50a2-8941-c1b4781595ec")
 	)
 	(hierarchical_label "B_CS_N"
 		(shape input)
@@ -4605,6 +4517,17 @@
 		)
 		(uuid "4bc60c0c-0602-504d-8c0b-e7f496b0e1de")
 	)
+	(hierarchical_label "B_CS_N"
+		(shape input)
+		(at 85.09 227.33 270)
+		(effects
+			(font
+				(size 1.04 1.04)
+			)
+			(justify right)
+		)
+		(uuid "52641a46-be38-57a1-af98-ea87fd867b75")
+	)
 	(hierarchical_label "RF_REF"
 		(shape input)
 		(at 38.1 62.23 180)
@@ -4626,6 +4549,28 @@
 			(justify right)
 		)
 		(uuid "6e414686-ddf8-5626-a340-cf6fbb82841d")
+	)
+	(hierarchical_label "B_INT_N"
+		(shape output)
+		(at 138.43 227.33 270)
+		(effects
+			(font
+				(size 1.04 1.04)
+			)
+			(justify right)
+		)
+		(uuid "6e94fc79-143f-5fc8-9c5e-f431101c8049")
+	)
+	(hierarchical_label "B_EN"
+		(shape input)
+		(at 31.75 214.63 90)
+		(effects
+			(font
+				(size 1.04 1.04)
+			)
+			(justify left)
+		)
+		(uuid "7542ccd7-c413-5a2b-bb17-7cff01fa36c8")
 	)
 	(hierarchical_label "B_REF"
 		(shape input)
@@ -4682,6 +4627,17 @@
 		)
 		(uuid "9470f76a-4be8-5f7b-88db-2399a410adc2")
 	)
+	(hierarchical_label "SPI3_SCK"
+		(shape input)
+		(at 185.42 60.96 0)
+		(effects
+			(font
+				(size 1.04 1.04)
+			)
+			(justify left)
+		)
+		(uuid "9974b3a3-97b4-5471-9cdd-982d812da32a")
+	)
 	(hierarchical_label "OUT_SRC"
 		(shape input)
 		(at 38.1 52.07 180)
@@ -4715,6 +4671,17 @@
 		)
 		(uuid "b992aef8-8c50-5309-a4e1-372cc8d2ac08")
 	)
+	(hierarchical_label "B_EN"
+		(shape input)
+		(at 86.36 86.36 0)
+		(effects
+			(font
+				(size 1.04 1.04)
+			)
+			(justify left)
+		)
+		(uuid "baa6353a-2c5a-4131-a64a-a222bc0b1e71")
+	)
 	(hierarchical_label "B_INT_N"
 		(shape output)
 		(at 185.42 71.12 0)
@@ -4737,6 +4704,39 @@
 		)
 		(uuid "bf794fe6-d5c1-5163-b08d-0cc847685eeb")
 	)
+	(hierarchical_label "B_ARM"
+		(shape input)
+		(at 58.42 214.63 90)
+		(effects
+			(font
+				(size 1.04 1.04)
+			)
+			(justify left)
+		)
+		(uuid "c7436502-8572-5f8d-be83-37b9b92164e2")
+	)
+	(hierarchical_label "J_TCK"
+		(shape input)
+		(at 292.1 214.63 90)
+		(effects
+			(font
+				(size 1.04 1.04)
+			)
+			(justify left)
+		)
+		(uuid "ccf20209-3aee-5129-8097-c85cb62b048f")
+	)
+	(hierarchical_label "SPI3_MOSI"
+		(shape input)
+		(at 185.42 66.04 0)
+		(effects
+			(font
+				(size 1.04 1.04)
+			)
+			(justify left)
+		)
+		(uuid "d7a4cf7a-4edd-540b-905f-377a8ebd58f9")
+	)
 	(hierarchical_label "B_TERM"
 		(shape output)
 		(at 38.1 90.17 180)
@@ -4758,6 +4758,17 @@
 			(justify right)
 		)
 		(uuid "ee4708c8-4f16-4310-bb2d-654a8d5c4984")
+	)
+	(hierarchical_label "B_REF"
+		(shape input)
+		(at 152.4 66.04 180)
+		(effects
+			(font
+				(size 1.04 1.04)
+			)
+			(justify right)
+		)
+		(uuid "f15c1528-80b2-5431-aff5-91d72a19ca09")
 	)
 	(hierarchical_label "B_CAP"
 		(shape output)

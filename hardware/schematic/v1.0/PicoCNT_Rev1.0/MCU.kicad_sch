@@ -6077,16 +6077,6 @@
 		)
 		(uuid "0d814382-e202-43cc-bbcc-1908af8ed4db")
 	)
-	(label "LCD_WR_N"
-		(at 162.56 59.69 180)
-		(effects
-			(font
-				(size 1 1)
-			)
-			(justify right bottom)
-		)
-		(uuid "15c66d74-d1a5-47ed-92ba-69f7278552f5")
-	)
 	(label "XMC_D8"
 		(at 99.06 130.81 270)
 		(effects
@@ -6106,16 +6096,6 @@
 			(justify right bottom)
 		)
 		(uuid "1b8a8148-4695-4417-8b0e-7d0fa4e1d11a")
-	)
-	(label "BL_PWM"
-		(at 271.78 143.51 90)
-		(effects
-			(font
-				(size 0.95 0.95)
-			)
-			(justify left bottom)
-		)
-		(uuid "1ca39eab-b980-4c80-b170-fa30bec0a1ce")
 	)
 	(label "SWCLK"
 		(at 119.38 45.72 90)
@@ -6540,6 +6520,17 @@
 		)
 		(uuid "14192524-de7a-485d-913f-4a4da4c64f0f")
 	)
+	(hierarchical_label "LCD_WR_N"
+		(shape output)
+		(at 162.56 59.69 180)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify right)
+		)
+		(uuid "15c66d74-d1a5-47ed-92ba-69f7278552f5")
+	)
 	(hierarchical_label "SPI3_SCK"
 		(shape output)
 		(at 86.36 45.72 90)
@@ -6561,6 +6552,17 @@
 			(justify left)
 		)
 		(uuid "1782e944-ee01-4238-baef-4704e2985110")
+	)
+	(hierarchical_label "BL_PWM"
+		(shape output)
+		(at 271.78 143.51 90)
+		(effects
+			(font
+				(size 0.95 0.95)
+			)
+			(justify left)
+		)
+		(uuid "1ca39eab-b980-4c80-b170-fa30bec0a1ce")
 	)
 	(hierarchical_label "A_ARM"
 		(shape output)

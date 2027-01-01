@@ -5692,16 +5692,6 @@
 		)
 		(uuid "afacb81c-eabb-5c90-8a4c-a3e236c731ea")
 	)
-	(label "RF_LE"
-		(at 351.79 303.53 90)
-		(effects
-			(font
-				(size 1.06 1.06)
-			)
-			(justify left bottom)
-		)
-		(uuid "b608bcce-3354-56f9-ab94-59a75055fa6a")
-	)
 	(label "A_SIG"
 		(at 203.2 73.66 0)
 		(effects
@@ -5761,16 +5751,6 @@
 			(justify left bottom)
 		)
 		(uuid "ec27fbde-5537-5d38-85ab-fbda88e1ddbb")
-	)
-	(label "RF_CE"
-		(at 312.42 303.53 90)
-		(effects
-			(font
-				(size 1.06 1.06)
-			)
-			(justify left bottom)
-		)
-		(uuid "ec88678e-37d9-5626-b03a-b6799b0e1c08")
 	)
 	(label "RF_3V0"
 		(at 266.7 303.53 180)
@@ -5900,6 +5880,28 @@
 			(justify left)
 		)
 		(uuid "9a54c94f-2ace-5b31-9a44-ad19c0379b8f")
+	)
+	(hierarchical_label "RF_LE"
+		(shape input)
+		(at 351.79 303.53 90)
+		(effects
+			(font
+				(size 1.06 1.06)
+			)
+			(justify left)
+		)
+		(uuid "b608bcce-3354-56f9-ab94-59a75055fa6a")
+	)
+	(hierarchical_label "RF_CE"
+		(shape input)
+		(at 312.42 303.53 90)
+		(effects
+			(font
+				(size 1.06 1.06)
+			)
+			(justify left)
+		)
+		(uuid "ec88678e-37d9-5626-b03a-b6799b0e1c08")
 	)
 	(hierarchical_label "A_EDGE"
 		(shape output)

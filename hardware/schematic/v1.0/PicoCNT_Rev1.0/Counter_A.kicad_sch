@@ -4596,16 +4596,6 @@
 		)
 		(uuid "ff56f015-33b5-518e-a705-77492c2525bf")
 	)
-	(label "SPI1_SCK"
-		(at 185.42 60.96 0)
-		(effects
-			(font
-				(size 1.04 1.04)
-			)
-			(justify left bottom)
-		)
-		(uuid "135bd4ff-b59f-5b55-9d88-472c0812a744")
-	)
 	(label "A_TRIGG"
 		(at 99.06 76.2 0)
 		(effects
@@ -4665,26 +4655,6 @@
 			(justify left bottom)
 		)
 		(uuid "4a6c0d4e-19b7-52c6-8808-e6196c717084")
-	)
-	(label "A_EN"
-		(at 86.36 86.36 0)
-		(effects
-			(font
-				(size 1.04 1.04)
-			)
-			(justify left bottom)
-		)
-		(uuid "4a96d415-cc48-47ae-aaaa-dd3b734c333c")
-	)
-	(label "A_EN"
-		(at 31.75 214.63 90)
-		(effects
-			(font
-				(size 1.04 1.04)
-			)
-			(justify left bottom)
-		)
-		(uuid "58ab3fd8-767a-56c0-af22-d8cccc931e74")
 	)
 	(label "CLK_OE"
 		(at 177.8 227.33 270)
@@ -4796,56 +4766,6 @@
 		)
 		(uuid "b1086c60-70e3-51be-9440-c99a1ad66e49")
 	)
-	(label "A_CS_N"
-		(at 85.09 227.33 270)
-		(effects
-			(font
-				(size 1.04 1.04)
-			)
-			(justify right bottom)
-		)
-		(uuid "b5de07ab-b19a-54b1-ace7-b38b41140c6a")
-	)
-	(label "A_INT_N"
-		(at 138.43 227.33 270)
-		(effects
-			(font
-				(size 1.04 1.04)
-			)
-			(justify right bottom)
-		)
-		(uuid "bf0e4a10-b0da-5057-9dff-59808aff2569")
-	)
-	(label "A_ARM"
-		(at 58.42 214.63 90)
-		(effects
-			(font
-				(size 1.04 1.04)
-			)
-			(justify left bottom)
-		)
-		(uuid "c3041424-b199-55e3-9056-8e1abe0e85ed")
-	)
-	(label "SPI1_MOSI"
-		(at 185.42 66.04 0)
-		(effects
-			(font
-				(size 1.04 1.04)
-			)
-			(justify left bottom)
-		)
-		(uuid "c410c43b-d2c6-5640-a0a2-faf2ac59d296")
-	)
-	(label "A_CFG_N"
-		(at 111.76 227.33 270)
-		(effects
-			(font
-				(size 1.04 1.04)
-			)
-			(justify right bottom)
-		)
-		(uuid "cf10e18e-98a7-5db7-8aef-7b301f6d04ac")
-	)
 	(label "Y0"
 		(at 212.09 222.25 180)
 		(effects
@@ -4929,6 +4849,17 @@
 		)
 		(uuid "10c19bae-02d1-5e4a-83e9-8d130c6a6e13")
 	)
+	(hierarchical_label "SPI1_SCK"
+		(shape input)
+		(at 185.42 60.96 0)
+		(effects
+			(font
+				(size 1.04 1.04)
+			)
+			(justify left)
+		)
+		(uuid "135bd4ff-b59f-5b55-9d88-472c0812a744")
+	)
 	(hierarchical_label "A_INT_N"
 		(shape output)
 		(at 185.42 71.12 0)
@@ -4973,6 +4904,17 @@
 		)
 		(uuid "3d995928-3d2a-58d8-9cfa-6be70b14a508")
 	)
+	(hierarchical_label "A_EN"
+		(shape input)
+		(at 86.36 86.36 0)
+		(effects
+			(font
+				(size 1.04 1.04)
+			)
+			(justify left)
+		)
+		(uuid "4a96d415-cc48-47ae-aaaa-dd3b734c333c")
+	)
 	(hierarchical_label "CNT_HEXT"
 		(shape output)
 		(at 298.45 236.22 0)
@@ -4994,6 +4936,17 @@
 			(justify right)
 		)
 		(uuid "567f665c-f98c-4ae1-9ade-8319c73751f5")
+	)
+	(hierarchical_label "A_EN"
+		(shape input)
+		(at 31.75 214.63 90)
+		(effects
+			(font
+				(size 1.04 1.04)
+			)
+			(justify left)
+		)
+		(uuid "58ab3fd8-767a-56c0-af22-d8cccc931e74")
 	)
 	(hierarchical_label "RF_CE"
 		(shape output)
@@ -5072,6 +5025,17 @@
 		)
 		(uuid "a7aa6fe5-f3c6-5d3a-9a63-269270f5a926")
 	)
+	(hierarchical_label "A_CS_N"
+		(shape input)
+		(at 85.09 227.33 270)
+		(effects
+			(font
+				(size 1.04 1.04)
+			)
+			(justify right)
+		)
+		(uuid "b5de07ab-b19a-54b1-ace7-b38b41140c6a")
+	)
 	(hierarchical_label "A_SDO"
 		(shape output)
 		(at 86.36 58.42 0)
@@ -5105,6 +5069,17 @@
 		)
 		(uuid "becc9f74-3eb1-5fde-8c4d-1723be3f0ade")
 	)
+	(hierarchical_label "A_INT_N"
+		(shape output)
+		(at 138.43 227.33 270)
+		(effects
+			(font
+				(size 1.04 1.04)
+			)
+			(justify right)
+		)
+		(uuid "bf0e4a10-b0da-5057-9dff-59808aff2569")
+	)
 	(hierarchical_label "EXT_MON"
 		(shape input)
 		(at 38.1 80.01 180)
@@ -5116,6 +5091,28 @@
 		)
 		(uuid "bf731b19-5611-5ac7-be48-874478aa9db3")
 	)
+	(hierarchical_label "A_ARM"
+		(shape input)
+		(at 58.42 214.63 90)
+		(effects
+			(font
+				(size 1.04 1.04)
+			)
+			(justify left)
+		)
+		(uuid "c3041424-b199-55e3-9056-8e1abe0e85ed")
+	)
+	(hierarchical_label "SPI1_MOSI"
+		(shape input)
+		(at 185.42 66.04 0)
+		(effects
+			(font
+				(size 1.04 1.04)
+			)
+			(justify left)
+		)
+		(uuid "c410c43b-d2c6-5640-a0a2-faf2ac59d296")
+	)
 	(hierarchical_label "RF_REF"
 		(shape input)
 		(at 38.1 62.23 180)
@@ -5126,6 +5123,17 @@
 			(justify right)
 		)
 		(uuid "c859caad-a580-4e9c-9ae7-de089326a19a")
+	)
+	(hierarchical_label "A_CFG_N"
+		(shape input)
+		(at 111.76 227.33 270)
+		(effects
+			(font
+				(size 1.04 1.04)
+			)
+			(justify right)
+		)
+		(uuid "cf10e18e-98a7-5db7-8aef-7b301f6d04ac")
 	)
 	(hierarchical_label "SPI1_MOSI"
 		(shape input)

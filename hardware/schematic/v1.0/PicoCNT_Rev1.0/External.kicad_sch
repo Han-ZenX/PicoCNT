@@ -2832,16 +2832,6 @@
 		)
 		(uuid "bef93dfc-0d98-5b95-82f4-f5e772640d0d")
 	)
-	(label "OUT_EN"
-		(at 93.98 143.51 90)
-		(effects
-			(font
-				(size 1.04 1.04)
-			)
-			(justify left bottom)
-		)
-		(uuid "d036dd29-902f-55bb-aed5-5d7669650a40")
-	)
 	(label "OUT_DRV"
 		(at 123.19 143.51 90)
 		(effects
@@ -2871,16 +2861,6 @@
 			(justify right bottom)
 		)
 		(uuid "ef00bcfd-0df3-5a81-9847-05c16d22625c")
-	)
-	(label "REF_OE"
-		(at 62.23 143.51 90)
-		(effects
-			(font
-				(size 1.04 1.04)
-			)
-			(justify left bottom)
-		)
-		(uuid "ef6bbeaf-66a9-55e5-9271-f196fc91543b")
 	)
 	(label "EFC"
 		(at 121.92 241.3 0)
@@ -3001,6 +2981,28 @@
 			(justify right)
 		)
 		(uuid "cd4a1dea-1b51-53f0-a33d-14ce9df0ccf7")
+	)
+	(hierarchical_label "OUT_EN"
+		(shape input)
+		(at 93.98 143.51 90)
+		(effects
+			(font
+				(size 1.04 1.04)
+			)
+			(justify left)
+		)
+		(uuid "d036dd29-902f-55bb-aed5-5d7669650a40")
+	)
+	(hierarchical_label "REF_OE"
+		(shape input)
+		(at 62.23 143.51 90)
+		(effects
+			(font
+				(size 1.04 1.04)
+			)
+			(justify left)
+		)
+		(uuid "ef6bbeaf-66a9-55e5-9271-f196fc91543b")
 	)
 	(hierarchical_label "J_TDI"
 		(shape passive)

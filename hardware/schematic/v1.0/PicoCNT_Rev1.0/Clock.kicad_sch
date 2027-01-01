@@ -4901,16 +4901,6 @@
 		)
 		(uuid "47e2ec51-0d95-57fc-9e8a-2b54dce6ae07")
 	)
-	(label "EXT_MON"
-		(at 312.42 55.88 180)
-		(effects
-			(font
-				(size 1.04 1.04)
-			)
-			(justify right bottom)
-		)
-		(uuid "53a2fb5b-4332-52de-8191-bea2acb17059")
-	)
 	(label "VCTRL"
 		(at 125.73 88.9 270)
 		(effects
@@ -4991,16 +4981,6 @@
 		)
 		(uuid "95672e45-1d78-5217-8284-0faa47d0a379")
 	)
-	(label "OUT_SRC"
-		(at 311.15 144.78 180)
-		(effects
-			(font
-				(size 1.04 1.04)
-			)
-			(justify right bottom)
-		)
-		(uuid "970334b2-6886-55d9-9496-b1c805922aab")
-	)
 	(label "X_VCC"
 		(at 123.19 48.26 90)
 		(effects
@@ -5011,16 +4991,6 @@
 		)
 		(uuid "a13af477-0653-5c1e-a5b8-779cbad8d1b3")
 	)
-	(label "EXT_SEL"
-		(at 238.76 220.98 90)
-		(effects
-			(font
-				(size 1.04 1.04)
-			)
-			(justify left bottom)
-		)
-		(uuid "a3585185-397d-5f9a-ab27-d23817912462")
-	)
 	(label "VT_INT"
 		(at 44.45 144.78 180)
 		(effects
@@ -5030,36 +5000,6 @@
 			(justify right bottom)
 		)
 		(uuid "a5f20d04-10a8-544d-ab31-8d568f0a2df2")
-	)
-	(label "CLK_SCL"
-		(at 168.91 220.98 90)
-		(effects
-			(font
-				(size 1.04 1.04)
-			)
-			(justify left bottom)
-		)
-		(uuid "aa0caace-77c7-5848-81d0-3d10b7dc4e55")
-	)
-	(label "EXT_SEL"
-		(at 312.42 59.69 180)
-		(effects
-			(font
-				(size 1.04 1.04)
-			)
-			(justify right bottom)
-		)
-		(uuid "ac129c25-7760-50b5-87a8-8a301388377b")
-	)
-	(label "CNT_CLK"
-		(at 267.97 152.4 270)
-		(effects
-			(font
-				(size 1.04 1.04)
-			)
-			(justify right bottom)
-		)
-		(uuid "ac382136-19bf-5b49-9278-75ed39aa7471")
 	)
 	(label "SEL_10M"
 		(at 317.5 88.9 180)
@@ -5101,16 +5041,6 @@
 		)
 		(uuid "c5ef1a5c-5b98-572d-9fee-8c918dbe1d87")
 	)
-	(label "EXT_SEL"
-		(at 44.45 152.4 180)
-		(effects
-			(font
-				(size 1.04 1.04)
-			)
-			(justify right bottom)
-		)
-		(uuid "c6489d22-807f-535b-bc64-762833975feb")
-	)
 	(label "XO_3V0"
 		(at 86.36 260.35 180)
 		(effects
@@ -5150,16 +5080,6 @@
 			(justify right bottom)
 		)
 		(uuid "d6349359-f417-5dc3-8528-cc447449cfc6")
-	)
-	(label "CLK_SDA"
-		(at 190.5 220.98 90)
-		(effects
-			(font
-				(size 1.04 1.04)
-			)
-			(justify left bottom)
-		)
-		(uuid "d9908abc-6424-56be-b4c5-c137627defcb")
 	)
 	(label "ANA_3V0"
 		(at 143.51 260.35 180)
@@ -5210,26 +5130,6 @@
 			(justify right bottom)
 		)
 		(uuid "ea17d8ef-1e6c-52ab-aebc-39c6315b4d20")
-	)
-	(label "PULSE_SEL"
-		(at 318.77 170.18 90)
-		(effects
-			(font
-				(size 1.04 1.04)
-			)
-			(justify left bottom)
-		)
-		(uuid "eb2bfa97-a0a4-56aa-8f6e-cb119a2d4882")
-	)
-	(label "PULSE"
-		(at 349.25 170.18 90)
-		(effects
-			(font
-				(size 1.04 1.04)
-			)
-			(justify left bottom)
-		)
-		(uuid "eb85c961-dc84-5067-bb50-9f388ff49d73")
 	)
 	(label "XO_3V0"
 		(at 44.45 50.8 180)
@@ -5382,6 +5282,17 @@
 		)
 		(uuid "4242efdc-ee92-5fc0-9396-ad07f41f4eeb")
 	)
+	(hierarchical_label "EXT_MON"
+		(shape output)
+		(at 312.42 55.88 180)
+		(effects
+			(font
+				(size 1.04 1.04)
+			)
+			(justify right)
+		)
+		(uuid "53a2fb5b-4332-52de-8191-bea2acb17059")
+	)
 	(hierarchical_label "PULSE"
 		(shape input)
 		(at 311.15 148.59 180)
@@ -5404,6 +5315,72 @@
 		)
 		(uuid "8c69cf0a-987a-59e6-a2c5-de5b2861afee")
 	)
+	(hierarchical_label "OUT_SRC"
+		(shape output)
+		(at 311.15 144.78 180)
+		(effects
+			(font
+				(size 1.04 1.04)
+			)
+			(justify right)
+		)
+		(uuid "970334b2-6886-55d9-9496-b1c805922aab")
+	)
+	(hierarchical_label "EXT_SEL"
+		(shape input)
+		(at 238.76 220.98 90)
+		(effects
+			(font
+				(size 1.04 1.04)
+			)
+			(justify left)
+		)
+		(uuid "a3585185-397d-5f9a-ab27-d23817912462")
+	)
+	(hierarchical_label "CLK_SCL"
+		(shape input)
+		(at 168.91 220.98 90)
+		(effects
+			(font
+				(size 1.04 1.04)
+			)
+			(justify left)
+		)
+		(uuid "aa0caace-77c7-5848-81d0-3d10b7dc4e55")
+	)
+	(hierarchical_label "EXT_SEL"
+		(shape input)
+		(at 312.42 59.69 180)
+		(effects
+			(font
+				(size 1.04 1.04)
+			)
+			(justify right)
+		)
+		(uuid "ac129c25-7760-50b5-87a8-8a301388377b")
+	)
+	(hierarchical_label "CNT_CLK"
+		(shape output)
+		(at 267.97 152.4 270)
+		(effects
+			(font
+				(size 1.04 1.04)
+			)
+			(justify right)
+		)
+		(uuid "ac382136-19bf-5b49-9278-75ed39aa7471")
+	)
+	(hierarchical_label "EXT_SEL"
+		(shape input)
+		(at 44.45 152.4 180)
+		(effects
+			(font
+				(size 1.04 1.04)
+			)
+			(justify right)
+		)
+		(uuid "c6489d22-807f-535b-bc64-762833975feb")
+	)
 	(hierarchical_label "REF_IN"
 		(shape input)
 		(at 170.18 102.87 180)
@@ -5415,6 +5392,17 @@
 		)
 		(uuid "d59a1df9-4e4a-5687-b43e-84fc8a8cb755")
 	)
+	(hierarchical_label "CLK_SDA"
+		(shape bidirectional)
+		(at 190.5 220.98 90)
+		(effects
+			(font
+				(size 1.04 1.04)
+			)
+			(justify left)
+		)
+		(uuid "d9908abc-6424-56be-b4c5-c137627defcb")
+	)
 	(hierarchical_label "PULSE_SEL"
 		(shape input)
 		(at 311.15 152.4 180)
@@ -5425,6 +5413,28 @@
 			(justify right)
 		)
 		(uuid "dab192c2-d759-5edf-b6ea-e3f3f5941f1f")
+	)
+	(hierarchical_label "PULSE_SEL"
+		(shape input)
+		(at 318.77 170.18 90)
+		(effects
+			(font
+				(size 1.04 1.04)
+			)
+			(justify left)
+		)
+		(uuid "eb2bfa97-a0a4-56aa-8f6e-cb119a2d4882")
+	)
+	(hierarchical_label "PULSE"
+		(shape input)
+		(at 349.25 170.18 90)
+		(effects
+			(font
+				(size 1.04 1.04)
+			)
+			(justify left)
+		)
+		(uuid "eb85c961-dc84-5067-bb50-9f388ff49d73")
 	)
 	(hierarchical_label "REF_OE"
 		(shape output)
